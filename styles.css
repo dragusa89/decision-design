@@ -2155,6 +2155,12 @@ a { color: inherit; text-decoration: none; }
   padding: 0 0 4px;
 }
 .booking-form--inline .cta--solid .cta__arrow { display: none; }
+.booking-form--inline .ff-sent {
+  flex: 1 1 100%;
+  margin: 0;
+  padding: 20px 0 0;
+  font-size: 16px;
+}
 .prose__p { font-size: 16px; line-height: 1.75; margin-bottom: 1.4em; }
 
 @media (max-width: 880px) {
