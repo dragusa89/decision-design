@@ -79,33 +79,27 @@
   <button class="nav__menu-toggle" aria-label="Open menu">Menu</button>
 </header>
 
-<section class="hero hero--with-canvas container" data-screen-label="01 Magyarul — Hero">
-  <canvas class="hero-canvas" data-density="0.6" data-intensity="0.6" aria-hidden="true"></canvas>
-  <div class="reveal"><span class="eyebrow hero__eyebrow">Magyarul</span></div>
-  <h1 class="reveal" style="--reveal-delay:120ms">A design nem azért veszít, mert gyenge.</h1>
-  <p class="hero__lede reveal" style="--reveal-delay:260ms">Hanem mert folyton védekeznie kell.</p>
-</section>
-
-<hr class="divider" />
-
-<section class="section" data-screen-label="02 Magyarul — A munka">
+<div class="hero-field">
+<section class="section section--hero section--hero-hu" data-screen-label="01 Magyarul — Hero">
+  <canvas class="hero-canvas" data-density="1" data-intensity="0.8" aria-hidden="true"></canvas>
   <div class="container">
-    <div class="prose reveal">
+    <div class="reveal"><span class="eyebrow hero__eyebrow">Magyarul</span></div>
+    <h1 class="reveal" style="--reveal-delay:120ms">A design nem azért veszít, mert gyenge.</h1>
+    <p class="hero__lede reveal" style="--reveal-delay:260ms">Hanem mert folyton védekeznie kell.</p>
+    <div class="prose hu-intro reveal" style="--reveal-delay:360ms">
       <p class="prose__lead">Azt keresem, hol vannak azok a láthatatlan döntési pontok, amelyek korlátozzák a designer mozgásterét &mdash; és hogyan lehet ezeket feloldani.</p>
       <p>A design körüli döntések ritkán ott születnek meg, ahol formálisan kellene. Más meetingeken, levelezésben, olyan beszélgetésekben, amelyeken nem voltál ott. Mire a munka az asztalra kerül, a keret már készen van &mdash; valaki más fejében, nélküled.</p>
       <p>A cél az, hogy amit elkészítettél, annak az értéke sértetlenül érjen át ezen az úton.</p>
     </div>
   </div>
 </section>
+</div>
 
 <section class="section surface" data-screen-label="03 Magyarul — A Diagnosztika">
   <div class="container">
-    <header class="section__head reveal">
-      <span class="hairline"></span>
-      <span class="label">A Diagnosztika</span>
-    </header>
     <div class="cols">
       <div class="prose reveal">
+        <h2 class="cols__title">A Diagnosztika</h2>
         <p>Egy strukturált beszélgetés, 60&ndash;90 perc, élőben. Személyesen Budapesten, vagy hívásban. Azt keressük meg, mi az igazi akadály a te helyzetedben: mi blokkolja a beszélgetést, hol törik meg, és hogyan néz ki a döntési szerkezet kívülről.</p>
         <p>Amit kapsz: egy írásos dokumentum. A helyzeted keretezése, nem javaslatlista. Önálló munka, nem vezet automatikusan tovább.</p>
       </div>
@@ -130,11 +124,13 @@
 
 <section class="section section--closing" data-screen-label="04 Magyarul — Írj nekem">
   <div class="container">
-    <div class="closing">
-      <h2 class="closing__title">Írj nekem és keresni foglak.</h2>
-      <a class="cta" href="contact.html">adam@dragusdesign.com <span class="cta__arrow">&rarr;</span></a>
+    <div class="hu-close reveal">
+      <div>
+        <h2 class="hu-close__title">Írj nekem és keresni foglak.</h2>
+        <p class="hu-close__mail"><a href="mailto:adam@dragusdesign.com">adam@dragusdesign.com</a></p>
+      </div>
+      <p class="hu-close__note">Az írások és az interjúk angolul vannak, a <a href="writing.html">Writing</a> oldalon.</p>
     </div>
-    <p class="note-italic reveal" style="margin-top:40px">Az írások és az interjúk angolul vannak, a <a href="writing.html" style="color:var(--gold)">Writing</a> oldalon.</p>
   </div>
 </section>
 <footer class="footer" data-screen-label="Footer">
