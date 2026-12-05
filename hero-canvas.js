@@ -103,10 +103,28 @@
       if (W < 10 || H < 10) return;
       const builder = {
         ladder: buildLadder, inbound: buildInbound, rings: buildRings,
-        lattice: buildLattice, turns: buildTurns,
+        lattice: buildLattice, turns: buildTurns, ticks: buildTicks,
       }[FIELD];
       if (builder) { builder(); return; }
       buildGrid();
+    }
+
+    // Writing. Marks on a line, accumulating: sparse at the left, tighter
+    // and tighter toward the right, where the recent work sits.
+    function buildTicks() {
+      const axis = H * 0.5;
+      const N = Math.max(22, Math.round(54 * Math.sqrt(densityMul)));
+      const span = Math.log(10);
+      for (let i = 0; i < N; i++) {
+        const t = Math.log(1 + 9 * (i / (N - 1))) / span;
+        const x = W * (0.015 + t * 0.975);
+        const up = prand(i, 23) > 0.52;
+        const len = H * (0.04 + prand(i, 41) * 0.19);
+        const a = addNode(x, axis, i * 2);
+        const b = addNode(x, axis + (up ? -len : len), i * 2 + 1);
+        edges.push({ a: a, b: b });
+      }
+      accents.push({ type: 'line', x1: 0, y1: axis, x2: W, y2: axis, w: 1, a: 0.35 });
     }
 
     // "I can't hold my price." Rungs at every level, and one line held

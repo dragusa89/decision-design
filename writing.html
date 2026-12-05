@@ -32,8 +32,8 @@
 <meta name="twitter:image" content="https://dragusdesign.com/assets/social-share.png">
 <title>Writing — dragusdesign.com</title>
 <link rel="stylesheet" href="styles.css" />
-<style>.section--hero h1 { font-size: 42px; } @media (max-width: 768px) { .section--hero h1 { font-size: 28px; } }</style>
 <script src="site.js" defer></script>
+<script src="hero-canvas.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VHQS68PFT"></script>
 <script>
@@ -68,26 +68,48 @@
 </aside>
 
 <main>
-<section class="section section--hero" data-screen-label="01 Writing — Hero">
-  <canvas class="hero-canvas" data-density="0.55" data-intensity="0.55" aria-hidden="true"></canvas>
+<div class="hero-field">
+<section class="section section--hero section--hero-list" data-screen-label="01 Writing — Hero">
+  <canvas class="hero-canvas" data-field="ticks" data-mask="right" data-density="0.75" data-intensity="1" aria-hidden="true"></canvas>
   <div class="container">
     <div class="reveal"><span class="eyebrow hero__eyebrow">Writing</span></div>
-    <h1 class="reveal" style="--reveal-delay:120ms; font-weight: 300">Thinking out loud<br/><em>on decisions.</em></h1>
+    <h1 class="reveal" style="--reveal-delay:120ms; font-weight: 300">Thinking out loud on decisions.</h1>
+  </div>
+</section>
+</div>
 
+<section class="section section--questions section--flush" data-screen-label="02 Writing — The four questions">
+  <div class="container">
+    <div class="qgrid qgrid--4 reveal">
+      <a class="qtile qtile--plain tr" href="money.html">
+        <span class="qtile__n">01</span>
+        <h2 class="qtile__q">&ldquo;I can&rsquo;t hold my price.&rdquo;</h2>
+        <span class="qtile__count">4 articles</span>
+      </a>
+      <a class="qtile qtile--plain tr" href="clients.html">
+        <span class="qtile__n">02</span>
+        <h2 class="qtile__q">&ldquo;I don&rsquo;t know where the next one comes from.&rdquo;</h2>
+        <span class="qtile__count">5 articles</span>
+      </a>
+      <a class="qtile qtile--plain tr" href="influence.html">
+        <span class="qtile__n">03</span>
+        <h2 class="qtile__q">&ldquo;I&rsquo;m in every decision and carry no weight.&rdquo;</h2>
+        <span class="qtile__count">10 articles</span>
+      </a>
+      <a class="qtile qtile--plain" href="ai.html">
+        <span class="qtile__n">04</span>
+        <h2 class="qtile__q">&ldquo;Where do I stand when AI does the work?&rdquo;</h2>
+        <span class="qtile__count">7 articles</span>
+      </a>
+    </div>
   </div>
 </section>
 
-<hr class="divider" />
-
-<section class="section" data-screen-label="02 Writing — Articles">
+<section class="section section--all" data-screen-label="03 Writing — All articles">
   <div class="container">
-          <div class="filter reveal" role="group" aria-label="Filter by question">
-        <button class="filter__btn is-active" data-filter="all" aria-pressed="true">All writing <span class="filter__n">27</span></button>
-        <button class="filter__btn" data-filter="01" aria-pressed="false">01 &mdash; Money <span class="filter__n">4</span></button>
-        <button class="filter__btn" data-filter="02" aria-pressed="false">02 &mdash; Clients <span class="filter__n">5</span></button>
-        <button class="filter__btn" data-filter="03" aria-pressed="false">03 &mdash; Influence <span class="filter__n">10</span></button>
-        <button class="filter__btn" data-filter="04" aria-pressed="false">04 &mdash; AI <span class="filter__n">7</span></button>
-      </div>
+      <span class="rule80"></span>
+      <span class="eyebrow all__eyebrow">All articles</span>
+          
       <div class="entries" id="writing-list">
         <a class="entry" data-topic="04" href="writing/surviving-in-the-ai-era-as-a-creative.html">
           <span class="entry__date">November 2026</span>
@@ -273,7 +295,6 @@
   </div>
 </footer>
 
-<div class="page-marker"><span class="num">W</span>Writing</div>
 </main>
 </body>
 </html>
