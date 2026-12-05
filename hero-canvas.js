@@ -104,7 +104,7 @@
       const builder = {
         ladder: buildLadder, inbound: buildInbound, rings: buildRings,
         lattice: buildLattice, turns: buildTurns, ticks: buildTicks,
-        path: buildPath, leaving: buildLeaving,
+        path: buildPath, leaving: buildLeaving, converge: buildConverge,
       }[FIELD];
       if (builder) { builder(); return; }
       buildGrid();
@@ -270,6 +270,33 @@
       edges.push({ a: a, b: b });
       accents.push({ type: 'ring', x: fx, y: fy, r: 9, w: 1.2, a: 0.5 },
                    { type: 'dot', x: fx, y: fy, r: 3.6, a: 0.9 });
+    }
+
+    // The Diagnostic. Crossing lines meeting at one point, and one line
+    // going on from it.
+    function buildConverge() {
+      const fx = W * 0.66, fy = H * 0.5;
+      const focus = addNode(fx, fy, 1);
+      const N = Math.max(14, Math.round(26 * densityMul));
+      // Each ray is a chain, so the left-hand mask ramps along its length
+      // instead of dimming the whole ray by wherever its midpoint falls.
+      const SEG = 7;
+      for (let i = 0; i < N; i++) {
+        const x = W * (-0.05 + prand(i, 29) * 0.35);
+        const y = H * (0.1 + prand(i, 53) * 0.8);
+        let prev = addNode(x, y, i + 5);
+        for (let k = 1; k < SEG; k++) {
+          const t = k / SEG;
+          const n = (k === SEG - 1) ? focus
+                  : addNode(x + (fx - x) * t, y + (fy - y) * t, i * 10 + k);
+          edges.push({ a: prev, b: n });
+          prev = n;
+        }
+        edges.push({ a: prev, b: focus });
+      }
+      accents.push({ type: 'line', x1: fx, y1: fy, x2: W * 0.99, y2: fy, w: 2, a: 0.6 },
+                   { type: 'ring', x: fx, y: fy, r: 15, w: 1, a: 0.4 },
+                   { type: 'dot', x: fx, y: fy, r: 6, a: 0.9 });
     }
 
     function buildGrid() {
