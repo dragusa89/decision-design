@@ -2065,3 +2065,26 @@ a { color: inherit; text-decoration: none; }
   .about-figure { max-width: 320px; }
   .talk { grid-template-columns: 1fr; gap: 4px; }
 }
+
+
+/* The question pages keep their opening copy above the fold, as body copy */
+.hero__body { margin-top: 40px; max-width: 64ch; }
+.hero__body p { font-size: 16px; line-height: 1.75; color: var(--body); margin-bottom: 1.4em; }
+.hero__body p:last-child { margin-bottom: 0; }
+
+@media (max-width: 880px) { .hero__body { margin-top: 32px; } }
+
+
+/* On a question page the lede restates the question, in the serif */
+.hero__lede--question {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.35;
+  color: var(--muted);
+  max-width: 40ch;
+  margin-bottom: 0;
+}
+
+@media (max-width: 880px) { .hero__lede--question { font-size: 20px; } }
