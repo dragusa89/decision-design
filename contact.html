@@ -22,7 +22,7 @@
 <meta property="og:description" content="If something on this site resonated — an article, an idea, a situation you recognised — I'd like to hear about it.">
 <meta property="og:image" content="https://dragusdesign.com/assets/social-share.png">
 <meta property="og:locale" content="en_GB">
-<meta property="og:site_name" content="Decision Design">
+<meta property="og:site_name" content="dragusdesign.com">
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@
 <meta name="twitter:title" content="Contact — Decision Design">
 <meta name="twitter:description" content="If something on this site resonated — an article, an idea, a situation you recognised — I'd like to hear about it.">
 <meta name="twitter:image" content="https://dragusdesign.com/assets/social-share.png">
-<title>Contact — Decision Design</title>
+<title>Contact — dragusdesign.com</title>
 <link rel="stylesheet" href="styles.css" />
 <script src="site.js" defer></script>
 <!-- Google tag (gtag.js) -->
@@ -44,34 +44,34 @@
 </head>
 <body>
 
-<header class="nav">
-  <a class="nav__brand" href="index.html">dragusdesign.com</a>
+<header class="nav" data-screen-label="Nav">
+  <a class="nav__brand" href="index.html" aria-label="dragusdesign.com">dragusdesign.com</a>
   <nav class="nav__links" aria-label="Primary">
     <a class="nav__link" href="writing.html">Writing</a>
+    <a class="nav__link" href="conversations.html">Conversations</a>
     <a class="nav__link" href="about.html">About</a>
-    <a class="nav__link is-active" href="contact.html">Contact</a>
+    <a class="nav__cta is-active" href="contact.html">Write to me</a>
   </nav>
-  <button class="nav__menu-toggle">Menu</button>
+  <button class="nav__menu-toggle" aria-label="Open menu">Menu</button>
 </header>
 
 <aside class="mobile-nav">
   <div class="mobile-nav__close-row"><button class="link-ghost" data-close>Close</button></div>
   <div class="mobile-nav__links">
     <a class="mobile-nav__link" href="writing.html">Writing</a>
+    <a class="mobile-nav__link" href="conversations.html">Conversations</a>
     <a class="mobile-nav__link" href="about.html">About</a>
-    <a class="mobile-nav__link is-active" href="contact.html">Contact</a>
+    <a class="mobile-nav__link" href="diagnostic.html">The Diagnostic</a>
+    <a class="mobile-nav__link is-active" href="contact.html">Write to me</a>
   </div>
 </aside>
 
 <main>
-<section class="hero container" data-screen-label="01 Contact — Hero">
+<section class="hero hero--with-canvas container" data-screen-label="01 Contact — Hero">
+  <canvas class="hero-canvas" data-density="0.55" data-intensity="0.55" aria-hidden="true"></canvas>
   <div class="reveal"><span class="eyebrow hero__eyebrow">Contact</span></div>
-  <h1 class="reveal" style="--reveal-delay:120ms">
-    Let's talk.
-  </h1>
-  <p class="hero__lede reveal" style="--reveal-delay:260ms; max-width: 520px;">
-    If something on this site resonated — an article, an idea, a situation you recognised — I'd like to hear about it.
-  </p>
+  <h1 class="reveal" style="--reveal-delay:120ms">Write to me.</h1>
+  <p class="hero__lede reveal" style="--reveal-delay:260ms; max-width: 520px;">Tell me the situation in your own words &mdash; two paragraphs is plenty &mdash; and whether you want The Diagnostic or something else. Speaking and interview requests: say which event, and when.</p>
 </section>
 
 <hr class="divider" />
@@ -125,34 +125,40 @@
   </div>
 </section>
 
-<footer class="footer">
+<footer class="footer" data-screen-label="Footer">
   <div class="container">
     <div class="footer__row">
       <div class="footer__col">
         <div class="footer__brand">dragusdesign.com</div>
-        <p style="font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 300; color: #A09880; letter-spacing: 0.05em; margin-top: 6px;">Shaping the space between the practice of design and the decisions about it.</p>
+        <p class="footer__tag">Your design work is great. Your business should be too.</p>
       </div>
       <div class="footer__col">
+        <h4>The practice</h4>
         <ul>
           <li><a href="writing.html">Writing</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="conversations.html">Conversations</a></li>
         </ul>
       </div>
       <div class="footer__col">
+        <h4>Work and contact</h4>
+        <ul>
+          <li><a href="diagnostic.html">The Diagnostic</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Write to me</a></li>
+          <li><a href="hu.html">Magyarul</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Elsewhere</h4>
         <ul>
           <li><a href="mailto:adam@dragusdesign.com">adam@dragusdesign.com</a></li>
           <li><a href="https://www.linkedin.com/in/adamdragus/" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="/feed.xml">RSS</a></li>
         </ul>
       </div>
-      <div class="footer__col">
-        <ul>
-        </ul>
-      </div>
     </div>
     <div class="footer__legal">
-      <span>© 2026 Ádám Drágus. All rights reserved.</span>
+      <span>&copy; 2026 Ádám Drágus. All rights reserved.</span>
     </div>
   </div>
 </footer>
