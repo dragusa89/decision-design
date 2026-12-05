@@ -304,7 +304,7 @@ a { color: inherit; text-decoration: none; }
   padding: 28px 24px;
 }
 .mobile-nav.is-open { display: flex; }
-.mobile-nav__close-row { display: flex; justify-content: flex-end; margin-bottom: 80px; }
+.mobile-nav__close-row { display: flex; justify-content: flex-end; margin-bottom: 64px; }
 .mobile-nav__links { display: flex; flex-direction: column; gap: 28px; }
 .mobile-nav__link {
   font-family: var(--serif);
@@ -423,6 +423,16 @@ a { color: inherit; text-decoration: none; }
 .cta--small { font-size: 11px; letter-spacing: 0.14em; }
 
 .link-ghost {
+  /* Used on both <a> and <button>. Without the reset a button keeps the
+     platform's own chrome, which on iOS is a light grey pill. */
+  appearance: none;
+  -webkit-appearance: none;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
   font-family: var(--sans);
   font-weight: 400;
   font-size: 12px;
@@ -432,6 +442,26 @@ a { color: inherit; text-decoration: none; }
   transition: color 200ms ease;
 }
 .link-ghost:hover { color: var(--gold); }
+
+/* The mobile menu's close control: a gold cross and the word, with a
+   44px tap target. */
+.mobile-nav__close-row .link-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--muted);
+}
+.mobile-nav__close-row .link-ghost::before {
+  content: "\2715";
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--gold);
+}
+.mobile-nav__close-row .link-ghost:hover,
+.mobile-nav__close-row .link-ghost:active,
+.mobile-nav__close-row .link-ghost:focus-visible { color: var(--gold); }
 
 /* Section header pattern ------------------------------------------------ */
 
