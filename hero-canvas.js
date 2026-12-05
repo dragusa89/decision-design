@@ -104,6 +104,7 @@
       const builder = {
         ladder: buildLadder, inbound: buildInbound, rings: buildRings,
         lattice: buildLattice, turns: buildTurns, ticks: buildTicks,
+        path: buildPath, leaving: buildLeaving,
       }[FIELD];
       if (builder) { builder(); return; }
       buildGrid();
@@ -231,6 +232,44 @@
         x += len + W * (0.012 + Math.pow(prand(i, 19), 2) * 0.09);
       }
       accents.push({ type: 'dash', y: mid, x1: 0, x2: W, w: 1, a: 0.22 });
+    }
+
+    // About. One path and the turns it took: a single line through six
+    // decisions, the last of them marked.
+    function buildPath() {
+      const TURNS = 6;
+      const ys = [0.59, 0.42, 0.67, 0.58, 0.41, 0.53];
+      let prev = addNode(-W * 0.03, H * 0.59, 1);
+      for (let i = 0; i < TURNS; i++) {
+        const x = W * (0.08 + (i / (TURNS - 1)) * 0.86);
+        const y = H * (ys[i] + (prand(i, 17) - 0.5) * 0.05);
+        const n = addNode(x, y, i * 2 + 3);
+        edges.push({ a: prev, b: n });
+        accents.push({ type: 'dot', x: x, y: y, r: 2.6, a: 0.42 });
+        prev = n;
+      }
+      const last = nodes[prev];
+      const tail = addNode(W * 1.04, H * 0.41, 97);
+      edges.push({ a: prev, b: tail });
+      accents.push({ type: 'ring', x: last.x, y: last.y, r: 8, w: 1.2, a: 0.55 },
+                   { type: 'dot', x: last.x, y: last.y, r: 3.4, a: 0.85 });
+    }
+
+    // Contact. A scatter of points, and one line leaving the single point
+    // that answered.
+    function buildLeaving() {
+      const N = Math.max(18, Math.round(34 * densityMul));
+      for (let i = 0; i < N; i++) {
+        const x = W * (0.02 + prand(i, 61) * 0.96);
+        const y = H * (0.06 + prand(i, 83) * 0.88);
+        accents.push({ type: 'dot', x: x, y: y, r: 1.8, a: 0.3 });
+      }
+      const fx = W * 0.56, fy = H * 0.54;
+      const a = addNode(fx, fy, 3);
+      const b = addNode(W * 1.06, H * 0.2, 4);
+      edges.push({ a: a, b: b });
+      accents.push({ type: 'ring', x: fx, y: fy, r: 9, w: 1.2, a: 0.5 },
+                   { type: 'dot', x: fx, y: fy, r: 3.6, a: 0.9 });
     }
 
     function buildGrid() {

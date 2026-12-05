@@ -66,25 +66,21 @@
   <button class="nav__menu-toggle" aria-label="Open menu">Menu</button>
 </header>
 
-<section class="hero hero--with-canvas container" data-screen-label="01 About — Hero">
-  <canvas class="hero-canvas" data-density="0.6" data-intensity="0.6" aria-hidden="true"></canvas>
-  <div class="reveal"><span class="eyebrow hero__eyebrow">About</span></div>
-  <h1 class="reveal" style="--reveal-delay:120ms">When the next step<br/><em>isn&rsquo;t obvious.</em></h1>
-</section>
-
-<hr class="divider" />
-
-<section class="section" data-screen-label="02 About — Who">
+<div class="hero-field">
+<section class="section section--hero section--hero-about" data-screen-label="01 About — Who">
+  <canvas class="hero-canvas" data-field="path" data-mask="right" data-density="1" data-intensity="1" aria-hidden="true"></canvas>
   <div class="container">
+    <div class="reveal"><span class="eyebrow hero__eyebrow">About</span></div>
+    <h1 class="reveal" style="--reveal-delay:120ms">When the next step isn&rsquo;t obvious.</h1>
     <div class="about-row">
-      <figure class="about-figure reveal">
-        <img src="assets/adam-dragus-portrait.png" alt="&Aacute;d&aacute;m Dr&aacute;gus" />
+      <figure class="about-figure reveal" style="--reveal-delay:220ms">
+        <img src="assets/adam-dragus-ceu.jpg" alt="&Aacute;d&aacute;m Dr&aacute;gus speaking at CEU, Budapest" />
         <figcaption>
           <span class="about-figure__name">&Aacute;d&aacute;m Dr&aacute;gus</span>
           <span class="about-figure__place">Budapest</span>
         </figcaption>
       </figure>
-      <div class="about-body prose reveal" style="--reveal-delay:140ms">
+      <div class="about-body prose reveal" style="--reveal-delay:300ms">
         <p class="prose__lead">That is what interests me. The problematic situations: a price that can&rsquo;t be held, the wrong client fit, a design decision overwritten, our relevance in the AI era.</p>
         <span class="rule80"></span>
         <p>Six years in-house. Four on my own. Four with an agency. Illustration, identity, packaging, campaigns, websites, applications. First I made the work, then I led it, then I sat across from the client explaining why it mattered. That last part is where I learned the most.</p>
@@ -94,15 +90,14 @@
     </div>
   </div>
 </section>
+</div>
 
 <section class="section surface" data-screen-label="03 About — Interviews and writing">
   <div class="container">
-    <div class="split">
-      <div class="split__label reveal">
-        <span class="hairline"></span>
-        <span class="label">Interviews and writing</span>
-      </div>
-      <div class="split__body prose reveal">
+    <div class="stack">
+      <span class="rule80"></span>
+      <span class="eyebrow sec__eyebrow">Interviews and writing</span>
+      <div class="stack__body prose reveal">
         <p>Three long interviews so far. Erik Spiekermann, Brett Wickens, P&eacute;ter Serf&#337;z&#337; &mdash; thirty years each of making these decisions. Each one shows the method instead of describing it.</p>
         <p>Twenty-seven articles, written since April 2026.</p>
         <p style="margin-top:36px">
@@ -115,12 +110,10 @@
 
 <section class="section" data-screen-label="04 About — Speaking">
   <div class="container">
-    <div class="split">
-      <div class="split__label reveal">
-        <span class="hairline"></span>
-        <span class="label">Speaking</span>
-      </div>
-      <div class="split__body reveal">
+    <div class="stack">
+      <span class="rule80"></span>
+      <span class="eyebrow sec__eyebrow">Speaking</span>
+      <div class="stack__body reveal">
         <p class="prose__p">I speak about where design loses its influence inside a company, and about the decisions that happen before the work starts. One talk, two cases. For design teams, and for the people who brief them.</p>
         <ul class="talks">
           <li class="talk">
@@ -144,25 +137,27 @@
 
 <section class="section surface" data-screen-label="05 About — The newsletter">
   <div class="container">
-    <div class="split">
-      <div class="split__label reveal">
-        <span class="hairline"></span>
-        <span class="label">The newsletter</span>
-      </div>
-      <div class="split__body reveal">
+    <div class="stack">
+      <span class="rule80"></span>
+      <span class="eyebrow sec__eyebrow">The newsletter</span>
+      <div class="stack__body stack__body--wide reveal">
+        <div class="nl-row">
+        <div>
         <p class="prose__p">One article every other week. About the decisions that happen before design gets a voice. No course, no funnel.</p>
         <p class="note-italic">A book is coming from the same material. No title, no date, nothing to pre-order. This is the waiting list.</p>
+        </div>
         <form class="booking-form booking-form--inline" name="newsletter" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="newsletter" />
           <p class="bot-trap" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
           <div class="ff-field">
             <label for="nl-email">Email address</label>
-            <input id="nl-email" name="email" type="email" required autocomplete="email" />
+            <input id="nl-email" name="email" type="email" placeholder="Email address" required autocomplete="email" />
           </div>
           <div class="ff-actions">
             <button type="submit" class="cta cta--solid">Subscribe<span class="cta__arrow">&rarr;</span></button>
           </div>
         </form>
+        </div>
       </div>
     </div>
   </div>

@@ -68,63 +68,20 @@
 </aside>
 
 <main>
-<section class="hero hero--with-canvas container" data-screen-label="01 Contact — Hero">
-  <canvas class="hero-canvas" data-density="0.55" data-intensity="0.55" aria-hidden="true"></canvas>
-  <div class="reveal"><span class="eyebrow hero__eyebrow">Contact</span></div>
-  <h1 class="reveal" style="--reveal-delay:120ms">Write to me.</h1>
-  <p class="hero__lede reveal" style="--reveal-delay:260ms; max-width: 520px;">Tell me the situation in your own words &mdash; two paragraphs is plenty &mdash; and whether you want The Diagnostic or something else. Speaking and interview requests: say which event, and when.</p>
-</section>
-
-<hr class="divider" />
-
-<section class="section" data-screen-label="02 Contact — Form">
+<div class="hero-field">
+<section class="section section--hero section--hero-contact" data-screen-label="01 Contact — Write to me">
+  <canvas class="hero-canvas" data-field="leaving" data-mask="right" data-density="1" data-intensity="1" aria-hidden="true"></canvas>
   <div class="container">
-    <div class="split" style="grid-template-columns: 3fr 2fr;">
-
-      <div class="split__label reveal">
-        <span class="hairline"></span>
-        <span class="label">Write to me</span>
-        <form class="booking-form" name="contact" data-netlify="true" netlify-honeypot="bot-field" style="margin-top: 32px;">
-          <input type="hidden" name="form-name" value="contact" />
-          <p class="bot-trap" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-          <div class="ff-field">
-            <label for="ct-name">Your name *</label>
-            <input id="ct-name" name="name" type="text" required autocomplete="name" />
-          </div>
-          <div class="ff-field">
-            <label for="ct-email">Email *</label>
-            <input id="ct-email" name="email" type="email" required autocomplete="email" />
-          </div>
-          <div class="ff-field">
-            <label for="ct-message">What's on your mind?</label>
-            <textarea id="ct-message" name="message" rows="6" required></textarea>
-          </div>
-          <div class="ff-actions">
-            <button type="submit" class="cta cta--solid">Send<span class="cta__arrow">→</span></button>
-          </div>
-          <p class="ff-sent">Thank you. I'll write back. — <em>Á.</em></p>
-        </form>
-      </div>
-
-      <div class="split__body reveal" style="--reveal-delay:160ms">
-        <span class="hairline"></span>
-        <span class="label">Direct</span>
-        <p style="margin-top: 20px; font-size: 15px;">
-          <a href="mailto:adam@dragusdesign.com">adam@dragusdesign.com</a>
-        </p>
-        <p class="note-italic" style="margin-top: 8px; color: var(--muted);">
-          Based in Budapest, Hungary.<br/>Available for remote conversations worldwide.
-        </p>
-
-        <span class="label" style="display:block; margin-top: 40px;">Elsewhere</span>
-        <p style="margin-top: 20px;">
-          <a class="cta cta--small" href="https://www.linkedin.com/in/adamdragus/" target="_blank" rel="noopener">LinkedIn<span class="cta__arrow">→</span></a>
-        </p>
-      </div>
-
+    <div class="reveal"><span class="eyebrow hero__eyebrow">Contact</span></div>
+    <h1 class="reveal" style="--reveal-delay:120ms">Write to me.</h1>
+    <p class="contact__lede reveal" style="--reveal-delay:220ms">Tell me the situation in your own words &mdash; two paragraphs is plenty &mdash; and whether you want The Diagnostic or something else. Speaking and interview requests: say which event, and when.</p>
+    <div class="contact__direct reveal" style="--reveal-delay:320ms">
+      <p class="contact__mail"><a href="mailto:adam@dragusdesign.com">adam@dragusdesign.com</a></p>
+      <p class="contact__where">Based in Budapest. In person here, or on a call anywhere.</p>
     </div>
   </div>
 </section>
+</div>
 
 <footer class="footer" data-screen-label="Footer">
   <div class="container">
@@ -173,7 +130,6 @@
   </div>
 </footer>
 
-<div class="page-marker"><span class="num">05</span>Contact</div>
 </main>
 </body>
 </html>
