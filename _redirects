@@ -1,0 +1,23 @@
+# Retired when the site moved from audience pages to question pages.
+# The four questions replace the three audience pages: a freelancer, an
+# agency owner and a design leader can each be in any of the four, so these
+# land on the home page and self-select rather than being guessed at.
+/freelancers        /               301
+/freelancers.html   /               301
+/agencies           /               301
+/agencies.html      /               301
+/leaders            /               301
+/leaders.html       /               301
+
+# Pricing and booking are one page now.
+/pricing            /diagnostic     301
+/pricing.html       /diagnostic     301
+/book               /diagnostic     301
+/book.html          /diagnostic     301
+
+# No equivalent page.
+/workshop           /               301
+/workshop.html      /               301
+
+# Old handoff bundle, never linked.
+/project/*          /               301

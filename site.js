@@ -96,8 +96,51 @@
     });
   }
 
+
+  // The writing index filters down to one of the four questions.
+  function initWritingFilter() {
+    const list = document.getElementById('writing-list');
+    const bar = document.querySelector('.filter');
+    if (!list || !bar) return;
+    const rows = Array.from(list.querySelectorAll('.entry'));
+    const empty = document.createElement('p');
+    empty.className = 'filter__empty';
+    empty.hidden = true;
+    empty.textContent = 'Nothing filed under that question yet.';
+    list.after(empty);
+
+    function apply(value) {
+      let shown = 0;
+      rows.forEach((row) => {
+        const hit = value === 'all' || row.dataset.topic === value;
+        row.hidden = !hit;
+        if (hit) shown++;
+      });
+      empty.hidden = shown > 0;
+      bar.querySelectorAll('.filter__btn').forEach((b) => {
+        const on = b.dataset.filter === value;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      const url = new URL(window.location);
+      if (value === 'all') url.searchParams.delete('q');
+      else url.searchParams.set('q', value);
+      history.replaceState(null, '', url);
+    }
+
+    bar.addEventListener('click', (e) => {
+      const btn = e.target.closest('.filter__btn');
+      if (btn) apply(btn.dataset.filter);
+    });
+
+    // so /writing?q=03 can be linked to from a question page
+    const q = new URLSearchParams(window.location.search).get('q');
+    if (q && bar.querySelector('[data-filter="' + q + '"]')) apply(q);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initReveal();
+    initWritingFilter();
     initMobileNav();
     initBookingForms();
     initNewsletterForms();

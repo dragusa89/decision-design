@@ -22,7 +22,7 @@
 <meta property="og:description" content="Essays on decision design, stakeholder influence, and the conversations that determine whether design work lives or dies.">
 <meta property="og:image" content="https://dragusdesign.com/assets/social-share.png">
 <meta property="og:locale" content="en_GB">
-<meta property="og:site_name" content="Decision Design">
+<meta property="og:site_name" content="dragusdesign.com">
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
@@ -30,10 +30,10 @@
 <meta name="twitter:title" content="Decision Design — Ádám Drágus">
 <meta name="twitter:description" content="Essays on decision design, stakeholder influence, and the conversations that determine whether design work lives or dies.">
 <meta name="twitter:image" content="https://dragusdesign.com/assets/social-share.png">
-<title>Writing — Decision Design</title>
+<title>Writing — dragusdesign.com</title>
 <link rel="stylesheet" href="styles.css" />
-<style>.section--hero h1 { font-size: 42px; } @media (max-width: 768px) { .section--hero h1 { font-size: 28px; } }</style>
 <script src="site.js" defer></script>
+<script src="hero-canvas.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VHQS68PFT"></script>
 <script>
@@ -45,487 +45,269 @@
 </head>
 <body>
 
-<header class="nav">
-  <a class="nav__brand" href="index.html">dragusdesign.com</a>
+<header class="nav" data-screen-label="Nav">
+  <a class="nav__brand" href="index.html" aria-label="dragusdesign.com">dragusdesign.com</a>
   <nav class="nav__links" aria-label="Primary">
-    <a class="nav__link is-active" href="writing.html">Writing</a>
+    <div class="nav__item">
+      <a class="nav__link is-active" href="writing.html">Writing</a>
+      <div class="nav__menu">
+        <a class="nav__menu-link" href="money.html">01 &mdash; Money</a>
+        <a class="nav__menu-link" href="clients.html">02 &mdash; Clients</a>
+        <a class="nav__menu-link" href="influence.html">03 &mdash; Influence</a>
+        <a class="nav__menu-link" href="ai.html">04 &mdash; AI</a>
+        <a class="nav__menu-link nav__menu-link--all" href="writing.html">All articles</a>
+      </div>
+    </div>
+    <a class="nav__link" href="conversations.html">Conversations</a>
     <a class="nav__link" href="about.html">About</a>
-    <a class="nav__link" href="contact.html">Contact</a>
+    <a class="nav__cta" href="contact.html">Write to me</a>
   </nav>
-  <button class="nav__menu-toggle">Menu</button>
+  <button class="nav__menu-toggle" aria-label="Open menu">Menu</button>
 </header>
 
 <aside class="mobile-nav">
   <div class="mobile-nav__close-row"><button class="link-ghost" data-close>Close</button></div>
   <div class="mobile-nav__links">
     <a class="mobile-nav__link is-active" href="writing.html">Writing</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="money.html">01 &mdash; Money</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="clients.html">02 &mdash; Clients</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="influence.html">03 &mdash; Influence</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="ai.html">04 &mdash; AI</a>
+    <a class="mobile-nav__link" href="conversations.html">Conversations</a>
     <a class="mobile-nav__link" href="about.html">About</a>
-    <a class="mobile-nav__link" href="contact.html">Contact</a>
+    <a class="mobile-nav__link" href="diagnostic.html">The Diagnostic</a>
+    <a class="mobile-nav__link" href="contact.html">Write to me</a>
   </div>
 </aside>
 
 <main>
-<section class="section section--hero" data-screen-label="01 Writing — Hero">
+<div class="hero-field">
+<section class="section section--hero section--hero-list" data-screen-label="01 Writing — Hero">
+  <canvas class="hero-canvas" data-field="ticks" data-mask="right" data-density="0.75" data-intensity="1" aria-hidden="true"></canvas>
   <div class="container">
     <div class="reveal"><span class="eyebrow hero__eyebrow">Writing</span></div>
-    <h1 class="reveal" style="--reveal-delay:120ms; font-weight: 300">
-      Thinking out loud on decisions, design.
-    </h1>
-
+    <h1 class="reveal" style="--reveal-delay:120ms; font-weight: 300">Thinking out loud on decisions.</h1>
   </div>
 </section>
+</div>
 
-<hr class="divider" />
-
-<section class="section" data-screen-label="02 Writing — Articles">
+<section class="section section--questions section--flush" data-screen-label="02 Writing — The four questions">
   <div class="container">
-    <div class="article-list">
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">November 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/surviving-in-the-ai-era-as-a-creative.html">Surviving in the AI Era as a Creative</a>
-            </h2>
-            <p class="article-entry__deck">AI didn't replace the creative. It replaced the path to one — endless convincing options, none proven to fit, and nobody accountable.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/surviving-in-the-ai-era-as-a-creative.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">November 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/information-is-not-experience.html">Information Is Not Experience</a>
-            </h2>
-            <p class="article-entry__deck">I spent years chasing Avedon's camera. I had been studying the wrong thing entirely.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/information-is-not-experience.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">November 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/taste-comes-from-the-craft.html">Taste Comes From the Craft</a>
-            </h2>
-            <p class="article-entry__deck">Taste is built by the slow work being automated away. So where does the next generation get it?</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/taste-comes-from-the-craft.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">November 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/the-bottleneck-was-never-production.html">The bottleneck was never production</a>
-            </h2>
-            <p class="article-entry__deck">Teams ship 12% of what their sessions produce — and they fail on agreement, not craft.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/the-bottleneck-was-never-production.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">October 2026</span>
-          <div class="article-entry__body">
-            <span class="article-entry__tag">Interview</span>
-            <h2 class="article-entry__title">
-              <a href="writing/peter-serfozo-interview.html">A Gut Feeling on the First Call: A Conversation with Péter Serfőző</a>
-            </h2>
-            <p class="article-entry__deck">Two decades running a studio: reading clients before the work starts, and why compromise kills design.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/peter-serfozo-interview.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">October 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/the-single-question-that-changed-the-outcome.html">The Single Question That Changed the Outcome</a>
-            </h2>
-            <p class="article-entry__deck">There is no magic question. There are moments where the right one changes everything.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/the-single-question-that-changed-the-outcome.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">October 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/transfer-of-value.html">Transfer of Value</a>
-            </h2>
-            <p class="article-entry__deck">A concept is held up by nothing but your conviction until someone uses it.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/transfer-of-value.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">October 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/why-do-we-do-design.html">Why Do We Do Design?</a>
-            </h2>
-            <p class="article-entry__deck">Creative means new, not good. And AI just removed the one tiebreaker designers had left.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/why-do-we-do-design.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">August 2026</span>
-          <div class="article-entry__body">
-            <span class="article-entry__tag">Interview</span>
-            <h2 class="article-entry__title">
-              <a href="writing/brett-wickens-interview.html">Beauty Contest or an Inevitable Story: A Conversation with Brett Wickens</a>
-            </h2>
-            <p class="article-entry__deck">He moved Peter Saville's studio onto the Macintosh in the 1980s. Thirty years later, he names exactly what's been lost in the move to screens.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/brett-wickens-interview.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">August 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/repetition-is-key-for-frameworks.html">Knowing something and knowing it under pressure are two different kinds.</a>
-            </h2>
-            <p class="article-entry__deck">Knowing a framework calmly and running it under pressure are two different skills.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/repetition-is-key-for-frameworks.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">August 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/dont-be-the-stain-remover-agent.html">Don't Be the Stain Remover Agent</a>
-            </h2>
-            <p class="article-entry__deck">Unsolicited help still lands as an intrusion — even when the product works.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/dont-be-the-stain-remover-agent.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">July 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/being-right-is-not-the-currency-in-design.html">Being Right Is Not the Currency in Design</a>
-            </h2>
-            <p class="article-entry__deck">A detailed brief isn't help — it's a solved problem with no room left for design.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/being-right-is-not-the-currency-in-design.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">July 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/reading-the-room-the-glass-of-water.html">Reading the Room, Part One: The Glass of Water</a>
-            </h2>
-            <p class="article-entry__deck">Before a client says anything real, the room has already told you how the project will go.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/reading-the-room-the-glass-of-water.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">July 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/dont-argue-with-the-gut-redirect-it.html">Don't Argue With the Gut. Redirect It.</a>
-            </h2>
-            <p class="article-entry__deck">More justification doesn't clear a decision-maker's doubt. It adds noise.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/dont-argue-with-the-gut-redirect-it.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">July 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/dont-brood-over-it-pick-up-the-phone.html">Don't Brood Over It. Just Pick Up the Phone and Have a Conversation</a>
-            </h2>
-            <p class="article-entry__deck">Forty-eight comments aren't a to-do list. They're one message with a shape and a weight.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/dont-brood-over-it-pick-up-the-phone.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">July 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/home-office-and-online-meetings.html">Home Office and Online Meetings In, Small but Important Conversations Out</a>
-            </h2>
-            <p class="article-entry__deck">Every conversation at work has become an event. The ones that didn't warrant a calendar slot have simply stopped happening.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/home-office-and-online-meetings.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">July 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/the-work-does-not-speak-for-itself.html">The Work Does Not Speak for Itself</a>
-            </h2>
-            <p class="article-entry__deck">Expecting clients to read design the way you do is the first mistake. Here's what happens instead.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/the-work-does-not-speak-for-itself.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">June 2026</span>
-          <div class="article-entry__body">
-            <span class="article-entry__tag">Interview</span>
-            <h2 class="article-entry__title">
-              <a href="writing/spiekermann-interview.html">Before the Meeting: A Conversation with Erik Spiekermann</a>
-            </h2>
-            <p class="article-entry__deck">On studio culture, the conversations that happen on staircases, and what designers lose when they stop being in the same room.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/spiekermann-interview.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">June 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/why-show-three-concepts-instead-of-one.html">Why Do We Feel the Need to Show Three Concepts Instead of One?</a>
-            </h2>
-            <p class="article-entry__deck">Three concepts isn't a methodology. It's a fear response.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/why-show-three-concepts-instead-of-one.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/ai-pocs-are-the-new-briefs.html">AI POCs Are the New Briefs</a>
-            </h2>
-            <p class="article-entry__deck">Your client built your brief in Claude. They just don't know it yet.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/ai-pocs-are-the-new-briefs.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/task-lists-dont-build-products.html">Task Lists Don't Build Products. Conversations Do.</a>
-            </h2>
-            <p class="article-entry__deck">What travels between departments isn't a project. It's a task list — and that gap is where products go wrong.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/task-lists-dont-build-products.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/agencies-must-price-the-outcome.html">Agencies Must Price the Outcome, Not the Output</a>
-            </h2>
-            <p class="article-entry__deck">The moment you start defending your price, you've already lost the negotiation.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/agencies-must-price-the-outcome.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/the-freelancers-real-problem-isnt-pricing.html">The Freelancer's Real Problem Isn't Pricing. It's Client Fit.</a>
-            </h2>
-            <p class="article-entry__deck">The scarcity mindset is the real problem. Not your pricing. Not your portfolio.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/the-freelancers-real-problem-isnt-pricing.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/why-corporate-design-leaders-lose-influence.html">Why Corporate Design Leaders Lose Influence (And How to Get It Back)</a>
-            </h2>
-            <p class="article-entry__deck">You have a seat at the table. Somehow you still have no control over the decisions that get made.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/why-corporate-design-leaders-lose-influence.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/meetings-are-for-declarations.html">Meetings Are for Declarations, Not for Decisions</a>
-            </h2>
-            <p class="article-entry__deck">The meeting was already decided before anyone walked in. The question is whether you designed the outcome.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/meetings-are-for-declarations.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">May 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/the-skill-designers-cant-automate.html">The Skill Designers Can't Automate</a>
-            </h2>
-            <p class="article-entry__deck">Why AI didn't replace designers — it removed their invisible line of defense.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/the-skill-designers-cant-automate.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
-      <div class="article-entry reveal">
-        <span class="hairline"></span>
-        <div class="article-entry__inner">
-          <span class="article-entry__date">April 2026</span>
-          <div class="article-entry__body">
-            <h2 class="article-entry__title">
-              <a href="writing/why-decision-design-exists.html">Why Decision Design Exists</a>
-            </h2>
-            <p class="article-entry__deck">Most design problems are not design problems. They are conversation problems that happened before anyone opened a file.</p>
-          </div>
-          <a class="cta cta--small article-entry__link" href="writing/why-decision-design-exists.html">Read<span class="cta__arrow">→</span></a>
-        </div>
-        <span class="hairline"></span>
-      </div>
-
+    <div class="qgrid qgrid--4 reveal">
+      <a class="qtile qtile--plain tr" href="money.html">
+        <span class="qtile__n">01</span>
+        <h2 class="qtile__q">&ldquo;I can&rsquo;t hold my price.&rdquo;</h2>
+        <span class="qtile__count">4 articles</span>
+      </a>
+      <a class="qtile qtile--plain tr" href="clients.html">
+        <span class="qtile__n">02</span>
+        <h2 class="qtile__q">&ldquo;I don&rsquo;t know where the next one comes from.&rdquo;</h2>
+        <span class="qtile__count">5 articles</span>
+      </a>
+      <a class="qtile qtile--plain tr" href="influence.html">
+        <span class="qtile__n">03</span>
+        <h2 class="qtile__q">&ldquo;I&rsquo;m in every decision and carry no weight.&rdquo;</h2>
+        <span class="qtile__count">10 articles</span>
+      </a>
+      <a class="qtile qtile--plain" href="ai.html">
+        <span class="qtile__n">04</span>
+        <h2 class="qtile__q">&ldquo;Where do I stand when AI does the work?&rdquo;</h2>
+        <span class="qtile__count">7 articles</span>
+      </a>
     </div>
   </div>
 </section>
 
-<footer class="footer">
+<section class="section section--all" data-screen-label="03 Writing — All articles">
+  <div class="container">
+      <span class="rule80"></span>
+      <span class="eyebrow all__eyebrow">All articles</span>
+          
+      <div class="entries" id="writing-list">
+        <a class="entry" data-topic="04" href="writing/surviving-in-the-ai-era-as-a-creative.html">
+          <span class="entry__date">November 2026</span>
+          <span class="entry__title">Surviving in the AI Era as a Creative</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="04" href="writing/information-is-not-experience.html">
+          <span class="entry__date">November 2026</span>
+          <span class="entry__title">Information Is Not Experience</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="04" href="writing/taste-comes-from-the-craft.html">
+          <span class="entry__date">November 2026</span>
+          <span class="entry__title">Taste Comes From the Craft</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="04" href="writing/the-bottleneck-was-never-production.html">
+          <span class="entry__date">November 2026</span>
+          <span class="entry__title">The bottleneck was never production</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="02" href="writing/peter-serfozo-interview.html">
+          <span class="entry__date">October 2026</span>
+          <span class="entry__title">A Gut Feeling on the First Call: A Conversation with Péter Serfőző</span>
+          <span class="entry__tag">02</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/the-single-question-that-changed-the-outcome.html">
+          <span class="entry__date">October 2026</span>
+          <span class="entry__title">The Single Question That Changed the Outcome</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="01" href="writing/transfer-of-value.html">
+          <span class="entry__date">October 2026</span>
+          <span class="entry__title">Transfer of Value</span>
+          <span class="entry__tag">01</span>
+        </a>
+        <a class="entry" data-topic="04" href="writing/why-do-we-do-design.html">
+          <span class="entry__date">October 2026</span>
+          <span class="entry__title">Why Do We Do Design?</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="02" href="writing/brett-wickens-interview.html">
+          <span class="entry__date">August 2026</span>
+          <span class="entry__title">Beauty Contest or an Inevitable Story: A Conversation with Brett Wickens</span>
+          <span class="entry__tag">02</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/repetition-is-key-for-frameworks.html">
+          <span class="entry__date">August 2026</span>
+          <span class="entry__title">Knowing something and knowing it under pressure are two different kinds.</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="02" href="writing/dont-be-the-stain-remover-agent.html">
+          <span class="entry__date">August 2026</span>
+          <span class="entry__title">Don't Be the Stain Remover Agent</span>
+          <span class="entry__tag">02</span>
+        </a>
+        <a class="entry" data-topic="01" href="writing/being-right-is-not-the-currency-in-design.html">
+          <span class="entry__date">July 2026</span>
+          <span class="entry__title">Being Right Is Not the Currency in Design</span>
+          <span class="entry__tag">01</span>
+        </a>
+        <a class="entry" data-topic="02" href="writing/reading-the-room-the-glass-of-water.html">
+          <span class="entry__date">July 2026</span>
+          <span class="entry__title">Reading the Room, Part One: The Glass of Water</span>
+          <span class="entry__tag">02</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/dont-argue-with-the-gut-redirect-it.html">
+          <span class="entry__date">July 2026</span>
+          <span class="entry__title">Don't Argue With the Gut. Redirect It.</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/dont-brood-over-it-pick-up-the-phone.html">
+          <span class="entry__date">July 2026</span>
+          <span class="entry__title">Don't Brood Over It. Just Pick Up the Phone and Have a Conversation</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/home-office-and-online-meetings.html">
+          <span class="entry__date">July 2026</span>
+          <span class="entry__title">Home Office and Online Meetings In, Small but Important Conversations Out</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/the-work-does-not-speak-for-itself.html">
+          <span class="entry__date">July 2026</span>
+          <span class="entry__title">The Work Does Not Speak for Itself</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/spiekermann-interview.html">
+          <span class="entry__date">June 2026</span>
+          <span class="entry__title">Before the Meeting: A Conversation with Erik Spiekermann</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="01" href="writing/why-show-three-concepts-instead-of-one.html">
+          <span class="entry__date">June 2026</span>
+          <span class="entry__title">Why Do We Feel the Need to Show Three Concepts Instead of One?</span>
+          <span class="entry__tag">01</span>
+        </a>
+        <a class="entry" data-topic="04" href="writing/ai-pocs-are-the-new-briefs.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">AI POCs Are the New Briefs</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/task-lists-dont-build-products.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">Task Lists Don't Build Products. Conversations Do.</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="01" href="writing/agencies-must-price-the-outcome.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">Agencies Must Price the Outcome, Not the Output</span>
+          <span class="entry__tag">01</span>
+        </a>
+        <a class="entry" data-topic="02" href="writing/the-freelancers-real-problem-isnt-pricing.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">The Freelancer's Real Problem Isn't Pricing. It's Client Fit.</span>
+          <span class="entry__tag">02</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/why-corporate-design-leaders-lose-influence.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">Why Corporate Design Leaders Lose Influence (And How to Get It Back)</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="03" href="writing/meetings-are-for-declarations.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">Meetings Are for Declarations, Not for Decisions</span>
+          <span class="entry__tag">03</span>
+        </a>
+        <a class="entry" data-topic="04" href="writing/the-skill-designers-cant-automate.html">
+          <span class="entry__date">May 2026</span>
+          <span class="entry__title">The Skill Designers Can't Automate</span>
+          <span class="entry__tag">04</span>
+        </a>
+        <a class="entry" data-topic="none" href="writing/why-decision-design-exists.html">
+          <span class="entry__date">April 2026</span>
+          <span class="entry__title">Why Decision Design Exists</span>
+        </a>
+      </div>
+</section>
+
+<footer class="footer" data-screen-label="Footer">
   <div class="container">
     <div class="footer__row">
       <div class="footer__col">
         <div class="footer__brand">dragusdesign.com</div>
-        <p style="font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 300; color: #A09880; letter-spacing: 0.05em; margin-top: 6px;">Shaping the space between the practice of design and the decisions about it.</p>
+        <p class="footer__tag">Your design work is great. Your business should be too.</p>
       </div>
       <div class="footer__col">
+        <h4>The four questions</h4>
         <ul>
-          <li><a href="writing.html">Writing</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="money.html">01 &mdash; Money</a></li>
+          <li><a href="clients.html">02 &mdash; Clients</a></li>
+          <li><a href="influence.html">03 &mdash; Influence</a></li>
+          <li><a href="ai.html">04 &mdash; AI</a></li>
         </ul>
       </div>
       <div class="footer__col">
+        <h4>The practice</h4>
+        <ul>
+          <li><a href="writing.html">Writing</a></li>
+          <li><a href="conversations.html">Conversations</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Work and contact</h4>
+        <ul>
+          <li><a href="diagnostic.html">The Diagnostic</a></li>
+          <li><a href="contact.html">Write to me</a></li>
+          <li><a href="hu.html">Magyarul</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Elsewhere</h4>
         <ul>
           <li><a href="mailto:adam@dragusdesign.com">adam@dragusdesign.com</a></li>
           <li><a href="https://www.linkedin.com/in/adamdragus/" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="/feed.xml">RSS</a></li>
         </ul>
       </div>
-      <div class="footer__col">
-        <ul>
-        </ul>
-      </div>
     </div>
     <div class="footer__legal">
-      <span>© 2026 Ádám Drágus. All rights reserved.</span>
+      <span>&copy; 2026 Ádám Drágus. All rights reserved.</span>
     </div>
   </div>
 </footer>
 
-<div class="page-marker"><span class="num">W</span>Writing</div>
 </main>
 </body>
 </html>

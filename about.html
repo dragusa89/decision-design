@@ -4,12 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <!-- Primary Meta Tags -->
-<meta name="title" content="Decision Design — Ádám Drágus">
-<meta name="description" content="Ádám Drágus is the founder of Decision Design — a practice for designers, agencies, and design leaders navigating the decisions that shape their work.">
+<meta name="title" content="About — Ádám Drágus">
+<meta name="description" content="Ádám Drágus, design strategist in Budapest. Six years in-house, four on my own, four with an agency — and the decisions that mattered were never made at the design review. That gap is the work now.">
 <meta name="author" content="Ádám Drágus">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://dragusdesign.com/about">
-<link rel="alternate" type="application/rss+xml" title="Decision Design — Ádám Drágus" href="https://dragusdesign.com/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Ádám Drágus" href="https://dragusdesign.com/feed.xml">
 
 <!-- Favicon -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -18,22 +18,22 @@
 <!-- Open Graph / LinkedIn / Facebook / WhatsApp -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dragusdesign.com/about">
-<meta property="og:title" content="Decision Design — Ádám Drágus">
-<meta property="og:description" content="Ádám Drágus is the founder of Decision Design — a practice for designers, agencies, and design leaders navigating the decisions that shape their work.">
+<meta property="og:title" content="About — Ádám Drágus">
+<meta property="og:description" content="Ádám Drágus, design strategist in Budapest. Six years in-house, four on my own, four with an agency — and the decisions that mattered were never made at the design review. That gap is the work now.">
 <meta property="og:image" content="https://dragusdesign.com/assets/social-share.png">
 <meta property="og:locale" content="en_GB">
-<meta property="og:site_name" content="Decision Design">
+<meta property="og:site_name" content="dragusdesign.com">
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://dragusdesign.com/about">
-<meta name="twitter:title" content="Decision Design — Ádám Drágus">
-<meta name="twitter:description" content="Ádám Drágus is the founder of Decision Design — a practice for designers, agencies, and design leaders navigating the decisions that shape their work.">
+<meta name="twitter:title" content="About — Ádám Drágus">
+<meta name="twitter:description" content="Ádám Drágus, design strategist in Budapest. Six years in-house, four on my own, four with an agency — and the decisions that mattered were never made at the design review. That gap is the work now.">
 <meta name="twitter:image" content="https://dragusdesign.com/assets/social-share.png">
-<title>About — Decision Design</title>
+<title>About — dragusdesign.com</title>
 <link rel="stylesheet" href="styles.css" />
-<style>.hero h1 { font-size: 48px; } @media (max-width: 768px) { .hero h1 { font-size: 34px; } }</style>
 <script src="site.js" defer></script>
+<script src="hero-canvas.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VHQS68PFT"></script>
 <script>
@@ -42,162 +42,193 @@
   gtag('js', new Date());
   gtag('config', 'G-9VHQS68PFT');
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Ádám Drágus",
-  "url": "https://dragusdesign.com/about",
-  "jobTitle": "Founder, Decision Design",
-  "description": "Ádám Drágus is the founder of Decision Design — a practice for designers, agencies, and design leaders navigating the decisions that shape their work.",
-  "sameAs": ["https://www.linkedin.com/in/adamdragus/"]
-}
-</script>
 </head>
 <body>
-
-<header class="nav">
-  <a class="nav__brand" href="index.html">dragusdesign.com</a>
-  <nav class="nav__links" aria-label="Primary">
-    <a class="nav__link" href="writing.html">Writing</a>
-    <a class="nav__link is-active" href="about.html">About</a>
-    <a class="nav__link" href="contact.html">Contact</a>
-  </nav>
-  <button class="nav__menu-toggle">Menu</button>
-</header>
-
 <aside class="mobile-nav">
   <div class="mobile-nav__close-row"><button class="link-ghost" data-close>Close</button></div>
   <div class="mobile-nav__links">
     <a class="mobile-nav__link" href="writing.html">Writing</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="money.html">01 &mdash; Money</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="clients.html">02 &mdash; Clients</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="influence.html">03 &mdash; Influence</a>
+    <a class="mobile-nav__link mobile-nav__link--sub" href="ai.html">04 &mdash; AI</a>
+    <a class="mobile-nav__link" href="conversations.html">Conversations</a>
     <a class="mobile-nav__link is-active" href="about.html">About</a>
-    <a class="mobile-nav__link" href="contact.html">Contact</a>
+    <a class="mobile-nav__link" href="diagnostic.html">The Diagnostic</a>
+    <a class="mobile-nav__link" href="contact.html">Write to me</a>
   </div>
 </aside>
 
-<main>
-<section class="hero hero--with-portrait container" data-screen-label="01 About — Hero">
-  <div class="hero__col">
+<header class="nav" data-screen-label="Nav">
+  <a class="nav__brand" href="index.html" aria-label="dragusdesign.com">dragusdesign.com</a>
+  <nav class="nav__links" aria-label="Primary">
+    <div class="nav__item">
+      <a class="nav__link" href="writing.html">Writing</a>
+      <div class="nav__menu">
+        <a class="nav__menu-link" href="money.html">01 &mdash; Money</a>
+        <a class="nav__menu-link" href="clients.html">02 &mdash; Clients</a>
+        <a class="nav__menu-link" href="influence.html">03 &mdash; Influence</a>
+        <a class="nav__menu-link" href="ai.html">04 &mdash; AI</a>
+        <a class="nav__menu-link nav__menu-link--all" href="writing.html">All articles</a>
+      </div>
+    </div>
+    <a class="nav__link" href="conversations.html">Conversations</a>
+    <a class="nav__link is-active" href="about.html">About</a>
+    <a class="nav__cta" href="contact.html">Write to me</a>
+  </nav>
+  <button class="nav__menu-toggle" aria-label="Open menu">Menu</button>
+</header>
+
+<div class="hero-field">
+<section class="section section--hero section--hero-about" data-screen-label="01 About — Who">
+  <canvas class="hero-canvas" data-field="path" data-mask="right" data-density="1" data-intensity="1" aria-hidden="true"></canvas>
+  <div class="container">
     <div class="reveal"><span class="eyebrow hero__eyebrow">About</span></div>
-    <h1 class="reveal" style="--reveal-delay:120ms">
-      Where design's influence is lost — and how to get it back.
-    </h1>
-    <div class="reveal" style="--reveal-delay:190ms; margin: 44px 0 0;">
-      <span class="hairline"></span>
-      <span class="label">What it is</span>
+    <h1 class="reveal" style="--reveal-delay:120ms">When the next step isn&rsquo;t obvious.</h1>
+    <div class="about-row">
+      <figure class="about-figure reveal" style="--reveal-delay:220ms">
+        <img src="assets/adam-dragus-ceu.jpg" alt="&Aacute;d&aacute;m Dr&aacute;gus speaking at CEU, Budapest" />
+        <figcaption>
+          <span class="about-figure__name">&Aacute;d&aacute;m Dr&aacute;gus</span>
+          <span class="about-figure__place">Budapest</span>
+        </figcaption>
+      </figure>
+      <div class="about-body prose reveal" style="--reveal-delay:300ms">
+        <p class="prose__lead">That is what interests me. The problematic situations: a price that can&rsquo;t be held, the wrong client fit, a design decision overwritten, our relevance in the AI era.</p>
+        <span class="rule80"></span>
+        <p>Six years in-house. Four on my own. Four with an agency. Illustration, identity, packaging, campaigns, websites, applications. First I made the work, then I led it, then I sat across from the client explaining why it mattered. That last part is where I learned the most.</p>
+        <p>I am an identity designer by heart. The habit stayed: what is this thing supposed to mean, to whom, and what does it cost when that lands wrong. Brand, marketing, product &mdash; not three separate conversations for me.</p>
+        <p>The decisions that mattered were never made at the design review. The designers around me had no training for that. Neither did I, for a long time. That gap is the work now.</p>
+      </div>
     </div>
-    <div class="prose reveal" style="--reveal-delay:220ms; max-width:580px; margin: 32px 0 44px;">
-      <p>Decision Design is a toolkit for transmitting subjective value, and a methodology for making it understood.</p>
-      <p>Design decisions rarely get made where they formally should. They happen outside the room — in other meetings, in email threads, in conversations you were not part of. Everyone arrives with an agenda, and the strongest one already formed in someone's head before anyone sat down. A meeting is not a negotiation. It is a declaration.</p>
-      <p>The work is making sure the value of what you have made survives that journey intact.</p>
-    </div>
-    <p class="hero__lede reveal" style="--reveal-delay:260ms; max-width:580px;">
-      Most designers are trained to make things. I got obsessed with something different: the invisible moments before the making — where outcomes are actually shaped, without design having a voice. That obsession became Decision Design.
-    </p>
   </div>
-
-  <figure class="portrait-card reveal" style="--reveal-delay:380ms">
-    <div class="portrait-card__frame" role="img" aria-label="Ádám Drágus in conversation, Budapest">
-      <img class="portrait-card__photo" src="assets/adam-dragus-portrait.png" alt="Ádám Drágus" />
-      <span class="portrait-card__reg portrait-card__reg--tl"></span>
-      <span class="portrait-card__reg portrait-card__reg--tr"></span>
-      <span class="portrait-card__reg portrait-card__reg--bl"></span>
-      <span class="portrait-card__reg portrait-card__reg--br"></span>
-    </div>
-    <figcaption class="portrait-card__cap">
-      <span>Ádám Drágus</span>
-      <span class="num">est. 2026 · Budapest</span>
-    </figcaption>
-  </figure>
 </section>
+</div>
 
-<hr class="divider" />
-
-<section class="section" data-screen-label="02 About — Background">
+<section class="section surface" data-screen-label="03 About — Interviews and writing">
   <div class="container">
-    <div class="split">
-      <div class="split__label reveal">
-        <span class="hairline"></span>
-        <span class="label">Background</span>
-      </div>
-      <div class="split__body prose reveal" style="--reveal-delay:160ms">
-        <p>I've spent over a decade in design — as a practitioner, a lead, and eventually the person sitting across from clients trying to explain why the work matters. That last part is what changed everything.</p>
-        <p>The decisions that shaped outcomes were never made at the design review. They were made in conversations I wasn't in, over assumptions I didn't know existed, by people who had no framework for evaluating what good design actually does. And the designers I worked with — talented, rigorous people — had no training for that reality. Neither did I, for a long time.</p>
-        <p>Decision Design is what I built to close that gap. Not a methodology. A practice I use, and now share with the designers and design leaders who are ready to operate at that level.</p>
+    <div class="stack">
+      <span class="rule80"></span>
+      <span class="eyebrow sec__eyebrow">Interviews and writing</span>
+      <div class="stack__body prose reveal">
+        <p>Three long interviews so far. Erik Spiekermann, Brett Wickens, P&eacute;ter Serf&#337;z&#337; &mdash; thirty years each of making these decisions. Each one shows the method instead of describing it.</p>
+        <p>Twenty-seven articles, written since April 2026.</p>
+        <p style="margin-top:36px">
+          <a class="cta" href="conversations.html">Read the conversations <span class="cta__arrow">&rarr;</span></a>
+        </p>
       </div>
     </div>
   </div>
 </section>
 
-
-
-
-<section class="section surface" data-screen-label="04 About — Conversation">
+<section class="section" data-screen-label="04 About — Speaking">
   <div class="container">
-    <div class="split">
-      <div class="split__label reveal">
-        <span class="hairline"></span>
-        <span class="label">Start a conversation</span>
-        <h2 style="font-weight: 300; margin-top: 24px;">Dealing with something<br/>like this yourself?</h2>
-        <p class="form-lede">If any of this sounds familiar — describe your situation. I read every message personally and write back.</p>
+    <div class="stack">
+      <span class="rule80"></span>
+      <span class="eyebrow sec__eyebrow">Speaking</span>
+      <div class="stack__body reveal">
+        <p class="prose__p">I speak about where design loses its influence inside a company, and about the decisions that happen before the work starts. One talk, two cases. For design teams, and for the people who brief them.</p>
+        <ul class="talks">
+          <li class="talk">
+            <span class="talk__when">October 2026</span>
+            <span class="talk__what">Service Design Day Budapest <span class="talk__note">&mdash; Central European University</span></span>
+          </li>
+          <li class="talk">
+            <span class="talk__when">February 2026</span>
+            <span class="talk__what">Product Design Talks, Budapest <span class="talk__note">&mdash; talk and panel</span></span>
+          </li>
+          <li class="talk">
+            <span class="talk__when">2026</span>
+            <span class="talk__what">Compass AI &amp; Tech Summit, Budapest</span>
+          </li>
+        </ul>
+        <p class="note-italic">For speaking enquiries, <a href="contact.html" style="color:var(--gold)">write to me</a>.</p>
       </div>
-      <form class="booking-form reveal" name="conversation-request-about" data-netlify="true" netlify-honeypot="bot-field" style="--reveal-delay:160ms">
-        <input type="hidden" name="form-name" value="conversation-request-about" />
-        <p class="bot-trap" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-        <div class="ff-field">
-          <label for="ca-name">Your name *</label>
-          <input id="ca-name" name="name" type="text" required autocomplete="name" />
-        </div>
-        <div class="ff-field">
-          <label for="ca-email">Email *</label>
-          <input id="ca-email" name="email" type="email" required autocomplete="email" />
-        </div>
-        <div class="ff-field">
-          <label for="ca-situation">What's going on? Tell me about your situation.</label>
-          <textarea id="ca-situation" name="situation" rows="6" required></textarea>
-        </div>
-        <div class="ff-actions">
-          <button type="submit" class="cta cta--solid">Send<span class="cta__arrow">→</span></button>
-        </div>
-        <p class="ff-sent">Thank you. I'll read this and write back. — <em>Á.</em></p>
-      </form>
     </div>
   </div>
 </section>
 
-<footer class="footer">
+<section class="section surface" data-screen-label="05 About — The newsletter">
+  <div class="container">
+    <div class="stack">
+      <span class="rule80"></span>
+      <span class="eyebrow sec__eyebrow">The newsletter</span>
+      <div class="stack__body stack__body--wide reveal">
+        <div class="nl-row">
+        <div>
+        <p class="prose__p">One article every other week. About the decisions that happen before design gets a voice. No course, no funnel.</p>
+        <p class="note-italic">A book is coming from the same material. No title, no date, nothing to pre-order. This is the waiting list.</p>
+        </div>
+        <form class="booking-form booking-form--inline" name="newsletter" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter" />
+          <p class="bot-trap" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="ff-field">
+            <label for="nl-email">Email address</label>
+            <input id="nl-email" name="email" type="email" placeholder="Email address" required autocomplete="email" />
+          </div>
+          <div class="ff-actions">
+            <button type="submit" class="cta cta--solid">Subscribe<span class="cta__arrow">&rarr;</span></button>
+          </div>
+        </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--closing" data-screen-label="06 About — The Diagnostic">
+  <div class="container">
+    <div class="closing">
+      <h2 class="closing__title">I also run one paid format:<br/><em>The Diagnostic.</em></h2>
+      <a class="cta" href="diagnostic.html">What it is <span class="cta__arrow">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+<footer class="footer" data-screen-label="Footer">
   <div class="container">
     <div class="footer__row">
       <div class="footer__col">
         <div class="footer__brand">dragusdesign.com</div>
-        <p style="font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 300; color: #A09880; letter-spacing: 0.05em; margin-top: 6px;">Shaping the space between the practice of design and the decisions about it.</p>
+        <p class="footer__tag">Your design work is great. Your business should be too.</p>
       </div>
       <div class="footer__col">
+        <h4>The four questions</h4>
         <ul>
-          <li><a href="writing.html">Writing</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="money.html">01 &mdash; Money</a></li>
+          <li><a href="clients.html">02 &mdash; Clients</a></li>
+          <li><a href="influence.html">03 &mdash; Influence</a></li>
+          <li><a href="ai.html">04 &mdash; AI</a></li>
         </ul>
       </div>
       <div class="footer__col">
+        <h4>The practice</h4>
+        <ul>
+          <li><a href="writing.html">Writing</a></li>
+          <li><a href="conversations.html">Conversations</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Work and contact</h4>
+        <ul>
+          <li><a href="diagnostic.html">The Diagnostic</a></li>
+          <li><a href="contact.html">Write to me</a></li>
+          <li><a href="hu.html">Magyarul</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Elsewhere</h4>
         <ul>
           <li><a href="mailto:adam@dragusdesign.com">adam@dragusdesign.com</a></li>
           <li><a href="https://www.linkedin.com/in/adamdragus/" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="/feed.xml">RSS</a></li>
         </ul>
       </div>
-      <div class="footer__col">
-        <ul>
-        </ul>
-      </div>
     </div>
     <div class="footer__legal">
-      <span>© 2026 Ádám Drágus. All rights reserved.</span>
+      <span>&copy; 2026 Ádám Drágus. All rights reserved.</span>
     </div>
   </div>
 </footer>
-
-<div class="page-marker"><span class="num">03</span>About</div>
-</main>
 </body>
 </html>
