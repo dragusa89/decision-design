@@ -2261,3 +2261,15 @@ a { color: inherit; text-decoration: none; }
 
 /* Five footer columns now the four questions have their own */
 @media (max-width: 1100px) { .footer__row { gap: 36px 40px; } .footer__col { flex: 0 1 auto; } }
+
+
+/* The home page shows the top of the four questions before the fold, so the
+   reader meets them without being asked to scroll first. */
+.hero--home { padding-top: 150px; padding-bottom: 56px; }
+.section--tight { padding-top: 48px; }
+
+@media (max-width: 1100px) { .hero--home { padding-top: 120px; } }
+@media (max-width: 880px) {
+  .hero--home { padding-top: 96px; padding-bottom: 40px; }
+  .section--tight { padding-top: 32px; }
+}
