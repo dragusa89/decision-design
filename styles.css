@@ -2945,3 +2945,68 @@ a { color: inherit; text-decoration: none; }
   .talk--media .talk__what { flex-wrap: wrap; gap: 14px; }
   .talk__shot { flex: 0 0 120px; }
 }
+
+/* Testimonials ----------------------------------------------------------- */
+
+.quotes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 56px 64px;
+}
+.quote { display: flex; flex-direction: column; }
+.quote__text {
+  margin: 0 0 28px;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--heading);
+  flex: 1;
+  position: relative;
+  padding-top: 26px;
+}
+.quote__text::before {
+  content: "\201C";
+  position: absolute;
+  top: -6px;
+  left: -2px;
+  font-family: var(--serif);
+  font-style: normal;
+  font-size: 54px;
+  line-height: 1;
+  color: #8a6b2a;
+}
+.quote__who { display: flex; align-items: center; gap: 16px; }
+.quote__face {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  filter: grayscale(1) contrast(1.03);
+}
+.quote__id { display: block; min-width: 0; }
+.quote__name {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--white);
+}
+.quote__role {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+@media (max-width: 880px) {
+  .quotes { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .quote__text { font-size: 17px; }
+}
