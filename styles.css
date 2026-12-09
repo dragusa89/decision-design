@@ -2795,12 +2795,55 @@ a { color: inherit; text-decoration: none; }
 .talk__link:hover, .talk__link:focus-visible { color: var(--white); border-color: var(--gold); }
 
 .talk-card {
-  display: block;
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
   border: 1px solid var(--border);
-  padding: 36px 40px 32px;
-  max-width: 760px;
+  max-width: 860px;
+  overflow: hidden;
   transition: border-color 220ms ease, background 220ms ease;
 }
+.talk-card__shot {
+  position: relative;
+  display: block;
+  align-self: stretch;
+  overflow: hidden;
+  background: #0c0b09;
+}
+.talk-card__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.72) contrast(1.04) brightness(0.88);
+  transition: filter 260ms ease, transform 420ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.talk-card__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 54px;
+  height: 54px;
+  margin: -27px 0 0 -27px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: rgba(12, 11, 9, 0.55);
+  transition: background 260ms ease;
+}
+.talk-card__play::after {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 17px;
+  border-style: solid;
+  border-width: 10px 0 10px 16px;
+  border-color: transparent transparent transparent var(--gold);
+}
+.talk-card:hover .talk-card__shot img,
+.talk-card:focus-visible .talk-card__shot img { filter: saturate(0.95) contrast(1.04) brightness(1); transform: scale(1.03); }
+.talk-card:hover .talk-card__play { background: rgba(12, 11, 9, 0.2); }
+.talk-card__body { display: block; padding: 32px 36px 28px; }
 .talk-card:hover, .talk-card:focus-visible { border-color: #8a6b2a; background: rgba(201, 168, 76, 0.03); }
 .talk-card__meta {
   display: block;
@@ -2814,7 +2857,7 @@ a { color: inherit; text-decoration: none; }
 .talk-card__title {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(22px, 2.4vw, 28px);
+  font-size: clamp(20px, 2vw, 25px);
   line-height: 1.25;
   color: var(--white);
   margin: 0 0 16px;
@@ -2829,5 +2872,7 @@ a { color: inherit; text-decoration: none; }
 }
 .talk-card__go { color: var(--gold); }
 @media (max-width: 880px) {
-  .talk-card { padding: 28px 24px 24px; }
+  .talk-card { grid-template-columns: minmax(0, 1fr); }
+  .talk-card__shot { aspect-ratio: 16 / 9; }
+  .talk-card__body { padding: 24px 22px 22px; }
 }
