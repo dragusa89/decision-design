@@ -2844,6 +2844,9 @@ a { color: inherit; text-decoration: none; }
 .talk-card:focus-visible .talk-card__shot img { filter: saturate(0.95) contrast(1.04) brightness(1); transform: scale(1.03); }
 .talk-card:hover .talk-card__play { background: rgba(12, 11, 9, 0.2); }
 .talk-card__body { display: block; padding: 32px 36px 28px; }
+.talk-card__title a { color: inherit; }
+.talk-card__title a:hover, .talk-card__title a:focus-visible { color: var(--gold); }
+.talk-card__go { display: inline-block; }
 .talk-card:hover, .talk-card:focus-visible { border-color: #8a6b2a; background: rgba(201, 168, 76, 0.03); }
 .talk-card__meta {
   display: block;
@@ -2875,4 +2878,23 @@ a { color: inherit; text-decoration: none; }
   .talk-card { grid-template-columns: minmax(0, 1fr); }
   .talk-card__shot { aspect-ratio: 16 / 9; }
   .talk-card__body { padding: 24px 22px 22px; }
+}
+
+.talk-card__credit {
+  margin: 0 0 24px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 52ch;
+}
+.talk-card__credit a, .talk__credit a { color: var(--gold); border-bottom: 1px solid #8a6b2a; }
+.talk__credit {
+  display: block;
+  margin-top: 10px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--muted);
 }
