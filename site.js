@@ -84,25 +84,39 @@
   }
 
   function initCopyButtons() {
-    document.querySelectorAll('.copy-btn[data-copy]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var text = btn.getAttribute('data-copy');
-        var done = function () {
-          var orig = btn.dataset.label || btn.textContent;
-          btn.dataset.label = orig;
-          btn.textContent = 'Copied';
-          btn.classList.add('is-copied');
+    document.querySelectorAll('[data-copy]').forEach(function (el) {
+      var isLink = el.tagName === 'A';
+      el.addEventListener('click', function (e) {
+        var text = el.getAttribute('data-copy');
+        // The address itself copies too, so stop the mailto from opening.
+        if (isLink) e.preventDefault();
+
+        // Feedback always lands on the Copy label beside the address.
+        var badge = el.classList.contains('copy-btn')
+          ? el
+          : (el.parentNode && el.parentNode.querySelector('.copy-btn'));
+
+        var flash = function () {
+          if (!badge) return;
+          var orig = badge.dataset.label || badge.textContent;
+          badge.dataset.label = orig;
+          badge.textContent = 'Copied';
+          badge.classList.add('is-copied');
           setTimeout(function () {
-            btn.textContent = orig;
-            btn.classList.remove('is-copied');
+            badge.textContent = orig;
+            badge.classList.remove('is-copied');
           }, 2000);
         };
+
+        // No clipboard (old browser, or not served over HTTPS): open mail.
+        var fallback = function () {
+          window.location.href = isLink ? el.getAttribute('href') : 'mailto:' + text;
+        };
+
         if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(text).then(done).catch(function () {
-            window.location.href = 'mailto:' + text;
-          });
+          navigator.clipboard.writeText(text).then(flash).catch(fallback);
         } else {
-          window.location.href = 'mailto:' + text;
+          fallback();
         }
       });
     });
