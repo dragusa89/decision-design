@@ -2987,7 +2987,6 @@ a { color: inherit; text-decoration: none; }
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
-  filter: grayscale(1) contrast(1.03);
 }
 .quote__id { display: block; min-width: 0; }
 .quote__name {
