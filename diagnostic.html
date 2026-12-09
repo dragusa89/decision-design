@@ -190,10 +190,34 @@
     <div class="booking">
       <div class="booking__lead">
         <h2 class="closing__title">Booking it.</h2>
-        <p class="booking__how">Send me three sentences about the situation and two dates that work. I&rsquo;ll confirm within a day. Nothing to pay until we have spoken.</p>
-        <a class="cta" href="mailto:adam@dragusdesign.com?subject=The%20Diagnostic">adam@dragusdesign.com <span class="cta__arrow">&rarr;</span></a>
+        <p class="booking__how">Three sentences about the situation and two dates that work. I&rsquo;ll confirm within a day. Nothing to pay until we have spoken.</p>
+        <p class="booking__mail"><a href="mailto:adam@dragusdesign.com?subject=The%20Diagnostic">adam@dragusdesign.com</a><button type="button" class="copy-btn" data-copy="adam@dragusdesign.com">Copy</button></p>
+        <p class="booking__aside">Not ready to book? <a href="writing.html">The writing</a> covers the same ground, and the <a href="ai.html#talk">recorded talk</a> shows how I think through a decision out loud.</p>
       </div>
-      <p class="booking__aside">Not ready to book? <a href="writing.html">The writing</a> covers the same ground, and the <a href="ai.html#talk">recorded talk</a> shows how I think through a decision out loud.</p>
+      <form class="booking-form" name="diagnostic" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="diagnostic" />
+        <p class="bot-trap" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+        <div class="ff-field">
+          <label for="dg-name">Your name</label>
+          <input id="dg-name" name="name" type="text" required autocomplete="name" />
+        </div>
+        <div class="ff-field">
+          <label for="dg-email">Email</label>
+          <input id="dg-email" name="email" type="email" required autocomplete="email" />
+        </div>
+        <div class="ff-field">
+          <label for="dg-situation">The situation <em>three sentences is plenty</em></label>
+          <textarea id="dg-situation" name="situation" rows="4" required></textarea>
+        </div>
+        <div class="ff-field">
+          <label for="dg-dates">Two dates that work</label>
+          <input id="dg-dates" name="dates" type="text" required placeholder="e.g. Tue 16th afternoon, Thu 18th morning" />
+        </div>
+        <div class="ff-actions">
+          <button type="submit" class="cta cta--solid">Send<span class="cta__arrow">&rarr;</span></button>
+        </div>
+        <p class="ff-sent" role="status">Thank you &mdash; it reached me. I&rsquo;ll come back within a day with a time.</p>
+      </form>
     </div>
   </div>
 </section>

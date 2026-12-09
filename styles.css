@@ -3019,31 +3019,65 @@ a { color: inherit; text-decoration: none; }
 
 /* The booking ask ------------------------------------------------------- */
 .booking {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 40px 72px;
-  align-items: flex-end;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 56px 72px;
+  align-items: start;
 }
-.booking__lead { flex: 1 1 520px; min-width: 0; }
+.booking__lead { min-width: 0; }
 .booking__how {
-  margin: 20px 0 28px;
+  margin: 20px 0 32px;
   font-size: 16px;
   line-height: 1.7;
   color: var(--body);
-  max-width: 54ch;
+  max-width: 46ch;
 }
+.booking__mail {
+  margin: 0 0 36px;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.5;
+}
+.booking__mail a { color: var(--gold); border-bottom: 1px solid #8a6b2a; padding-bottom: 2px; }
 .booking__aside {
-  flex: 0 1 300px;
   margin: 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
   font-family: var(--serif);
   font-style: italic;
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--body);
+  max-width: 44ch;
 }
 .booking__aside a { color: var(--gold); border-bottom: 1px solid #8a6b2a; }
 @media (max-width: 880px) {
-  .booking { gap: 28px; align-items: flex-start; }
-  .booking__aside { flex-basis: 100%; }
+  .booking { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .booking__mail { font-size: 18px; }
+  .booking__aside { font-size: 16px; }
 }
+
+/* Copy-to-clipboard button beside an address --------------------------- */
+.copy-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  margin-left: 20px;
+  padding: 3px 0;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.copy-btn:hover,
+.copy-btn:focus-visible { color: var(--gold); border-bottom-color: var(--gold); }
+.copy-btn.is-copied { color: var(--gold); border-bottom-color: var(--gold); }
+
