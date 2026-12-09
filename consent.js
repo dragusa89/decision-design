@@ -15,11 +15,11 @@
   var HU = (document.documentElement.lang || 'en').toLowerCase().indexOf('hu') === 0;
 
   var T = HU ? {
-    body: 'Ez az oldal a Google Analytics és a Microsoft Clarity segítségével méri, hogyan használják &mdash; ebbe beletartozik a kattintások és a görgetés névtelen rögzítése. Enélkül is minden működik.',
+    body: 'Ez az oldal a Google Analytics és a Microsoft Clarity segítségével méri, hogyan használják &mdash; ebbe beletartozik a kattintások és a görgetés névtelen rögzítése. Enélkül is minden működik. <a href="/privacy.html">Részletek</a>.',
     accept: 'Rendben',
     decline: 'Nem kérem'
   } : {
-    body: 'This site uses Google Analytics and Microsoft Clarity to see how it is used &mdash; which includes anonymous recording of clicks and scrolling. Everything works without them.',
+    body: 'This site uses Google Analytics and Microsoft Clarity to see how it is used &mdash; which includes anonymous recording of clicks and scrolling. Everything works without them. <a href="/privacy.html">Details</a>.',
     accept: 'Accept',
     decline: 'Decline'
   };
