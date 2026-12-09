@@ -2898,3 +2898,50 @@ a { color: inherit; text-decoration: none; }
   font-size: 13px;
   color: var(--muted);
 }
+
+/* The one talk with a recording carries a still ------------------------- */
+.talk--media .talk__what { display: flex; align-items: flex-start; gap: 20px; }
+.talk__text { display: block; min-width: 0; }
+.talk__shot {
+  position: relative;
+  display: block;
+  flex: 0 0 150px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: border-color 220ms ease;
+}
+.talk__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  filter: saturate(0.7) brightness(0.85);
+  transition: filter 260ms ease;
+}
+.talk__shot:hover, .talk__shot:focus-visible { border-color: #8a6b2a; }
+.talk__shot:hover img, .talk__shot:focus-visible img { filter: saturate(1) brightness(1); }
+.talk__play {
+  /* In the corner, not the middle: at this size a centred badge lands on his face. */
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: rgba(12, 11, 9, 0.72);
+}
+.talk__play::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 7px;
+  border-style: solid;
+  border-width: 5px 0 5px 8px;
+  border-color: transparent transparent transparent var(--gold);
+}
+@media (max-width: 880px) {
+  .talk--media .talk__what { flex-wrap: wrap; gap: 14px; }
+  .talk__shot { flex: 0 0 120px; }
+}
