@@ -3009,3 +3009,34 @@ a { color: inherit; text-decoration: none; }
   .quotes { grid-template-columns: minmax(0, 1fr); gap: 44px; }
   .quote__text { font-size: 17px; }
 }
+
+/* The booking ask ------------------------------------------------------- */
+.booking {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 72px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.booking__lead { flex: 1 1 520px; min-width: 0; }
+.booking__how {
+  margin: 20px 0 28px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--body);
+  max-width: 54ch;
+}
+.booking__aside {
+  flex: 0 1 300px;
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.booking__aside a { color: var(--gold); border-bottom: 1px solid #8a6b2a; }
+@media (max-width: 880px) {
+  .booking { gap: 28px; align-items: flex-start; }
+  .booking__aside { flex-basis: 100%; }
+}
