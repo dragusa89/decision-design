@@ -83,6 +83,31 @@
     });
   }
 
+  function initCopyButtons() {
+    document.querySelectorAll('.copy-btn[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-copy');
+        var done = function () {
+          var orig = btn.dataset.label || btn.textContent;
+          btn.dataset.label = orig;
+          btn.textContent = 'Copied';
+          btn.classList.add('is-copied');
+          setTimeout(function () {
+            btn.textContent = orig;
+            btn.classList.remove('is-copied');
+          }, 2000);
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(function () {
+            window.location.href = 'mailto:' + text;
+          });
+        } else {
+          window.location.href = 'mailto:' + text;
+        }
+      });
+    });
+  }
+
   function initShareLinks() {
     document.querySelectorAll('.share-copy').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -145,5 +170,6 @@
     initBookingForms();
     initNewsletterForms();
     initShareLinks();
+    initCopyButtons();
   });
 })();
