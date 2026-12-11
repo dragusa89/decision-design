@@ -3125,3 +3125,7 @@ a { color: inherit; text-decoration: none; }
 .nl-title { margin: 0 0 24px; }
 .nl-row--home { align-items: flex-end; }
 .nl-row--home > *:first-child { flex-basis: 660px; }
+
+/* Newsletter blocks carry the "issues" field behind them ---------------- */
+.article-nl.closing-cta--with-canvas { padding-bottom: 120px; }
+@media (max-width: 767px) { .article-nl.closing-cta--with-canvas { padding-bottom: 0; } }

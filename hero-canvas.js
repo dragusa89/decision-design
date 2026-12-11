@@ -16,6 +16,8 @@
 //       rings     reach spreading out, and the boundary it has to cross
 //       lattice   a regular lattice with a drifting one written over it
 //       turns     a conversation taking turns either side of a thread
+//       issues    the newsletter: one issue every other beat, on time, and
+//                 the ones sent so far kept in a stack at one address
 //   data-mask="right"    — fade the figure out towards the left, so it sits
 //                          behind a text column without competing with it
 
@@ -105,6 +107,7 @@
         ladder: buildLadder, inbound: buildInbound, rings: buildRings,
         lattice: buildLattice, turns: buildTurns, ticks: buildTicks,
         path: buildPath, leaving: buildLeaving, converge: buildConverge,
+        issues: buildIssues,
       }[FIELD];
       if (builder) { builder(); return; }
       buildGrid();
@@ -297,6 +300,47 @@
       accents.push({ type: 'line', x1: fx, y1: fy, x2: W * 0.99, y2: fy, w: 2, a: 0.6 },
                    { type: 'ring', x: fx, y: fy, r: 15, w: 1, a: 0.4 },
                    { type: 'dot', x: fx, y: fy, r: 6, a: 0.9 });
+    }
+
+    // The newsletter. An even beat along a line: every other slot carries
+    // an issue, every issue the same height, none of them late. They run
+    // toward one address, where the ones already sent are kept in a stack.
+    function buildIssues() {
+      // Drawn in the band under the form, so it never sits behind the field.
+      const base = H - Math.max(26, H * 0.1);
+      const addrX = W * 0.9;
+      const SLOTS = Math.max(14, Math.round(26 * Math.sqrt(densityMul)));
+      const step = (addrX - W * 0.04) / SLOTS;
+      const tall = Math.min(H * 0.14, 64);
+      let last = -1;
+      for (let i = 0; i < SLOTS; i++) {
+        const x = W * 0.04 + i * step;
+        if (i % 2) {
+          // The off week: a mark on the line, nothing sent.
+          accents.push({ type: 'dot', x: x, y: base, r: 1.3, a: 0.28 });
+          continue;
+        }
+        const a = addNode(x, base, i * 2);
+        const b = addNode(x, base - tall, i * 2 + 1);
+        edges.push({ a: a, b: b });
+        last = b;
+      }
+      accents.push({ type: 'line', x1: 0, y1: base, x2: addrX, y2: base, w: 1, a: 0.32 });
+      // The stack at the address: issues kept, one on top of the other.
+      const KEPT = 7;
+      const sw = Math.min(W * 0.07, 64);
+      let prev = -1;
+      for (let k = 0; k < KEPT; k++) {
+        const y = base - k * (tall / (KEPT - 1));
+        const l = addNode(addrX - sw * 0.5, y, 200 + k * 2);
+        const r = addNode(addrX + sw * 0.5, y, 201 + k * 2);
+        edges.push({ a: l, b: r });
+        if (k === KEPT - 1) prev = l;
+      }
+      // The latest issue on its way in, joining the top of the stack.
+      if (last >= 0 && prev >= 0) edges.push({ a: last, b: prev });
+      accents.push({ type: 'ring', x: addrX, y: base - tall - 18, r: 6, w: 1.2, a: 0.5 },
+                   { type: 'dot', x: addrX, y: base - tall - 18, r: 2.6, a: 0.8 });
     }
 
     function buildGrid() {
