@@ -306,12 +306,12 @@
     // an issue, every issue the same height, none of them late. They run
     // toward one address, where the ones already sent are kept in a stack.
     function buildIssues() {
-      // Drawn in the band under the form, so it never sits behind the field.
-      const base = H - Math.max(26, H * 0.1);
+      // Drawn in the top-right corner, above the text and the form.
+      const tall = Math.min(H * 0.14, 64);
+      const base = tall + 46;
       const addrX = W * 0.9;
       const SLOTS = Math.max(14, Math.round(26 * Math.sqrt(densityMul)));
       const step = (addrX - W * 0.04) / SLOTS;
-      const tall = Math.min(H * 0.14, 64);
       let last = -1;
       for (let i = 0; i < SLOTS; i++) {
         const x = W * 0.04 + i * step;
