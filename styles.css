@@ -3102,3 +3102,21 @@ a { color: inherit; text-decoration: none; }
   .closing--with-note { align-items: flex-start; }
   .closing__what { margin-top: 24px; }
 }
+
+/* Newsletter at the end of every article -------------------------------- */
+.article-nl {
+  margin-top: 72px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
+}
+.article-nl .eyebrow { display: block; margin-bottom: 16px; }
+.article-nl__lead {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--body);
+  max-width: 52ch;
+}
+@media (max-width: 880px) {
+  .article-nl { margin-top: 56px; padding-top: 32px; }
+}
