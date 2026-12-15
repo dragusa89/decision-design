@@ -1,0 +1,544 @@
+[
+ {
+  "slug": "agencies-must-price-the-outcome",
+  "url": "writing/agencies-must-price-the-outcome.html",
+  "title": "Agencies Must Price the Outcome, Not the Output",
+  "date": "May 2026",
+  "topic": "01",
+  "tldr": "The moment you defend your price, you've already lost the negotiation. Here's why agencies price the wrong thing — and what to anchor to instead.",
+  "leaks": [
+   "Pricing Weakness at Entry",
+   "No Repricing When Reality Changes",
+   "Silent Margin Erosion"
+  ],
+  "headings": [
+   "The Trap: Pricing the Wrong Thing",
+   "The Principle: Price the Outcome, Not the Output",
+   "The Stakes Are Higher Than You Think",
+   "Where Agencies Actually Need Help",
+   "The Expert Status You Already Have"
+  ],
+  "excerpt": "Running an agency is an art. Every owner builds their business differently — different culture, different clients, different ways of working — and most of them know exactly what they're doing. This is not an attempt to tell agency owners they're getting it wrong. It's an attempt to shed light on one specific pattern that quietly costs agencies money — not because they're making bad decisions, but because certain practices around pricing and negotiation are so normalized in the industry that nobody questions them. Until the margin disappears and the project is already halfway through. The moment you start defending your price, you've already lost the negotiation. Not because your price is wrong. Not because the client is unreasonable. But because the second you're in defense mode, you've handed control of the conversation to the other side. They set the frame. You respond to it. And from that position, every back-and-forth moves toward their number, not yours. This is the"
+ },
+ {
+  "slug": "ai-pocs-are-the-new-briefs",
+  "url": "writing/ai-pocs-are-the-new-briefs.html",
+  "title": "AI POCs Are the New Briefs",
+  "date": "May 2026",
+  "topic": "04",
+  "tldr": "Clients are arriving with AI-generated prototypes before the first meeting. That prototype is the real brief — if you know how to read it.",
+  "leaks": [
+   "Delivery Before Decision",
+   "Client Signal Blindness",
+   "Decision Language Mismatch"
+  ],
+  "headings": [
+   "The Shift That's Already Happening",
+   "Why a POC Tells You More Than a Brief",
+   "The First Question You Should Ask",
+   "What AI Misses — and Where You Come In",
+   "Communication Becomes the Design Work",
+   "The Brief Didn't Disappear. It Evolved."
+  ],
+  "excerpt": "A client recently sent over a brief ahead of our introductory call. It was well-written, covered the basics, gave us enough to prepare. During the call, I asked my usual discovery questions. And somewhere in that conversation, it came out: they'd been playing around with the concept in Claude. They'd actually built something. They never thought to show it to us. It hadn't occurred to them that it might be useful. To them, it was just tinkering. To me, it was the real brief. What they'd built in an afternoon told me more about what they actually wanted than anything in the document they'd spent hours writing. And it made me realize: this is going to happen more and more. The Shift That's Already Happening For decades, the design process started the same way: client describes what they want, designer interprets, designer builds. The brief was the bridge between their world and ours. That bridge is changing. Clients can now"
+ },
+ {
+  "slug": "being-right-is-not-the-currency-in-design",
+  "url": "writing/being-right-is-not-the-currency-in-design.html",
+  "title": "Being Right Is Not the Currency in Design",
+  "date": "July 2026",
+  "topic": "01",
+  "tldr": "A detailed brief that specifies button sizes and logo placement isn't help — it's a solved problem with no room left for design. Here's what to do instead.",
+  "leaks": [
+   "Opinion-Based Decision Making",
+   "Delivery Before Decision",
+   "Mute Authority"
+  ],
+  "headings": [
+   "The brief that skipped a step",
+   "Why correcting them loses",
+   "Go underneath, not against",
+   "Ask them to bet on it",
+   "The frame is the work"
+  ],
+  "excerpt": "A client sends over the brief. It is detailed. It runs to two pages, and every line of it is trying to help. The button should be bigger. The logo should move to the centre. The call to action needs to pop more. The sign-up form belongs at the top of the page. Nowhere in those two pages is there a problem. There is only a list of solutions, written by someone who was never hired to produce solutions and does not realise that is what they have done. The brief that skipped a step Somewhere behind that document there is a real problem. Probably something like this: the website doesn't convert, and I don't understand why. A problem statement that names the gap between what is happening and what should be happening, and it leaves open the question of what to do about it. That open question is the entire reason a designer was hired. But problem statements are"
+ },
+ {
+  "slug": "brett-wickens-interview",
+  "url": "writing/brett-wickens-interview.html",
+  "title": "Beauty Contest or an Inevitable Story: A Conversation with Brett Wickens",
+  "date": "August 2026",
+  "topic": "02",
+  "tldr": "Brett Wickens moved Peter Saville's studio onto the Macintosh in the 1980s. Thirty years later, he names exactly what's been lost in the move to screens.",
+  "leaks": [],
+  "headings": [],
+  "excerpt": "Brett Wickens Designer and creative director. Formerly Pentagram, MetaDesign, Ammunition and Mucho. Based in San Francisco. Brett Wickens spent the 1980s helping bring one of the most influential design studios of the era into the digital age — he was the person who moved Peter Saville's studio onto the Macintosh. He went on to become an Associate Partner at Pentagram, VP Creative Director at MetaDesign, partner at Ammunition and Mucho, and has spent thirty years in San Francisco watching the industry change from the inside. He has recently been collaborating with Peter Saville again. I reached out believing something had been lost in the move to screens and remote work, but unable to say what. Brett named it in the first twenty minutes. DÁ I've been a designer for about fifteen years, almost all of it in corporate, almost all of it digital. And with the home office on top of that — everyone on their own screen, not talking"
+ },
+ {
+  "slug": "design-is-dead-long-live-design",
+  "url": "writing/design-is-dead-long-live-design.html",
+  "title": "Design is dead, long live design",
+  "date": "December 2026",
+  "topic": "04",
+  "tldr": "Companies are cutting design seats to pay for AI. What became cheap is the execution. The role of the designer is exactly what it was.",
+  "leaks": [],
+  "headings": [
+   "What got commoditized",
+   "Endless good solutions",
+   "Design has no rails",
+   "The job is to plant the flag",
+   "The distance got longer",
+   "There are no best practices for the new distance",
+   "What the empty seat costs"
+  ],
+  "excerpt": "In 2020, around 40 of the world's hundred largest companies had a senior design leader on the top team. By mid-2026, around 24 did. Benedict Sheppard, who counted them , reads this as a capital cycle: the money went to chips, data centres and models, and design was the easy saving. He is right that it will cost them. But the budget line is not the interesting part of the story. What became cheap is the execution. The role of the designer is exactly what it was. But was that really the role? What got commoditized Anyone can generate an image, a website, an app. Digitally, at least, anyone can now do the design work for themselves. That was never what a designer was for. The job is not to assemble things on someone else's behalf, by hand or by machine. It is to reach the level the problem demands — an identity, a logo, a website, an application that"
+ },
+ {
+  "slug": "dont-argue-with-the-gut-redirect-it",
+  "url": "writing/dont-argue-with-the-gut-redirect-it.html",
+  "title": "Don't Argue With the Gut. Redirect It.",
+  "date": "July 2026",
+  "topic": "03",
+  "tldr": "Creative decisions are subjective at every level. More justification doesn't clear a decision-maker's doubt — it adds noise. Here's what actually works instead.",
+  "leaks": [
+   "Personal Defense",
+   "Design as Execution Only",
+   "Strategy–Design Translation Gap"
+  ],
+  "headings": [
+   "More Information Will Not Save You",
+   "Go to the Ground With Them",
+   "What the Question Actually Does",
+   "The Reward Is Time"
+  ],
+  "excerpt": "Everything in the creative business is subjective. Not some projects — all of them, at every level. There are workshops, business cases, KPIs, and they matter; they give us logical ground to stand on. But at the end of the day the decision to go with something, or to not quite like it, is a subjective one. And the higher up the chain of command you go, the more nakedly true that becomes. A CEO will not sit down and carefully study each and every piece of information. They do not have the time, and creative questions are exactly the kind they move past quickly. So they decide from the gut — intuitively, from experience. And here is the thing worth respecting: that gut is earned. They reached the top because of their decision-making. They trust it because it has worked. Arguing against it with one more slide is arguing against the very instrument that built the company. More Information"
+ },
+ {
+  "slug": "dont-be-the-stain-remover-agent",
+  "url": "writing/dont-be-the-stain-remover-agent.html",
+  "title": "Don't Be the Stain Remover Agent",
+  "date": "August 2026",
+  "topic": "02",
+  "tldr": "The stranger who shows up with a stain remover before anyone asked isn't helpful — he's an intrusion. Most sales pitches make the exact same mistake.",
+  "leaks": [
+   "Defensive Presentation",
+   "Ambiguous Briefs",
+   "Late Involvement as Norm"
+  ],
+  "headings": [
+   "You are the man with the bottle",
+   "The call where nobody asks a question",
+   "Why we do it anyway",
+   "Find their heart first"
+  ],
+  "excerpt": "There was an advert on television when I was young. A person is going about their day — carrying a mug across the living room, distracted — and spills coffee on a white carpet. A dark stain spreads. And then, without warning, a stranger appears in the room. He is wearing a branded polo shirt. He is holding a bottle. He was not invited, he did not knock, and nobody asked him to be there. He simply materialises beside the stain, uncaps his product, and demonstrates how effortlessly it lifts the mark away. Fast. Easy. No scrubbing. The carpet looks new. Everyone smiles. Even as a child, one thing about this bothered me. Not the product. The man. Imagine that you spilled some wine on your carpet, and next thing you know, there is a stranger in your living room with a stain remover, how would you react? You are the man with the bottle Here is the uncomfortable turn."
+ },
+ {
+  "slug": "dont-brood-over-it-pick-up-the-phone",
+  "url": "writing/dont-brood-over-it-pick-up-the-phone.html",
+  "title": "Don't Brood Over It. Just Pick Up the Phone and Have a Conversation",
+  "date": "July 2026",
+  "topic": "03",
+  "tldr": "Forty-eight comments on a Figma file aren't a to-do list. They're one message with a shape and a weight — and text throws away the part that carries the truth.",
+  "leaks": [
+   "Personal Defense",
+   "Defensive Presentation",
+   "Mute Authority"
+  ],
+  "headings": [
+   "The Medium Chooses Itself",
+   "What Text Actually Carries",
+   "Read the Package, Not the Tasks",
+   "Why It Doesn't Feel Like a Call",
+   "The Phone Is Already in Your Hand",
+   "A Call Is a Doorway"
+  ],
+  "excerpt": "I noticed it over a colleague's shoulder. She was writing an email — a long one. Paragraph after paragraph, and still going. I asked her what it was about. She showed me the design, and the thing she was arguing over: the placement of a button. A subjective call, dressed up as a UX question, and the client wanted it one way while she wanted it another. She was building her case in writing. Proving her point. That is the moment this whole piece comes from — because the length of the email was the problem. You do not write three careful paragraphs to someone you are about to understand. You write them to someone you have already decided to out-argue. The moment she started typing, she had positioned herself in defense. And defending yourself is the one posture from which you cannot understand the client — which is the only thing that ever resolves a subjective disagreement. The whole"
+ },
+ {
+  "slug": "home-office-and-online-meetings",
+  "url": "writing/home-office-and-online-meetings.html",
+  "title": "Home Office and Online Meetings In, Small but Important Conversations Out",
+  "date": "July 2026",
+  "topic": "03",
+  "tldr": "Every conversation at work has become an event. The informal exchange that used to happen between calendar slots has disappeared — and it's costing more than it appears.",
+  "leaks": [
+   "Design as Execution Only",
+   "Strategy–Design Translation Gap",
+   "Late Involvement as Norm",
+   "Delivery Before Decision"
+  ],
+  "headings": [
+   "What Disappeared",
+   "The Numbers Behind the Feeling",
+   "The Drawing Table",
+   "Design Cannot Happen in a Vacuum",
+   "Whoever Notices It, Owns It",
+   "Try It, Then Talk About It"
+  ],
+  "excerpt": "Every conversation at work has become an event. It needs a calendar slot, an agenda, a Slack thread, a reason. Somewhere along the way — accelerated by home office, normalized by digital tools — we formalized talking to each other. This holds even when we share a room. Two designers sitting three meters apart will message each other on Slack. Nobody decided this. It just became the culture. Headphones on, heads down, everything in writing. None of this is evil. Digital communication is efficient, documented, asynchronous. But something specific got lost in the formalization — and it's costing more than it appears to. What Disappeared Not every topic is big enough to schedule a meeting for. And that's exactly the problem. The small but important details — the ones that don't warrant thirty minutes and five attendees — simply never get discussed. They fall between the calendar slots. A meeting feels like too much; a Slack message feels like an"
+ },
+ {
+  "slug": "information-is-not-experience",
+  "url": "writing/information-is-not-experience.html",
+  "title": "Information Is Not Experience",
+  "date": "November 2026",
+  "topic": "04",
+  "tldr": "I spent years chasing Avedon's camera and his darkroom technique. Watching his work again, I realised I had been studying the wrong thing entirely.",
+  "leaks": [],
+  "headings": [],
+  "excerpt": "There is information, and there is experience. And the two are very much not the same. I used to photograph a lot. On film, with analogue cameras. I worked in a studio, and during university Richard Avedon was my god — as a photographer, he still is today. I tried to reach his style, or copy it, to make photos like the ones he made. I was obsessed with what camera Avedon used, how he might have done his lab work or who did it for him, how he developed his photographs, how he reached that perfect white and black in his pictures. I approached the question from every technological angle, and I tried to reach that grandiose effect he could summon so easily, whether it was fashion or portrait. Yesterday I ran into an Avedon documentary on Netflix. I haven't photographed for more than ten years. And as I watched his pictures again, older now, I realised that young"
+ },
+ {
+  "slug": "meetings-are-for-declarations",
+  "url": "writing/meetings-are-for-declarations.html",
+  "title": "Meetings Are for Declarations, Not for Decisions",
+  "date": "May 2026",
+  "topic": "03",
+  "tldr": "By the time people sit down, the decision is already forming. The meeting is where it lands — not where it happens. Here's what to do about it.",
+  "leaks": [
+   "Delivery Before Decision",
+   "Approval Maze",
+   "Late Involvement as Norm"
+  ],
+  "headings": [
+   "The Avalanche Was Already Moving",
+   "Their Framework Got Them Here",
+   "Do Your Homework Before You Walk In",
+   "Use the Design as a Target Board",
+   "The Meeting Is Not Where You Win",
+   "Design the Situation, Not Just the Deliverable"
+  ],
+  "excerpt": "Nobody has ever been convinced in a comment section. Think about it. Millions of arguments. Thousands of hours of back-and-forth. Evidence presented, positions defended, logic deployed. And at the end of it all — almost nobody changes their mind. Not because people are irrational. Because by the time someone enters a comment section, they've already decided. The arguing is theater. The decision was made before the first word was typed. Meetings work exactly the same way. And most designers don't know it. The Avalanche Was Already Moving Here is what most people believe about meetings: that the decision starts forming when people sit down, builds through discussion, and lands somewhere by the end. Like a snowball rolling down a hill, gathering size and shape as it goes. That is not what happens. The snowball starts rolling the moment the meeting is scheduled. When someone sees the title, they form a first impression. When they read the agenda, they start building"
+ },
+ {
+  "slug": "peter-serfozo-interview",
+  "url": "writing/peter-serfozo-interview.html",
+  "title": "A Gut Feeling on the First Call: A Conversation with Péter Serfőző",
+  "date": "October 2026",
+  "topic": "02",
+  "tldr": "Péter Serfőző has run a Budapest design studio for two decades. On reading clients before the work starts, why compromise kills design, and talking about price far too late.",
+  "leaks": [],
+  "headings": [],
+  "excerpt": "Péter Serfőző Designer and founder of Zwoelf, a Budapest studio. Writes on branding and runs the Yellow community. Péter Serfőző has run Zwoelf, a Budapest design studio, for the better part of two decades. He came into design sideways — a civil-engineering degree from the Technical University, a dorm-room Flash habit, a job at Disney's Budapest content operation — and built a studio that has moved, over the years, from a ten-designer shop into a lean hybrid practice with a large freelance network behind it. He writes books on branding, runs the Yellow community, and has spent long enough on the client-facing side of subjective work to have opinions worth having. I reached out because I've been trying to name something: how designers actually hold their ground in the conversations that decide whether the work succeeds. Péter, it turned out, had been living the answer without writing it down. DÁ Let's start where you started. You didn't come up through"
+ },
+ {
+  "slug": "reading-the-room-the-glass-of-water",
+  "url": "writing/reading-the-room-the-glass-of-water.html",
+  "title": "Reading the Room, Part One: The Glass of Water",
+  "date": "July 2026",
+  "topic": "02",
+  "tldr": "Before a client says anything real, the room has already told you how the project will go. Part one of a series on reading the signals nobody names.",
+  "leaks": [
+   "Mute Authority",
+   "Personal Defense",
+   "Late Involvement as Norm"
+  ],
+  "headings": [
+   "The Glass of Water",
+   "The Wider Read",
+   "The Client Who Won't Sit",
+   "Head Height Is the Whole Game",
+   "The Window",
+   "This Is Only the Beginning"
+  ],
+  "excerpt": "Before a client says anything real, the room can already tell you where the project will go. You only have to know where to look. The Glass of Water The first thing I notice, every time, is whether they offer me something to drink. Water, coffee, anything. It seems like nothing but it is not. It is the first and cleanest signal of how they have categorised you. If they offer you a glass of water, they are treating you as a guest. And a guest is someone you have a relationship with, someone whose presence matters. If they offer nothing and move straight to the problem, you are being treated as a tool — something brought in to produce a result. The person who does not think to care for your basic comfort is telling you, without meaning to, how much room there will be for a real connection. The Wider Read Once you are tuned to it, the"
+ },
+ {
+  "slug": "repetition-is-key-for-frameworks",
+  "url": "writing/repetition-is-key-for-frameworks.html",
+  "title": "Knowing something and knowing it under pressure are two different kinds.",
+  "date": "August 2026",
+  "topic": "03",
+  "tldr": "Knowing a framework calmly and executing it under pressure are two different skills. Here's how repetition — not more theory — closes the gap.",
+  "leaks": [
+   "Mute Authority",
+   "Personal Defense",
+   "Design as Execution Only"
+  ],
+  "headings": [
+   "The framework that vanishes in the room",
+   "Don't run the whole sequence. Hold the first step.",
+   "Rehearse before the round",
+   "Owning the move is where the work begins"
+  ],
+  "excerpt": "I have spent years in martial arts. Boxing, Thai boxing, Krav Maga, Capoeira, and now Brazilian Jiu-jitsu. Different disciplines, but every one of them taught me the same lesson — and it turned out to be a lesson about far more than fighting. When you learn a combination on the bag, or drill a technique with a willing partner, it is hard at first, and then it gets smoother. After enough repetition the movement becomes yours. You can throw it clean, in order, without thinking. You feel like you know it. (Yes, this is an article about design. Bear with me.) Then you spar for the first time. A real opponent, actively working against you, and everything goes out the window. The combination you owned an hour ago has vanished. You stand there swinging like you never learned a thing. That is when I understood knowing something in a calm state and knowing it under pressure are two entirely different"
+ },
+ {
+  "slug": "spiekermann-interview",
+  "url": "writing/spiekermann-interview.html",
+  "title": "Before the Meeting: A Conversation with Erik Spiekermann",
+  "date": "June 2026",
+  "topic": "03",
+  "tldr": "On studio culture, the conversations that happen on staircases, and what designers lose when they stop being in the same room.",
+  "leaks": [],
+  "headings": [],
+  "excerpt": "Erik Spiekermann Typographer, graphic designer, co-founder of MetaDesign and EdenSpiekermann. Gutenberg Prize 2026. Erik Spiekermann is one of the most influential typographers and graphic designers of the last half century. He founded MetaDesign and EdenSpiekermann, designed typefaces used by some of the world's most recognized brands, and has spent decades thinking about how designers work — not just what they produce. In June 2026, Erik Spiekermann was awarded the Gutenberg Prize by the International Gutenberg Society and the City of Mainz — one of the most prestigious honors in the field of printing and typography, recognizing his lifelong contribution to typeface design, digital type infrastructure, and the preservation of letterpress tradition. I reached out to him because I had a feeling something was amiss in how design work happens today. This conversation confirmed it. DÁ I've been working as a designer for fifteen years, almost entirely in digital and corporate environments. And something feels missing. A lot of my career"
+ },
+ {
+  "slug": "surviving-in-the-ai-era-as-a-creative",
+  "url": "writing/surviving-in-the-ai-era-as-a-creative.html",
+  "title": "Surviving in the AI Era as a Creative",
+  "date": "November 2026",
+  "topic": "04",
+  "tldr": "AI didn't replace the creative. It replaced the path to one — endless convincing options, none proven to fit, and nobody accountable for the result.",
+  "leaks": [],
+  "headings": [
+   "The shortcut",
+   "The numbers behind the fear",
+   "What the shortcut actually delivers",
+   "The problem is not AI",
+   "Finding the new position",
+   "The real obstacle",
+   "The point"
+  ],
+  "excerpt": "The shortcut Until recently, anyone who needed creative work had to go the long way. Find the right professional. Ask around for recommendations. Look at portfolios. Decide whether the person is someone you can work with, whether the quality matches what you have in mind, and finally, whether the price fits. AI has turned that whole process into a shortcut. Today the same client can subscribe to ChatGPT, Gemini or Claude and simply start generating: an app, a photo, a design, a logo, anything. It is faster, cheaper and far more convenient than building a relationship with a professional. That is exactly why so many creatives are afraid right now. If the client can skip us, why would they still need us? The numbers behind the fear The fear is not unfounded. The market has already moved. About 1,900 open product design roles at tech companies globally: a record low, and down 28% year on year ( TrueUp / Lenny's"
+ },
+ {
+  "slug": "task-lists-dont-build-products",
+  "url": "writing/task-lists-dont-build-products.html",
+  "title": "Task Lists Don't Build Products. Conversations Do.",
+  "date": "May 2026",
+  "topic": "03",
+  "tldr": "What travels between teams isn't a project — it's a task list stripped of context. The gap between what was decided and what gets built lives in lost conversations.",
+  "leaks": [
+   "Ambiguous Briefs",
+   "Strategy–Design Translation Gap",
+   "Vocabulary Creep"
+  ],
+  "headings": [
+   "How Projects Become Task Lists",
+   "What This Looks Like in Practice",
+   "The Cost of Silence",
+   "Design Is in the Right Spot. The Question Is Whether It Shows Up.",
+   "Win Them Over, Don't Convince Them",
+   "Keeper of Integrity, Not Owner of the Project"
+  ],
+  "excerpt": "What actually travels between departments in most organizations is not a project. It's a task list. Requirements stripped of reasoning. Instructions without context. And the further that list travels from the original idea, the less it resembles anything that was intended. This is not a process problem. It's a conversation problem. How Projects Become Task Lists A business need gets identified. A decision gets made. And then it moves down the chain. By the time it reaches the people who will actually build it, the context has been filtered out. The \"why\" has been separated from the \"what.\" And without the \"why,\" the \"what\" is just execution. When departments operate as silos — separate contractors, separate teams, no shared language — fragmentation isn't a risk. It's the default. There's a deeper issue too. Business needs and user needs are not the same thing. Business wants revenue and retention. Users want solutions that work for them. When nobody in the chain"
+ },
+ {
+  "slug": "taste-comes-from-the-craft",
+  "url": "writing/taste-comes-from-the-craft.html",
+  "title": "Taste Comes From the Craft",
+  "date": "November 2026",
+  "topic": "04",
+  "tldr": "Adobe says its agents free designers to focus on taste. But taste is built by the slow work being automated away — and the designer's eye was the only thing catching the mistakes.",
+  "leaks": [
+   "Delivery Before Decision",
+   "Design as Execution Only"
+  ],
+  "headings": [
+   "Taste is not a gift",
+   "The proof is in your own portfolio",
+   "Nobody else ever saw them",
+   "Slow work",
+   "Fast is not the problem",
+   "New things are made of old things",
+   "The speed is the danger",
+   "The open question"
+  ],
+  "excerpt": "On 10 November, at Adobe MAX in Miami Beach, Adobe announced that its Creative Agent is expanding across Creative Cloud and Firefly. You direct it in your own words and hand off complex, multi-step jobs. Photoshop, Illustrator, Premiere and After Effects are getting local MCP integrations, so third-party agents can edit your native project files while layers and compositions stay live. There are agents in preview that keep working in the background after you step away from the desk. The reasoning is stated plainly in the release. The agent takes the multi-step work so that creatives can \"spend more time on the taste, style and vision\" that makes their work stand out. Adobe's incoming chief executive says the same thing in his quote: the point of all of it is work that reflects your own taste, style and vision. That is not a side benefit buried in a feature list. It is the pitch. Taste is the thing you are"
+ },
+ {
+  "slug": "the-bottleneck-was-never-production",
+  "url": "writing/the-bottleneck-was-never-production.html",
+  "title": "The bottleneck was never production",
+  "date": "November 2026",
+  "topic": "04",
+  "tldr": "Six weeks of evidence on where design is heading as AI matures. Teams ship 12% of what their sessions produce — and they fail on agreement, not craft.",
+  "leaks": [
+   "No Clear Decision Owner",
+   "Approval Maze",
+   "Delivery Before Decision"
+  ],
+  "headings": [
+   "Teams already know what they should build",
+   "Speed is measured. Quality mostly isn't.",
+   "Buyers already know what makes the difference",
+   "Paying for time is on the way out",
+   "The talent is thinning at both ends",
+   "What cuts against this",
+   "Design is growing, not shrinking",
+   "The market is bundling strategy back in, not splitting it out",
+   "The question this leaves open",
+   "Sources"
+  ],
+  "excerpt": "Six weeks ago I set up a weekly search for evidence about where design is heading as AI matures. Seven reports later, the clearest finding isn't about AI at all. It's that making things was never the hard part. Now that it's cheap and fast, the real issue is more obvious than ever. Teams already know what they should build In June 2026, Design Sprint X surveyed 100 practitioners across 11 regions. 96% of them use AI in their work. Only 12% said their teams reliably ship what their design sessions produce. Why? Teams stall on alignment, not on ideas Share of 100 practitioners naming each blocker: stakeholder sprawl 54%, departmental misalignment 52%, no time to execute 43%, no post-session ownership 40%, no executive buy-in 31%, idea quality 20%, poor facilitation 14%. Teams stall on alignment, not on ideas Share of 100 practitioners naming each blocker to shipping what design sessions produce Stakeholder sprawl 54% Departmental misalignment 52% No time"
+ },
+ {
+  "slug": "the-freelancers-real-problem-isnt-pricing",
+  "url": "writing/the-freelancers-real-problem-isnt-pricing.html",
+  "title": "The Freelancer's Real Problem Isn't Pricing. It's Client Fit.",
+  "date": "May 2026",
+  "topic": "02",
+  "tldr": "The scarcity mindset drives freelancers to say yes to every project. That decision — repeated often enough — shapes a pipeline that's impossible to escape.",
+  "leaks": [
+   "Scarcity-Driven Acceptance",
+   "Client Signal Blindness",
+   "Invisible Pipeline Architecture"
+  ],
+  "headings": [
+   "The Scarcity Trap",
+   "The Paradox of Saying No",
+   "How to Read a Client Before You Say Yes",
+   "Hold Your Value — Logically, Not Defensively",
+   "Fast Forward Five Years",
+   "The Real Leverage"
+  ],
+  "excerpt": "Freelancing looks like freedom. You choose your clients, set your prices, own your time. That's the idea. The reality, for most freelancers, looks very different. You're the designer, the marketer, the accountant, the salesperson, and now — with AI changing everything — you're expected to be a technologist too. You wear every hat in the business. All of them. At once. And underneath all of it runs a quiet, constant anxiety: is there enough work coming? Is my price too high? Too low? Am I fast enough, good enough, visible enough? The pipeline is always uncertain. The pressure is always personal. That anxiety is the real problem. Not your pricing. Not your portfolio. The scarcity mindset it creates — and the decisions it drives you toward. The Scarcity Trap When you're not sure where the next project is coming from, the instinct is to say yes to everything. Every brief. Every budget. Every client — even the ones that feel"
+ },
+ {
+  "slug": "the-single-question-that-changed-the-outcome",
+  "url": "writing/the-single-question-that-changed-the-outcome.html",
+  "title": "The Single Question That Changed the Outcome",
+  "date": "October 2026",
+  "topic": "03",
+  "tldr": "There is no magic question that flips a client's mind. There are moments where the right one changes everything — and the skill is recognising them.",
+  "leaks": [
+   "Client Signal Blindness",
+   "Opinion-Based Decision Making",
+   "Over-Servicing"
+  ],
+  "headings": [
+   "The pull",
+   "First, assume you're missing something",
+   "When you understand and still disagree",
+   "Change the question, not the mind",
+   "Turn it into a bet",
+   "This is not Netflix"
+  ],
+  "excerpt": "Someone asked me recently what the one question is. He had assumed Decision Design was a collection of techniques — and that somewhere inside it sat a single question that flips a client's perception of a project on the spot. He wanted to know what it was. There isn't one. No question works in every room, with every client, on every project. But there are moments in every design process where a single question can change the direction of everything that follows. The skill is not memorising the question. It is recognising the moment. This topic has no floor. What follows is one thread pulled from it. The pull You know the moment before you can name it. Somewhere in the work, you feel your aim being dragged sideways. Not by the brief, not by the material — by the client. It is strange to talk about a path when design happens in the unknown. There is no path, only"
+ },
+ {
+  "slug": "the-skill-designers-cant-automate",
+  "url": "writing/the-skill-designers-cant-automate.html",
+  "title": "The Skill Designers Can't Automate",
+  "date": "May 2026",
+  "topic": "04",
+  "tldr": "AI gave your stakeholders the keys to your design department. Here's what they still can't do — and why that's where designers need to position themselves now.",
+  "leaks": [
+   "Design as Execution Only",
+   "Decision Language Mismatch",
+   "Design Leadership Without Authority"
+  ],
+  "headings": [
+   "The Paradox: AI Removed the Lock on the Door",
+   "The Problem: Stakeholders Think They Can Skip You",
+   "What Gets Lost When Designers Are Out of the Room",
+   "The Real Skill: Designing Decisions, Not Just Deliverables",
+   "What This Looks Like in Practice",
+   "The Choice — For Both Sides of the Table"
+  ],
+  "excerpt": "And Stakeholders Don't Know They Need Artificial intelligence just handed your stakeholders the keys to your design department. They didn't ask for them. They probably don't realize what they're holding. But they have them now. And if your designers aren't prepared to prove their worth beyond the tools they use, you're about to discover what happens when important decisions get made without the people who understand how to make them well. This isn't a warning about AI replacing designers. It's a warning about something more specific — and more fixable. The Paradox: AI Removed the Lock on the Door For years, designers had an invisible line of defense. Not because they were difficult. Not because they were territorial. But because the tools required skill. A stakeholder with an opinion about the navigation still couldn't open Figma and build it themselves. They needed a designer. That dependency created influence. That's gone now. Today, a business leader can describe what they want"
+ },
+ {
+  "slug": "the-work-does-not-speak-for-itself",
+  "url": "writing/the-work-does-not-speak-for-itself.html",
+  "title": "The Work Does Not Speak for Itself",
+  "date": "July 2026",
+  "topic": "03",
+  "tldr": "Expecting a client to read your design the way you do is like expecting them to speak your language. They don't. Here's how to become the translator.",
+  "leaks": [
+   "Defensive Presentation",
+   "Client Signal Blindness",
+   "Personal Defense",
+   "Mute Authority"
+  ],
+  "headings": [
+   "The Love Trap",
+   "The First Draft Paradox",
+   "Stop Protecting. Start Sacrificing.",
+   "Watch Where They Shoot First",
+   "Subjective Work Is Where This Costs the Most",
+   "Sleep On It"
+  ],
+  "excerpt": "You know your craft. You understand the meaning behind every line, every colour, every proportion, every typeface choice. To you, the work speaks — fluently, in full sentences. But you learned that language over years. Your client never did. Expecting a client to read a logo, a website, or a prototype the way you read it is like an accountant sliding their most sophisticated spreadsheet across the table and waiting for you to be moved by it. You wouldn't be. Simply because you don't speak accountant. The work speaks for itself only to people who speak design. Everyone else needs a translator. That translator needs to be you. The Love Trap This will be a familiar story. The designer pours everything into the concept, puts it on the table, and expects the client to fall in love — because the effort was real, the care was real, the craft was real. But instant love is one scenario out of endless"
+ },
+ {
+  "slug": "transfer-of-value",
+  "url": "writing/transfer-of-value.html",
+  "title": "Transfer of Value",
+  "date": "October 2026",
+  "topic": "01",
+  "tldr": "A concept is held up by nothing but your conviction until someone uses it. How you hand it over decides whether anything survives the trip.",
+  "leaks": [
+   "Vocabulary Creep",
+   "Decision Language Mismatch",
+   "Defensive Presentation"
+  ],
+  "headings": [
+   "The narrow gap",
+   "Mother",
+   "Perfect transfer would kill design",
+   "What you actually control",
+   "The handover is the design"
+  ],
+  "excerpt": "Design happens in the unknown. You work from hypothesis, experience and judgement, and what you make is not yet anything. A concept, a prototype, a product — none of it is real until someone uses it. Only then does it turn out to be good or bad. Which means there is a window, short and dangerous, where the only thing standing around the newly born thing is your own conviction. Nothing else holds it up. Not data, not proof, not results. Just your belief, built on your experience and your knowledge of the client. And in that window, you have to hand it over. The narrow gap The transfer is fragile for a reason that has nothing to do with skill. If I could copy the idea from my head into my client's head exactly as it exists in mine, there would be no room left for him to internalise it. Nothing to attach to, nothing to make his own."
+ },
+ {
+  "slug": "why-corporate-design-leaders-lose-influence",
+  "url": "writing/why-corporate-design-leaders-lose-influence.html",
+  "title": "Why Corporate Design Leaders Lose Influence (And How to Get It Back)",
+  "date": "May 2026",
+  "topic": "03",
+  "tldr": "You have a seat at the table but no control over the decisions. This isn't a quality problem — it's a positioning problem that runs deeper than most design leaders realise.",
+  "leaks": [
+   "Opinion-Based Decision Making",
+   "No Clear Decision Owner",
+   "Design Leadership Without Authority",
+   "Consensus Culture"
+  ],
+  "headings": [
+   "The Corporate Design Leader's Dilemma",
+   "The Trust Trap",
+   "What You're Actually Missing",
+   "Pushback Is Not Failure. It's Data.",
+   "This Is Where It Starts"
+  ],
+  "excerpt": "You have a seat at the table. You present to stakeholders. Your work gets approved or rejected. And somehow, despite all of that, you have almost no control over the actual decisions that get made. This is not a quality problem. Your work is probably good. This is a positioning problem — and it runs deeper than most design leaders realize. The Corporate Design Leader's Dilemma In a corporate environment, you don't face one stakeholder with a clear agenda. You face many. A retail department wants to maximize conversions — even if it means compromising user experience. Finance cares about cost reduction and timelines. Product ownership wants feature velocity. Leadership wants the design to validate a strategy that was decided months ago, before you were even in the room. Each one arrives at your presentation with a decision already half-formed. Not malicious. Not uninformed. Just pre-decided — based on their own context, their own success metrics, their own fears about"
+ },
+ {
+  "slug": "why-do-we-do-design",
+  "url": "writing/why-do-we-do-design.html",
+  "title": "Why Do We Do Design?",
+  "date": "October 2026",
+  "topic": "04",
+  "tldr": "Creative means new, not good. And when AI removes the one tiebreaker designers had left, the question becomes where the value actually moved.",
+  "leaks": [
+   "Opinion-Based Decision Making",
+   "Delivery Before Decision",
+   "Mute Authority"
+  ],
+  "headings": [
+   "What the word actually says",
+   "From new to better",
+   "Everyone becomes a designer",
+   "And now the ground has shifted again"
+  ],
+  "excerpt": "It started with a tree. In daycare, I was not a loud child, but I was a stubborn one. I had my own rules, and I had very little interest in doing anything I was told to do. Which, at that age, was almost everything. Then one day we were handed paper and crayons and asked to draw a tree. The caretaker explained how it was done: start at the top. Leaves first, then the branches, then the trunk, and finally down to the ground. I remember thinking: that is not how it works. A tree grows out of the ground. Why would I start at the top? So I drew my own tree, from the bottom up. It came out strange — a flat top, a shape that did not look like any healthy tree anyone had ever seen. By any reasonable standard, it was a bad drawing. But I still remember the feeling. I had gone against the"
+ },
+ {
+  "slug": "why-show-three-concepts-instead-of-one",
+  "url": "writing/why-show-three-concepts-instead-of-one.html",
+  "title": "Why Do We Feel the Need to Show Three Concepts Instead of One?",
+  "date": "June 2026",
+  "topic": "01",
+  "tldr": "Showing three concepts feels like thoroughness. It's actually a fear response — and it transfers the decision to the person least equipped to make it.",
+  "leaks": [
+   "Defensive Presentation",
+   "Opinion-Based Decision Making",
+   "Mute Authority"
+  ],
+  "headings": [
+   "Where the Habit Comes From",
+   "What Three Options Actually Does to a Client",
+   "Present One. Make It Count.",
+   "Where They Shoot First Tells You Everything",
+   "The Three Whys",
+   "The Calibrated Question",
+   "One Concept, Done Properly, Does More Than Three Ever Could",
+   "Decision Design Moments in This Article"
+  ],
+  "excerpt": "At some point in every designer's career, the habit takes hold. You're working on a logo. A brand identity. Something subjective. And instead of presenting your best idea, you present three. Two versions you're less confident about, and one you actually believe in. The logic feels sound: more options, better chances. Let the client choose what resonates. Cover your bases. It's actually one of the most counterproductive habits in design. And it has nothing to do with aesthetics. Where the Habit Comes From Three concepts isn't a methodology. It's a fear response. The more subjective the work — logo, visual identity, anything where \"correct\" is hard to calculate — the more exposed the designer feels. You can't point to data and say this is right. So you hedge. You present options and let the client decide. That way, if they don't like your real idea, there's a backup. You haven't failed. You've given them choices. There's also a second reason,"
+ }
+]

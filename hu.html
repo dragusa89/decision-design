@@ -33,6 +33,7 @@
 <title>Magyarul — dragusdesign.com</title>
 <link rel="stylesheet" href="styles.css" />
 <script src="site.js" defer></script>
+<script src="problem-search.js" defer></script>
 <script src="hero-canvas.js" defer></script>
 <!-- Analytics load only after consent; see consent.js -->
 <script src="consent.js" defer></script>
@@ -88,6 +89,37 @@
   </div>
 </section>
 </div>
+
+<section class="section section--psearch" data-screen-label="Problémakereső">
+  <div class="container">
+    <div class="psearch reveal" data-psearch data-lang="hu">
+      <div class="psearch__head">
+        <span class="eyebrow">A saját szavaiddal</span>
+        <h2>Mondd el, mi a helyzet. Megmutatom, melyik írás foglalkozik vele.</h2>
+        <p class="psearch__lede">Írd be vagy mondd el hangosan, úgy, ahogy egy kollégának mesélnéd. Legfeljebb három írást kapsz, mindegyikhez rövid összefoglalóval. Az írások angolul olvashatók.</p>
+      </div>
+      <div class="psearch__examples">
+        <button type="button" data-example>Az ügyfél mindig lealkudja az áramat.</button>
+        <button type="button" data-example>Bemutatom a munkát, de a döntés máshol születik meg.</button>
+        <button type="button" data-example>A vezetőség szerint az AI kiválthatja a design csapatot.</button>
+      </div>
+      <div class="psearch__log" aria-live="polite"></div>
+      <form class="psearch__form">
+        <label class="visually-hidden" for="psearch-input-hu">Írd le a problémádat</label>
+        <textarea class="psearch__input" id="psearch-input-hu" rows="2" placeholder="Mi akadályoz most?"></textarea>
+        <div class="psearch__controls">
+          <div class="psearch__lang" role="group" aria-label="A beszéd nyelve">
+            <button type="button" data-lang="hu-HU">HU</button><button type="button" data-lang="en-US">EN</button>
+          </div>
+          <button type="button" class="psearch__mic" aria-pressed="false" aria-label="Diktálás" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="psearch__mic-label">Diktálás</span></button>
+          <button type="submit" class="cta cta--small psearch__send">Írások keresése <span class="cta__arrow">&rarr;</span></button>
+        </div>
+      </form>
+      <p class="psearch__status" role="status"></p>
+      <p class="psearch__note">Amit írsz, azt a Claude (Anthropic) kapja meg, hogy kiválassza az írásokat; ez az oldal nem tárolja. A kimondott szöveget a böngésződ alakítja írássá, Chrome-ban a Google beszédfelismerő szolgáltatásával. <a href="privacy.html">Adatvédelem</a></p>
+    </div>
+  </div>
+</section>
 
 <section class="section surface" data-screen-label="03 Magyarul — A Diagnosztika">
   <div class="container">

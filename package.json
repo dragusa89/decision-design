@@ -1,0 +1,11 @@
+{
+  "name": "dragusdesign",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "index": "node scripts/build-problem-index.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  }
+}
