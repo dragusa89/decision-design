@@ -177,6 +177,117 @@
     if (q && bar.querySelector('[data-filter="' + q + '"]')) apply(q);
   }
 
+  // Article images: click or tap opens a lightbox with zoom
+  function initLightbox() {
+    const svgs = document.querySelectorAll('.article-prose .chart svg, .article-hero-figure svg');
+    if (!svgs.length) return;
+
+    const box = document.createElement('div');
+    box.className = 'lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.innerHTML =
+      '<div class="lightbox__bar">' +
+        '<button type="button" class="lightbox__btn" data-z="-1" aria-label="Zoom out">&minus;</button>' +
+        '<button type="button" class="lightbox__btn" data-z="1" aria-label="Zoom in">+</button>' +
+        '<button type="button" class="lightbox__btn" data-close aria-label="Close">Close</button>' +
+      '</div>' +
+      '<div class="lightbox__stage"></div>';
+    document.body.appendChild(box);
+    const stage = box.querySelector('.lightbox__stage');
+    const closeBtn = box.querySelector('[data-close]');
+    const levels = [1, 1.5, 2, 3, 4];
+    let level = 0, current = null, opener = null;
+
+    function fitWidth() {
+      const vb = current.viewBox.baseVal;
+      const ratio = vb && vb.width ? vb.height / vb.width : 0.5;
+      const w = stage.clientWidth - 32, h = stage.clientHeight - 32;
+      return Math.max(200, Math.min(w, h / ratio));
+    }
+    function setLevel(i, cx, cy) {
+      const prev = levels[level];
+      level = Math.max(0, Math.min(levels.length - 1, i));
+      const z = levels[level];
+      // keep the point under the pointer (or the centre) in place
+      const px = cx == null ? stage.clientWidth / 2 : cx;
+      const py = cy == null ? stage.clientHeight / 2 : cy;
+      const sx = (stage.scrollLeft + px) / prev, sy = (stage.scrollTop + py) / prev;
+      current.style.width = Math.round(fitWidth() * z) + 'px';
+      stage.scrollLeft = sx * z - px;
+      stage.scrollTop = sy * z - py;
+      box.classList.toggle('is-zoomed', level > 0);
+    }
+    function open(svg) {
+      opener = svg;
+      current = svg.cloneNode(true);
+      current.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+      current.removeAttribute('aria-labelledby');
+      current.setAttribute('aria-hidden', 'true');
+      current.style.width = '';
+      stage.innerHTML = '';
+      stage.appendChild(current);
+      const t = svg.querySelector('title');
+      box.setAttribute('aria-label', (t && t.textContent) || svg.getAttribute('aria-label') || 'Image');
+      box.classList.add('is-open');
+      document.body.classList.add('lightbox-lock');
+      level = 0;
+      setLevel(0);
+      closeBtn.focus();
+    }
+    function close() {
+      box.classList.remove('is-open');
+      document.body.classList.remove('lightbox-lock');
+      stage.innerHTML = '';
+      current = null;
+      if (opener) opener.focus();
+    }
+
+    svgs.forEach(svg => {
+      svg.setAttribute('tabindex', '0');
+      svg.addEventListener('click', () => open(svg));
+      svg.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(svg); }
+      });
+      const fig = svg.closest('figure');
+      if (fig && !fig.querySelector('.zoom-hint')) {
+        const hint = document.createElement('span');
+        hint.className = 'zoom-hint';
+        hint.textContent = 'Tap to enlarge';
+        const cap = fig.querySelector('figcaption');
+        fig.insertBefore(hint, cap ? cap.nextSibling : null);
+      }
+    });
+
+    box.addEventListener('click', e => {
+      const b = e.target.closest('.lightbox__btn');
+      if (b) {
+        if (b.hasAttribute('data-close')) close();
+        else setLevel(level + Number(b.dataset.z));
+        return;
+      }
+      if (current && current.contains(e.target)) {
+        const r = stage.getBoundingClientRect();
+        setLevel(level > 0 ? 0 : 2, e.clientX - r.left, e.clientY - r.top);
+      } else if (e.target === stage) {
+        close();
+      }
+    });
+    document.addEventListener('keydown', e => {
+      if (!box.classList.contains('is-open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === '+' || e.key === '=') setLevel(level + 1);
+      else if (e.key === '-') setLevel(level - 1);
+      else if (e.key === 'Tab') {
+        const btns = Array.from(box.querySelectorAll('.lightbox__btn'));
+        const i = btns.indexOf(document.activeElement);
+        e.preventDefault();
+        btns[(i + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
+      }
+    });
+    window.addEventListener('resize', () => { if (current) setLevel(level); });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initReveal();
     initWritingFilter();
@@ -185,5 +296,6 @@
     initNewsletterForms();
     initShareLinks();
     initCopyButtons();
+    initLightbox();
   });
 })();
