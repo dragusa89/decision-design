@@ -18,6 +18,8 @@
 //       turns     a conversation taking turns either side of a thread
 //   data-mask="right"    — fade the figure out towards the left, so it sits
 //                          behind a text column without competing with it
+//   data-drift="right"   — without a cursor, the focal point wanders in the
+//                          right-hand part only, clear of the title
 
 (function () {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -35,6 +37,7 @@
     const INFLUENCE = parseFloat(canvas.dataset.influence) || 240;
     const FIELD = canvas.dataset.field || 'grid';
     const MASKED = canvas.dataset.mask === 'right';
+    const DRIFT_RIGHT = canvas.dataset.drift === 'right';
     // The named fields draw a figure, not a mesh. A figure has to stay
     // legible, so it holds its shape under the cursor and carries enough
     // ink to be read without one.
@@ -346,10 +349,10 @@
     // touch devices, and desktop before first mousemove). Lissajous path so
     // it never repeats too obviously and feels organic.
     function driftPoint(t) {
-      const cx = W * 0.5;
+      const cx = W * (DRIFT_RIGHT ? 0.78 : 0.5);
       const cy = H * 0.5;
       // Amplitudes scale with viewport so the path stays inside the canvas.
-      const ax = W * 0.32;
+      const ax = W * (DRIFT_RIGHT ? 0.16 : 0.32);
       const ay = H * 0.34;
       const x = cx + Math.sin(t * 0.11) * ax + Math.sin(t * 0.27 + 1.3) * ax * 0.18;
       const y = cy + Math.cos(t * 0.09 + 0.7) * ay + Math.cos(t * 0.31 + 2.1) * ay * 0.14;

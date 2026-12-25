@@ -2482,6 +2482,13 @@ body.lightbox-lock { overflow: hidden; }
 .hero--home .hero__text { flex: 999 1 560px; min-width: 0; }
 .hero--home h1 { max-width: 20ch; margin-bottom: 24px; }
 .hero--home .hero__lede { font-size: 19px; line-height: 1.65; color: var(--heading); max-width: 52ch; margin-bottom: 0; }
+/* Fade the line field out behind the title. The stops follow the container,
+   not the window, so the title stays clear at every width. */
+.hero--home .hero-canvas {
+  --fade: linear-gradient(to right, rgba(0,0,0,0.08) calc(50% + 120px), #000 calc(50% + 500px));
+  -webkit-mask-image: var(--fade);
+  mask-image: var(--fade);
+}
 .section--questions { padding: 0 0 56px; }
 
 @media (max-width: 880px) {
