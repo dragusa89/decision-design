@@ -3104,8 +3104,6 @@ body.lightbox-lock { overflow: hidden; }
 .booking-form--open .ff-actions { margin-top: 0; padding-top: 0; border-top: 0; gap: 20px 28px; }
 .booking-form--open .cta--solid { border: 0; padding: 18px 28px; align-items: center; cursor: pointer; }
 .booking-form--open .cta__arrow { color: inherit; }
-.booking__alt { font-size: 14px; color: var(--muted); }
-.booking__alt a { color: var(--body); border-bottom: 1px solid #8a6b2a; }
 .section--intro { padding-top: 72px; padding-bottom: 72px; }
 .intro-call { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px; }
 .intro-call__text { margin-top: 12px; font-size: 16px; line-height: 1.7; color: var(--body); }
