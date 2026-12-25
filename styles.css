@@ -3216,6 +3216,10 @@ body.lightbox-lock { overflow: hidden; }
 .diag-faq summary:hover { color: var(--gold); }
 .diag-faq summary:focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; }
 .diag-faq p { padding: 0 48px 26px 0; font-size: 16px; line-height: 1.75; max-width: 64ch; }
+.booking__intro { padding-top: 26px; border-top: 1px solid var(--border); max-width: 400px; }
+.booking__intro-text { margin: 0 0 22px; font-family: var(--serif); font-size: 21px; line-height: 1.5; color: var(--heading); }
+.booking__more { margin: 28px 0 0; font-size: 14px; color: var(--muted); }
+.booking__more a { color: var(--body); border-bottom: 1px solid #8a6b2a; }
 #book { scroll-margin-top: 40px; }
 @media (max-width: 1000px) {
   .shape--four { grid-template-columns: minmax(0, 1fr); }
