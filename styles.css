@@ -2519,6 +2519,9 @@ body.lightbox-lock { overflow: hidden; }
 .section--hero-contact { padding: 120px 0 140px; }
 .section--hero-contact h1 { max-width: 20ch; margin-bottom: 40px; }
 .contact__lede { font-size: 16px; line-height: 1.75; color: var(--body); max-width: 60ch; margin: 0 0 56px; }
+.contact__lede p { margin: 0; }
+.contact__lede p + p { margin-top: 18px; }
+.contact__lede a, .contact__where a { color: var(--gold); border-bottom: 1px solid #8a6b2a; }
 .contact__direct {
   border-top: 1px solid var(--border);
   padding-top: 40px;
