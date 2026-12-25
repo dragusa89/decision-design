@@ -194,9 +194,9 @@ a { color: inherit; text-decoration: none; }
 /* The link text stays in the HTML; the logo replaces it visually on every page. */
 .nav__brand {
   display: block;
-  height: 46px;
+  height: 38px;
   aspect-ratio: 3282 / 1690;
-  margin: -12px 0;
+  margin: -8px 0;
   background: url("assets/logo/dragus-design.svg") left center / contain no-repeat;
   font-size: 0;
 }
@@ -287,7 +287,7 @@ a { color: inherit; text-decoration: none; }
 
 @media (max-width: 880px) {
   .nav { padding: 20px 24px; }
-  .nav__brand { margin: -10px 0; }
+  .nav__brand { margin: -6px 0; }
   .nav__links { display: none; }
   .nav__menu-toggle { display: inline-block; }
   :root { --gutter: 24px; }
