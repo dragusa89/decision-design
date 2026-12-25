@@ -3178,10 +3178,9 @@ body.lightbox-lock { overflow: hidden; }
   gap: 22px;
   padding: 20px 0;
   border-bottom: 1px solid var(--border);
-  font-family: var(--serif);
-  font-size: 22px;
-  line-height: 1.4;
-  color: var(--heading);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--body);
 }
 .shape--four { list-style: none; max-width: none; margin-top: 64px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .shape--four .shape__step { padding-right: 28px; }
@@ -3220,7 +3219,7 @@ body.lightbox-lock { overflow: hidden; }
   .section--diag { padding-top: 72px; padding-bottom: 72px; }
   .diag-split, .diag-who { grid-template-columns: minmax(0, 1fr); }
   .shape--four { margin-top: 40px; }
-  .diag-list li, .diag-faq summary { font-size: 20px; }
+  .diag-faq summary { font-size: 20px; }
   .diag-faq p { padding-right: 0; }
 }
 
