@@ -43,6 +43,33 @@
     });
   }
 
+  // On phones the footer pushes the fixed top bar off the screen as it arrives,
+  // so the logo and the menu are not shown twice. Same breakpoint as the CSS.
+  function initNavPush() {
+    const nav = document.querySelector('.nav');
+    const footer = document.querySelector('.footer');
+    if (!nav || !footer) return;
+    const mobile = window.matchMedia('(max-width: 880px)');
+    let queued = false;
+    function update() {
+      queued = false;
+      const over = mobile.matches ? nav.offsetHeight - footer.getBoundingClientRect().top : 0;
+      const y = Math.min(Math.max(over, 0), nav.offsetHeight);
+      nav.style.transform = y ? 'translateY(' + -y + 'px)' : '';
+      // Off-screen links must not take keyboard focus
+      nav.style.visibility = y === nav.offsetHeight ? 'hidden' : '';
+    }
+    function queue() {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(update);
+    }
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    window.addEventListener('load', queue);
+    update();
+  }
+
   function initBookingForms() {
     // Select by class name — more reliable than [data-netlify] after Netlify's
     // build-time HTML processing, which can transform that attribute.
@@ -292,6 +319,7 @@
     initReveal();
     initWritingFilter();
     initMobileNav();
+    initNavPush();
     initBookingForms();
     initNewsletterForms();
     initShareLinks();
