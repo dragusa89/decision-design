@@ -216,20 +216,13 @@
   </div>
 </section>
 
-<section class="section section--closing" id="book" data-screen-label="08 Diagnostic — Booking it">
-  <div class="container">
-    <div class="booking">
-      <div class="booking__lead">
-        <h2 class="closing__title">Booking it.</h2>
-        <p class="booking__how">Three sentences about the situation, and I&rsquo;ll write back within a day to find a time. Nothing to pay until we have spoken.</p>
-        <p class="booking__mail"><a href="mailto:adam@dragusdesign.com?subject=The%20Diagnostic" data-copy="adam@dragusdesign.com">adam@dragusdesign.com</a><button type="button" class="copy-btn" data-copy="adam@dragusdesign.com">Copy</button></p>
-        <div class="booking__intro">
-          <p class="booking__intro-text">Not ready to book? Let&rsquo;s have a 15-minute call first, just to get to know each other. It&rsquo;s free.</p>
-          <a class="cta" href="https://calendar.app.google/dPFTERnWvCkxebGk7" target="_blank" rel="noopener">Book a free intro call <span class="cta__arrow">&rarr;</span></a>
-          <p class="booking__more">Or start with <a href="writing.html">the writing</a> or the <a href="ai.html#talk">recorded talk</a>.</p>
-        </div>
-      </div>
-      <form class="booking-form" name="diagnostic" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<section class="section surface section--diag" id="book" data-screen-label="08 Diagnostic — Booking it">
+  <div class="container diag-split">
+    <div>
+      <h2 class="closing__title">Booking it.</h2>
+      <p class="booking__how">Three sentences about the situation, and I&rsquo;ll write back within a day to find a time. Nothing to pay until we have spoken.</p>
+    </div>
+      <form class="booking-form booking-form--open" name="diagnostic" method="POST" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="diagnostic" />
         <p class="bot-trap" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
         <div class="ff-field">
@@ -245,13 +238,24 @@
           <textarea id="dg-situation" name="situation" rows="4" required></textarea>
         </div>
         <div class="ff-actions">
-          <button type="submit" class="cta cta--solid">Send<span class="cta__arrow">&rarr;</span></button>
+          <button type="submit" class="cta cta--solid">Book the Diagnostic<span class="cta__arrow">&rarr;</span></button>
+          <span class="booking__alt">or write to <a href="mailto:adam@dragusdesign.com?subject=The%20Diagnostic">adam@dragusdesign.com</a></span>
         </div>
         <p class="ff-sent" role="status">Thank you &mdash; it reached me. I&rsquo;ll come back within a day with a time.</p>
       </form>
-    </div>
   </div>
 </section>
+
+<section class="section section--intro" data-screen-label="09 Diagnostic — Intro call">
+  <div class="container intro-call">
+    <div>
+      <h2 class="diag-title">Not ready to book?</h2>
+      <p class="intro-call__text">Let&rsquo;s have a 15-minute call first, just to get to know each other. It&rsquo;s free.</p>
+    </div>
+    <a class="intro-call__btn" href="https://calendar.app.google/dPFTERnWvCkxebGk7" target="_blank" rel="noopener">Book a free intro call</a>
+  </div>
+</section>
+
 <footer class="footer" data-screen-label="Footer">
   <div class="container">
     <div class="footer__row">
