@@ -55,6 +55,15 @@
       t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
       y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, 'clarity', 'script', CLARITY_ID);
+    signalClarity('granted');
+  }
+
+  // For visits from the EEA, UK and Switzerland, Clarity sets no cookies
+  // until it is told about the consent, and then counts every page view as a
+  // new visitor. Ad storage stays denied: the banner only asks about usage.
+  function signalClarity(analytics) {
+    if (typeof window.clarity !== 'function') return;
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: analytics });
   }
 
   // Clearing what an earlier yes may have left behind.
@@ -97,7 +106,12 @@
       var yes = btn.getAttribute('data-consent') === 'yes';
       remember(yes ? 'granted' : 'denied');
       hide();
-      if (yes) loadAnalytics(); else clearCookies();
+      if (yes) {
+        if (loaded) signalClarity('granted'); else loadAnalytics();
+      } else {
+        signalClarity('denied');
+        clearCookies();
+      }
     });
 
     document.body.appendChild(el);
