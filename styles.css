@@ -3177,7 +3177,11 @@ body.lightbox-lock { overflow: hidden; }
 .diag-split .risk { margin-top: 0; }
 .diag-cta__note { font-size: 15px; color: var(--body); }
 .diag-list { list-style: none; border-top: 1px solid var(--border); }
+.diag-list svg { flex: 0 0 34px; }
 .diag-list li {
+  display: flex;
+  align-items: center;
+  gap: 22px;
   padding: 20px 0;
   border-bottom: 1px solid var(--border);
   font-family: var(--serif);
