@@ -3108,7 +3108,9 @@ body.lightbox-lock { overflow: hidden; }
 .intro-call { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px; }
 .intro-call__text { margin-top: 12px; font-size: 16px; line-height: 1.7; color: var(--body); }
 .intro-call__btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   padding: 16px 26px;
   border: 1px solid var(--gold-dim);
   font-size: 13px;
@@ -3118,6 +3120,7 @@ body.lightbox-lock { overflow: hidden; }
   color: var(--gold);
   transition: border-color 200ms ease, color 200ms ease;
 }
+.intro-call__btn svg { flex: none; }
 .intro-call__btn:hover, .intro-call__btn:focus-visible { border-color: var(--gold); color: var(--white); }
 @media (max-width: 640px) {
   .booking-form--open { grid-template-columns: minmax(0, 1fr); }
