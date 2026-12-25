@@ -1076,11 +1076,11 @@ a { color: inherit; text-decoration: none; }
 }
 
 .footer__brand {
-  height: 35px;
+  height: 72px;
   aspect-ratio: 3282 / 1690;
   background: url("assets/logo/dragus-design.svg") left center / contain no-repeat;
   font-size: 0;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 .footer__tag {
