@@ -3298,3 +3298,13 @@ body.lightbox-lock { overflow: hidden; }
 .nl-title { margin: 0 0 24px; }
 .nl-row--home { align-items: flex-end; }
 .nl-row--home > *:first-child { flex-basis: 660px; }
+
+/* Shown when a form submission is refused or never reaches the host. */
+.booking-form .ff-error,
+.newsletter-form .ff-error {
+  grid-column: 1 / -1;
+  flex-basis: 100%;
+  margin: 12px 0 0;
+  font-size: 15px;
+  color: var(--heading);
+}

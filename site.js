@@ -70,6 +70,32 @@
     update();
   }
 
+  // Thank the visitor only once the host has accepted the submission; otherwise
+  // say so and leave the form open, so a lost sign-up is not mistaken for a sent one.
+  function sendForm(form) {
+    var error = form.querySelector('.ff-error');
+    if (error) error.remove();
+    fetch(window.location.pathname, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString()
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error('Form submission failed: ' + res.status);
+        form.classList.add('is-sent');
+      })
+      .catch(function () {
+        var hu = (document.documentElement.lang || 'en').indexOf('hu') === 0;
+        error = document.createElement('p');
+        error.className = 'ff-error';
+        error.setAttribute('role', 'alert');
+        error.textContent = hu
+          ? 'Nem sikerült elküldeni. Próbáld újra, vagy írj az adam@dragusdesign.com címre.'
+          : 'That did not go through. Please try again, or write to adam@dragusdesign.com.';
+        form.appendChild(error);
+      });
+  }
+
   function initBookingForms() {
     // Select by class name — more reliable than [data-netlify] after Netlify's
     // build-time HTML processing, which can transform that attribute.
@@ -80,15 +106,7 @@
         e.preventDefault();
         e.stopImmediatePropagation();
 
-        var body = new URLSearchParams(new FormData(form)).toString();
-
-        fetch(window.location.pathname, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: body
-        })
-          .then(function () { form.classList.add('is-sent'); })
-          .catch(function () { form.classList.add('is-sent'); });
+        sendForm(form);
       }, true); // true = capture phase
     });
   }
@@ -98,14 +116,7 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         e.stopImmediatePropagation();
-        var body = new URLSearchParams(new FormData(form)).toString();
-        fetch(window.location.pathname, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: body
-        })
-          .then(function () { form.classList.add('is-sent'); })
-          .catch(function () { form.classList.add('is-sent'); });
+        sendForm(form);
       }, true);
     });
   }
