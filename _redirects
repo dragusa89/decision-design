@@ -21,3 +21,15 @@
 
 # Old handoff bundle, never linked.
 /project/*          /               301
+
+# Article retitled on 22 Dec 2026; the old address was live and in the
+# sitemap for about a minute.
+/writing/the-death-of-best-practice       /writing/when-everyone-uses-the-same-tool  301
+/writing/the-death-of-best-practice.html  /writing/when-everyone-uses-the-same-tool  301
+
+# Ad landing page replaced on 26 Dec 2026; the original article is still live.
+/read/three-concepts       /writing/why-show-three-concepts-instead-of-one  301
+/read/three-concepts.html  /writing/why-show-three-concepts-instead-of-one  301
+
+# "About me" page of the previous Hungarian site, still in search results.
+/rolam              /hu             301
