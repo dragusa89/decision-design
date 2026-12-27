@@ -1471,6 +1471,32 @@ a { color: inherit; text-decoration: none; }
 }
 .article-prose a:hover { border-bottom-color: #C9A84C; }
 
+/* Lists */
+.article-prose .prose-list {
+  list-style: none;
+  margin: 0 0 1.8em;
+  padding: 0;
+}
+.article-prose .prose-list li {
+  position: relative;
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.85;
+  color: #A09880;
+  padding-left: 24px;
+  margin: 0 0 0.9em;
+}
+.article-prose .prose-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.9em;
+  width: 10px;
+  height: 1px;
+  background: #C9A84C;
+}
+
 /* Data tables */
 .article-prose table {
   width: 100%;
