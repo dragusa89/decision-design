@@ -90,40 +90,105 @@
 <hr class="divider" />
 
 <section class="section section--diag" data-screen-label="02 Diagnostic — From here to there">
-  <div class="container">
-    <div class="diag-split">
-      <h2 class="diag-title reveal">The gap, in numbers</h2>
-      <div class="prose reveal">
-        <p>Take a freelance designer who bills 2,500 EUR a month. This is what the distance between settling for less and getting there can look like.</p>
+  <div class="container reveal" data-gap-tabs>
+    <div class="gap-head">
+      <h2 class="diag-title">The gap, in numbers</h2>
+      <div class="gap-tabs" role="tablist" aria-label="Who you are" hidden>
+        <button type="button" role="tab" id="gap-tab-freelancer" aria-controls="gap-freelancer" aria-selected="true">Freelancer</button>
+        <button type="button" role="tab" id="gap-tab-agency" aria-controls="gap-agency" aria-selected="false" tabindex="-1">Agency</button>
+        <button type="button" role="tab" id="gap-tab-in-house" aria-controls="gap-in-house" aria-selected="false" tabindex="-1">In-house lead</button>
       </div>
     </div>
-    <div class="gap reveal">
-      <div class="gap__side">
-        <h3 class="label">Where you are</h3>
-        <p class="gap__figure">2,500 EUR</p>
-        <p class="gap__sub">a month, 30,000 EUR a year</p>
-        <ul class="gap__list">
-          <li><strong>10 of 20 proposals won.</strong> The other ten were unpaid work.</li>
-          <li><strong>The same fee as last year.</strong> It drops when the client pushes.</li>
-          <li><strong>You hear the decision</strong> after it has been made.</li>
-        </ul>
+    <div class="gap-panel" role="tabpanel" id="gap-freelancer" aria-labelledby="gap-tab-freelancer">
+      <p class="gap-panel__intro">Take a freelance designer who bills 2,500 EUR a month. This is what the distance between settling for less and getting there can look like.</p>
+      <div class="gap">
+        <div class="gap__side">
+          <h3 class="label">Where you are</h3>
+          <p class="gap__figure">2,500 EUR</p>
+          <p class="gap__sub">a month, 30,000 EUR a year</p>
+          <ul class="gap__list">
+            <li><strong>10 of 20 proposals won.</strong> The other ten were unpaid work.</li>
+            <li><strong>The same fee as last year.</strong> It drops when the client pushes.</li>
+            <li><strong>You hear the decision</strong> after it has been made.</li>
+          </ul>
+        </div>
+        <div class="gap__bridge">
+          <h3 class="label">The Diagnostic</h3>
+          <p>We find out which of these holds you back the most, and why. You leave with a roadmap: what to fix first, and how.</p>
+        </div>
+        <div class="gap__side gap__side--to">
+          <h3 class="label">Where you want to be</h3>
+          <p class="gap__figure">2,625&ndash;3,000 EUR</p>
+          <p class="gap__sub"><strong>5&ndash;20% more revenue.</strong> 1,500&ndash;6,000 EUR more a year</p>
+          <ul class="gap__list">
+            <li><strong>11 of 20 proposals won.</strong> 10% more clients from the same effort.</li>
+            <li><strong>A 14% higher fee</strong> on half of your work, and it holds.</li>
+            <li><strong>You are in the room</strong> before the decision is made.</li>
+          </ul>
+        </div>
       </div>
-      <div class="gap__bridge">
-        <h3 class="label">The Diagnostic</h3>
-        <p>We find out which of these holds you back the most, and why. You leave with a roadmap: what to fix first, and how.</p>
-      </div>
-      <div class="gap__side gap__side--to">
-        <h3 class="label">Where you want to be</h3>
-        <p class="gap__figure">2,625&ndash;3,000 EUR</p>
-        <p class="gap__sub"><strong>5&ndash;20% more revenue.</strong> 1,500&ndash;6,000 EUR more a year</p>
-        <ul class="gap__list">
-          <li><strong>11 of 20 proposals won.</strong> 10% more clients from the same effort.</li>
-          <li><strong>A 14% higher fee</strong> on half of your work, and it holds.</li>
-          <li><strong>You are in the room</strong> before the decision is made.</li>
-        </ul>
-      </div>
+      <p class="gap__note">An example, not a promise. The 5&ndash;20% is my own cautious estimate of what a freelancer can reach, not a measured client result, and it takes work after the Diagnostic. Winning 11 of 20, and raising the fee on half of your work, are goals I set for this example. The starting point, about half of proposals accepted, is from <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">Nusii</a>. 14% is the average increase among freelancers who raised their rate, from <a href="https://www.freelance.de/blog/freelancer-studie-2026-alle-ergebnisse-der-neuen-studie-auf-einen-blick/" target="_blank" rel="noopener">freelance.de</a>.</p>
     </div>
-    <p class="gap__note reveal">An example, not a promise. The 5&ndash;20% is my own cautious estimate of what a freelancer can reach, not a measured client result, and it takes work after the Diagnostic. Winning 11 of 20, and raising the fee on half of your work, are goals I set for this example. The starting point, about half of proposals accepted, is from <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">Nusii</a>. 14% is the average increase among freelancers who raised their rate, from <a href="https://www.freelance.de/blog/freelancer-studie-2026-alle-ergebnisse-der-neuen-studie-auf-einen-blick/" target="_blank" rel="noopener">freelance.de</a>.</p>
+    <div class="gap-panel" role="tabpanel" id="gap-agency" aria-labelledby="gap-tab-agency">
+      <p class="gap-panel__intro">Take an agency that bills 600,000 EUR a year. The work is good, and most of what it earns goes into delivering it.</p>
+      <div class="gap">
+        <div class="gap__side">
+          <h3 class="label">Where you are</h3>
+          <p class="gap__figure">13% margin</p>
+          <p class="gap__sub">78,000 EUR profit a year</p>
+          <ul class="gap__list">
+            <li><strong>8 of 20 larger proposals won.</strong> The other twelve were unpaid work.</li>
+            <li><strong>The scope grows, the price doesn&rsquo;t.</strong> The extras go out unbilled.</li>
+            <li><strong>You defend a list of hours</strong> against a cheaper list.</li>
+          </ul>
+        </div>
+        <div class="gap__bridge">
+          <h3 class="label">The Diagnostic</h3>
+          <p>We find out which of these holds you back the most, and why. You leave with a roadmap: what to fix first, and how.</p>
+        </div>
+        <div class="gap__side gap__side--to">
+          <h3 class="label">Where you want to be</h3>
+          <p class="gap__figure">17% margin</p>
+          <p class="gap__sub"><strong>38% more profit.</strong> 30,000 EUR more a year</p>
+          <ul class="gap__list">
+            <li><strong>9 of 20 won.</strong> One more client from the same effort.</li>
+            <li><strong>5% more for the same work.</strong> That alone is the 30,000 EUR.</li>
+            <li><strong>You agree on what it is worth</strong> before anyone asks for a price.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="gap__note">An example, not a promise, and not a measured client result. 13% is the average net margin of digital agencies, from <a href="https://prometheanresearch.kit.com/posts/new-research-2026-state-of-digital-services-report" target="_blank" rel="noopener">Promethean Research</a>. About 40% of proposals between 15,000 and 50,000 USD are accepted, from <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">Nusii</a>. The 600,000 EUR, the 5% and the ninth proposal are figures I chose for this example. The profit counts only the 5%, with costs unchanged.</p>
+    </div>
+    <div class="gap-panel" role="tabpanel" id="gap-in-house" aria-labelledby="gap-tab-in-house">
+      <p class="gap-panel__intro">Take a design lead with a team of five, where one piece of work in five gets overruled late.</p>
+      <div class="gap">
+        <div class="gap__side">
+          <h3 class="label">Where you are</h3>
+          <p class="gap__figure">1 in 5</p>
+          <p class="gap__sub">overruled late. One designer&rsquo;s work, all year</p>
+          <ul class="gap__list">
+            <li><strong>Too many people decide.</strong> You find out who at the review.</li>
+            <li><strong>You hear the decision</strong> after it has been made.</li>
+            <li><strong>Your team does the work twice.</strong> The deadline stays.</li>
+          </ul>
+        </div>
+        <div class="gap__bridge">
+          <h3 class="label">The Diagnostic</h3>
+          <p>We find out which of these holds you back the most, and why. You leave with a roadmap: what to fix first, and how.</p>
+        </div>
+        <div class="gap__side gap__side--to">
+          <h3 class="label">Where you want to be</h3>
+          <p class="gap__figure">1 in 10</p>
+          <p class="gap__sub"><strong>50% less work lost.</strong> Half a designer&rsquo;s year back</p>
+          <ul class="gap__list">
+            <li><strong>You know who decides</strong> before the work starts.</li>
+            <li><strong>You are in the room</strong> before the decision is made.</li>
+            <li><strong>Your team does the work once.</strong> The time goes into the next one.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="gap__note">An example, not a promise, and not a measured client result. The team of five, the 1 in 5 and the 1 in 10 are figures I chose for this example. In a survey of 100 practitioners, 54% named too many stakeholders as what blocks the work, and 12% said their team reliably ships what its design sessions produce, from <a href="https://designsprintx.com/articles/is-design-thinking-dead-in-2026" target="_blank" rel="noopener">Design Sprint X</a>.</p>
+    </div>
   </div>
 </section>
 

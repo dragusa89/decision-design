@@ -3288,7 +3288,20 @@ body.lightbox-lock { overflow: hidden; }
 }
 
 /* Diagnostic page: from where to where, with the Diagnostic as the bridge */
-.gap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 1fr); margin-top: 64px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.gap-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; }
+.gap-tabs { display: flex; border: 1px solid var(--border); }
+.gap-tabs[hidden] { display: none; }
+.gap-tabs button { min-height: 44px; padding: 10px 24px; border: 0; background: none; color: var(--body); font-family: var(--sans); font-size: 15px; font-weight: 500; cursor: pointer; }
+.gap-tabs button + button { border-left: 1px solid var(--border); }
+.gap-tabs button:hover { color: var(--gold); }
+.gap-tabs button[aria-selected="true"] { background: var(--gold); color: var(--black); }
+.gap-tabs button:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+.gap-panel { margin-top: 32px; }
+.gap-panel + .gap-panel { margin-top: 72px; }
+.is-tabbed .gap-panel { margin-top: 32px; }
+.gap-panel[hidden] { display: none; }
+.gap-panel__intro { font-size: 18px; line-height: 1.7; max-width: 66ch; }
+.gap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 1fr); margin-top: 40px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .gap .label { display: block; margin: 0 0 18px; line-height: 1.5; }
 .gap__side { padding: 36px 36px 36px 0; }
 .gap__side--to { padding: 36px 0 36px 36px; }
@@ -3307,6 +3320,7 @@ body.lightbox-lock { overflow: hidden; }
 .gap__note { margin-top: 24px; max-width: 92ch; font-size: 14px; line-height: 1.7; color: var(--muted); }
 .gap__note a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 1001px) { .gap__list li:not(:last-child) { min-height: 85px; } }
+@media (max-width: 480px) { .gap-tabs { width: 100%; } .gap-tabs button { flex: 1 1 auto; padding: 10px 8px; font-size: 14px; } }
 @media (max-width: 1000px) {
   .gap { grid-template-columns: minmax(0, 1fr); margin-top: 40px; }
   .gap__side, .gap__side--to { padding: 32px 0; }

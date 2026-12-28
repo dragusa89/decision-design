@@ -338,3 +338,36 @@
     initLightbox();
   });
 })();
+
+// Diagnostic page: the from-to block, one panel per audience. Without JS all panels show.
+(function initGapTabs() {
+  function start() {
+    const root = document.querySelector('[data-gap-tabs]');
+    if (!root) return;
+    const list = root.querySelector('[role="tablist"]');
+    const tabs = Array.from(list.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    list.hidden = false;
+    root.classList.add('is-tabbed');
+    select(tabs[0]);
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(t));
+      t.addEventListener('keydown', (e) => {
+        const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!step) return;
+        e.preventDefault();
+        select(tabs[(i + step + tabs.length) % tabs.length], true);
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
