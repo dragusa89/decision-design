@@ -3287,6 +3287,34 @@ body.lightbox-lock { overflow: hidden; }
   .diag-faq p { padding-right: 0; }
 }
 
+/* Diagnostic page: from where to where, with the Diagnostic as the bridge */
+.gap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 1fr); margin-top: 64px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.gap .label { display: block; margin: 0 0 18px; line-height: 1.5; }
+.gap__side { padding: 36px 36px 36px 0; }
+.gap__side--to { padding: 36px 0 36px 36px; }
+.gap__side:not(.gap__side--to) .label { color: var(--muted); }
+.gap__figure { font-weight: 600; font-size: clamp(26px, 2.7vw, 36px); line-height: 1.1; letter-spacing: -0.03em; color: var(--body); white-space: nowrap; }
+.gap__side--to .gap__figure { color: var(--white); }
+.gap__sub { margin-top: 10px; font-size: 15px; line-height: 1.6; }
+.gap__sub strong { font-weight: 600; color: var(--gold); }
+.gap__list { list-style: none; margin-top: 28px; }
+.gap__list li { padding: 16px 0; border-top: 1px solid var(--border); font-size: 16px; line-height: 1.6; color: var(--body); }
+.gap__list li:last-child { padding-bottom: 0; }
+.gap__list strong { font-weight: 500; color: var(--heading); }
+.gap__bridge { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 36px 40px; background: var(--surface); }
+.gap__bridge p { font-size: 18px; line-height: 1.6; color: var(--heading); }
+.gap__bridge::after { content: "\2192"; position: absolute; right: -18px; top: 50%; width: 36px; height: 36px; margin-top: -18px; display: grid; place-items: center; border-radius: 50%; background: var(--gold); color: var(--black); font-size: 17px; line-height: 1; }
+.gap__note { margin-top: 24px; max-width: 92ch; font-size: 14px; line-height: 1.7; color: var(--muted); }
+.gap__note a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 1001px) { .gap__list li:not(:last-child) { min-height: 85px; } }
+@media (max-width: 1000px) {
+  .gap { grid-template-columns: minmax(0, 1fr); margin-top: 40px; }
+  .gap__side, .gap__side--to { padding: 32px 0; }
+  .gap__bridge { padding: 32px 24px 40px; }
+  .gap__bridge::after { content: "\2193"; right: auto; left: 24px; top: auto; bottom: -18px; margin: 0; }
+  .gap__side--to { padding-top: 44px; }
+}
+
 /* A closing that carries a line of explanation with it ------------------- */
 .closing--with-note { align-items: flex-end; }
 .closing--with-note .closing__lead { flex: 1 1 560px; min-width: 0; }
