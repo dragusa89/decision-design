@@ -372,7 +372,8 @@
   else start();
 })();
 
-// Diagnostic page: one number, one slider, one result. Each stop adds one topic.
+// Diagnostic page: one number, one slider, one result. The first stop is today;
+// each further stop turns one present state into its ideal state.
 // Nothing typed here is stored or sent.
 (function initGapCalc() {
   const num = (n) => Math.round(n).toLocaleString('en-US');
@@ -384,6 +385,7 @@
     team: (v, g) => [one(v * 2.4) + ' months', one(v * 2.4 * (1 - g)) + ' months',
       'of work overruled late each year. ' + one(v * 2.4 * g) + ' months back.']
   };
+  const todays = { bill: 'a month.', profit: 'of profit a year.', team: 'of work overruled late each year.' };
   function setup(panel) {
     const field = panel.querySelector('input[type="number"]');
     const range = panel.querySelector('input[type="range"]');
@@ -395,13 +397,16 @@
       const pct = Number(stops[at].dataset.pct);
       const v = Math.min(Math.max(Number(field.value) || 0, 0), Number(field.max));
       const out = v ? modes[panel.dataset.gapMode](v, pct / 100) : ['\u2013', '\u2013', 'Type in your number.'];
-      part('now').textContent = out[0];
+      const today = at === 0;
+      part('now').textContent = today ? 'Today' : out[0];
+      panel.querySelector('.gap-result__arrow').hidden = today;
       part('then').textContent = out[1];
-      part('more').textContent = out[2];
+      part('more').textContent = today && v ? todays[panel.dataset.gapMode] + ' Pull the slider.' : out[2];
+      part('tag').hidden = today && panel.dataset.gapMode === 'bill';
       stops.forEach((li, i) => li.classList.toggle('is-on', i <= at));
-      topics.forEach((li, i) => li.classList.toggle('is-off', i > at));
-      range.setAttribute('aria-valuetext', pct + '%, ' + topics[at].querySelector('h3').textContent);
-      range.style.setProperty('--fill', at / 3 * 100 + '%');
+      topics.forEach((li, i) => li.classList.toggle('is-on', i < at));
+      range.setAttribute('aria-valuetext', today ? 'Today' : pct + '%, ' + topics[at - 1].querySelector('.gap-state--then h3').textContent);
+      range.style.setProperty('--fill', at / 4 * 100 + '%');
     }
     range.hidden = false;
     field.addEventListener('input', update);
