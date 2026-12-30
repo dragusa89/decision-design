@@ -3301,6 +3301,30 @@ body.lightbox-lock { overflow: hidden; }
 .is-tabbed .gap-panel { margin-top: 32px; }
 .gap-panel[hidden] { display: none; }
 .gap-panel__intro { font-size: 18px; line-height: 1.7; max-width: 66ch; }
+.gap-calc { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 28px 72px; margin-top: 36px; }
+.gap-calc[hidden] { display: none; }
+.gap-calc label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; margin-bottom: 12px; font-size: 15px; line-height: 1.5; color: var(--body); }
+.gap-calc__out { font-weight: 600; color: var(--gold); }
+.gap-calc__input { display: flex; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--gold-dim); }
+.gap-calc__input:focus-within { border-color: var(--gold); }
+.gap-calc__input input { flex: 1 1 auto; min-width: 0; width: 100%; padding: 4px 0 8px; border: 0; background: none; color: var(--white); font-family: var(--sans); font-size: 26px; font-weight: 600; letter-spacing: -0.02em; outline: none; appearance: textfield; -moz-appearance: textfield; }
+.gap-calc__input input::-webkit-inner-spin-button, .gap-calc__input input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.gap-calc__input span { font-size: 15px; color: var(--muted); }
+.gap-calc input[type="range"] { --fill: 0%; -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: none; cursor: pointer; }
+.gap-calc input[type="range"]::-webkit-slider-runnable-track { height: 4px; background: linear-gradient(to right, var(--gold) var(--fill), var(--border) var(--fill)); }
+.gap-calc input[type="range"]::-moz-range-track { height: 4px; background: linear-gradient(to right, var(--gold) var(--fill), var(--border) var(--fill)); }
+.gap-calc input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; margin-top: -11px; border: 0; border-radius: 50%; background: var(--gold); }
+.gap-calc input[type="range"]::-moz-range-thumb { width: 26px; height: 26px; border: 0; border-radius: 50%; background: var(--gold); }
+.gap-calc input[type="range"]:focus { outline: none; }
+.gap-calc input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--white); outline-offset: 3px; }
+.gap-calc input[type="range"]:focus-visible::-moz-range-thumb { outline: 2px solid var(--white); outline-offset: 3px; }
+.gap-calc__ends { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); }
+.gap__list li { transition: opacity 0.25s ease; }
+.gap__list li.is-off { opacity: 0.35; }
+.gap__bridge .gap__count { margin-bottom: 12px; font-weight: 600; font-size: 22px; line-height: 1.3; color: var(--gold); }
+.gap__count[hidden] { display: none; }
+@media (max-width: 880px) { .gap-calc { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .gap__list li { transition: none; } }
 .gap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 1fr); margin-top: 40px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .gap .label { display: block; margin: 0 0 18px; line-height: 1.5; }
 .gap__side { padding: 36px 36px 36px 0; }

@@ -99,35 +99,49 @@
         <button type="button" role="tab" id="gap-tab-in-house" aria-controls="gap-in-house" aria-selected="false" tabindex="-1">In-house lead</button>
       </div>
     </div>
-    <div class="gap-panel" role="tabpanel" id="gap-freelancer" aria-labelledby="gap-tab-freelancer">
+    <div class="gap-panel" role="tabpanel" data-clarity-mask="true" id="gap-freelancer" aria-labelledby="gap-tab-freelancer">
       <p class="gap-panel__intro">Take a freelance designer who bills 2,500 EUR a month. This is what the distance between settling for less and getting there can look like.</p>
+      <div class="gap-calc" data-gap-calc hidden>
+        <div class="gap-calc__field">
+          <label for="gap-bill">What do you bill in a month?</label>
+          <div class="gap-calc__input"><input id="gap-bill" type="number" inputmode="numeric" min="0" max="1000000" step="100" value="2500" autocomplete="off" /><span>EUR</span></div>
+        </div>
+        <div class="gap-calc__field gap-calc__field--wide">
+          <label for="gap-growth">How much more do you want? <output class="gap-calc__out" for="gap-bill gap-growth" data-gap="growth"></output></label>
+          <input id="gap-growth" type="range" min="5" max="20" step="1" value="5" />
+          <div class="gap-calc__ends" aria-hidden="true"><span>5%, one topic</span><span>20%, four topics</span></div>
+        </div>
+      </div>
       <div class="gap">
         <div class="gap__side">
           <h3 class="label">Where you are</h3>
-          <p class="gap__figure">2,500 EUR</p>
-          <p class="gap__sub">a month, 30,000 EUR a year</p>
+          <p class="gap__figure" data-gap="now">2,500 EUR</p>
+          <p class="gap__sub" data-gap="now-year">a month, 30,000 EUR a year</p>
           <ul class="gap__list">
-            <li><strong>10 of 20 proposals won.</strong> The other ten were unpaid work.</li>
-            <li><strong>The same fee as last year.</strong> It drops when the client pushes.</li>
-            <li><strong>You hear the decision</strong> after it has been made.</li>
+            <li data-from="5"><strong>10 of 20 proposals won.</strong> The other ten were unpaid work.</li>
+            <li data-from="6"><strong>The same fee as last year.</strong> It drops when the client pushes.</li>
+            <li data-from="13"><strong>You hear the decision</strong> after it has been made.</li>
+            <li data-from="17"><strong>You take the clients who come.</strong> They set the terms.</li>
           </ul>
         </div>
         <div class="gap__bridge">
           <h3 class="label">The Diagnostic</h3>
+          <p class="gap__count" data-gap="count" aria-live="polite" hidden></p>
           <p>We find out which of these holds you back the most, and why. You leave with a roadmap: what to fix first, and how.</p>
         </div>
         <div class="gap__side gap__side--to">
           <h3 class="label">Where you want to be</h3>
-          <p class="gap__figure">2,625&ndash;3,000 EUR</p>
-          <p class="gap__sub"><strong>5&ndash;20% more revenue.</strong> 1,500&ndash;6,000 EUR more a year</p>
+          <p class="gap__figure" data-gap="then">2,625&ndash;3,000 EUR</p>
+          <p class="gap__sub"><strong data-gap="pct">5&ndash;20% more revenue.</strong> <span data-gap="more">1,500&ndash;6,000 EUR more a year</span></p>
           <ul class="gap__list">
-            <li><strong>11 of 20 proposals won.</strong> 10% more clients from the same effort.</li>
-            <li><strong>A 14% higher fee</strong> on half of your work, and it holds.</li>
-            <li><strong>You are in the room</strong> before the decision is made.</li>
+            <li data-from="5"><strong>Proposals.</strong> 11 of 20 won, 10% more clients from the same effort.</li>
+            <li data-from="6"><strong>Price negotiation.</strong> A 14% higher fee on half of your work, and it holds.</li>
+            <li data-from="13"><strong>The boardroom meeting.</strong> You are in the room before the decision is made.</li>
+            <li data-from="17"><strong>Choosing clients.</strong> One job in five goes to a client who pays 25% more.</li>
           </ul>
         </div>
       </div>
-      <p class="gap__note">An example, not a promise. The 5&ndash;20% is my own cautious estimate of what a freelancer can reach, not a measured client result, and it takes work after the Diagnostic. Winning 11 of 20, and raising the fee on half of your work, are goals I set for this example. The starting point, about half of proposals accepted, is from <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">Nusii</a>. 14% is the average increase among freelancers who raised their rate, from <a href="https://www.freelance.de/blog/freelancer-studie-2026-alle-ergebnisse-der-neuen-studie-auf-einen-blick/" target="_blank" rel="noopener">freelance.de</a>.</p>
+      <p class="gap__note">An example, not a promise. The 5&ndash;20% is my own cautious estimate of what a freelancer can reach, not a measured client result, and it takes work after the Diagnostic. The order of the topics, and how far each one takes you, is my own judgment. Winning 11 of 20, raising the fee on half of your work and one better-paying job in five are goals I set for this example. The starting point, about half of proposals accepted, is from <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">Nusii</a>. 14% is the average increase among freelancers who raised their rate, from <a href="https://www.freelance.de/blog/freelancer-studie-2026-alle-ergebnisse-der-neuen-studie-auf-einen-blick/" target="_blank" rel="noopener">freelance.de</a>. The number you type stays in your browser.</p>
     </div>
     <div class="gap-panel" role="tabpanel" id="gap-agency" aria-labelledby="gap-tab-agency">
       <p class="gap-panel__intro">Take an agency that bills 600,000 EUR a year. The work is good, and most of what it earns goes into delivering it.</p>

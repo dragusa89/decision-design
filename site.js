@@ -371,3 +371,46 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
+
+// Diagnostic page, freelancer panel: the visitor's own number and a 5-20% slider.
+// Each topic joins at its own growth (data-from). Nothing typed here is stored or sent.
+(function initGapCalc() {
+  function start() {
+    const calc = document.querySelector('[data-gap-calc]');
+    if (!calc) return;
+    const panel = calc.closest('.gap-panel');
+    const bill = calc.querySelector('#gap-bill');
+    const growth = calc.querySelector('#gap-growth');
+    const put = (name, text) => { panel.querySelector('[data-gap="' + name + '"]').textContent = text; };
+    const eur = (n) => Math.round(n).toLocaleString('en-US') + ' EUR';
+    const words = ['', '1 topic', '2 topics', '3 topics', '4 topics'];
+    function update() {
+      const pct = Number(growth.value);
+      const month = Math.min(Math.max(Number(bill.value) || 0, 0), 1000000);
+      const more = month * 12 * pct / 100;
+      put('now', month ? eur(month) : '\u2013');
+      put('now-year', month ? 'a month, ' + eur(month * 12) + ' a year' : 'a month');
+      put('then', month ? eur(month * (1 + pct / 100)) : '\u2013');
+      put('pct', pct + '% more revenue.');
+      put('more', month ? eur(more) + ' more a year' : '');
+      put('growth', pct + '%' + (month ? ', ' + eur(more) + ' a year' : ''));
+      panel.querySelectorAll('[data-from]').forEach((li) => {
+        li.classList.toggle('is-off', pct < Number(li.dataset.from));
+      });
+      const count = panel.querySelectorAll('.gap__side--to [data-from]:not(.is-off)').length;
+      const text = words[count] + ' to work on';
+      const box = panel.querySelector('[data-gap="count"]');
+      if (box.textContent !== text) box.textContent = text;
+      growth.setAttribute('aria-valuetext', pct + '% more, ' + text.toLowerCase());
+      growth.style.setProperty('--fill', (pct - 5) / 15 * 100 + '%');
+    }
+    calc.hidden = false;
+    panel.querySelector('[data-gap="count"]').hidden = false;
+    panel.querySelector('.gap-panel__intro').textContent = 'Type in what you bill, then pull the slider. The more you want, the more topics there are to work on.';
+    bill.addEventListener('input', update);
+    growth.addEventListener('input', update);
+    update();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
