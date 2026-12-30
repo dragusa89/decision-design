@@ -3334,8 +3334,36 @@ body.lightbox-lock { overflow: hidden; }
 .gap-how summary:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
 .gap-how p { max-width: 80ch; padding-top: 10px; font-size: 15px; line-height: 1.7; color: var(--muted); }
 .gap-how a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 1000px) { .gap-cols { grid-template-columns: minmax(0, 1fr); } .gap-left { padding: 28px 24px; } .gap-topics { display: block; } .gap-topics h3 { font-size: 20px; } .gap-topics li { padding: 24px 0; } .gap-state { gap: 18px; } }
-@media (max-width: 480px) { .gap-more { min-height: 4.8em; } .gap-left { padding: 24px 20px; } .gap-next .cta--solid { padding: 16px 20px; } .gap-say, .gap-say input { font-size: 17px; } }
+/* Narrow screens: one card, slider right above the four rows, so the change is visible while dragging */
+@media (max-width: 1000px) {
+  .gap-cols { display: flex; flex-direction: column; gap: 0; padding: 24px; background: var(--surface); }
+  .gap-left { display: contents; }
+  .gap-result { margin-top: 14px; }
+  .gap-more { margin-top: 8px; }
+  .gap-next { order: 2; margin-top: 20px; }
+  .gap-topics { display: block; margin-top: 8px; }
+  .gap-topics li { padding: 12px 0; }
+  .gap-topics h3 { font-size: 20px; }
+  .gap-topics p { margin-top: 2px; }
+  .gap-state { gap: 18px; }
+}
+@media (max-width: 600px) {
+  .is-tabbed .gap-panel { margin-top: 16px; }
+  .gap-cols { padding: 16px; }
+  .gap-say, .gap-say input { font-size: 17px; }
+  .gap-result { margin-top: 10px; font-size: 18px; }
+  .gap-result__then { margin-top: 0; font-size: 32px; }
+  .gap-more { margin-top: 4px; min-height: 3em; font-size: 14px; line-height: 1.5; }
+  .gap-stops li { padding: 0 0 6px; font-size: 14px; }
+  .gap-topics { margin-top: 4px; }
+  .gap-topics li { min-height: 48px; padding: 6px 0; }
+  .gap-topics svg { flex-basis: 24px; width: 24px; height: 24px; }
+  .gap-topics h3 { font-size: 16px; letter-spacing: -0.01em; }
+  .gap-topics p { display: none; }
+  .gap-state { gap: 12px; }
+  .gap-next { margin-top: 14px; }
+  .gap-next .cta--solid { width: 100%; justify-content: center; padding: 14px 16px; }
+}
 @media (prefers-reduced-motion: reduce) { .gap-state { transition: none; } }
 @media (max-width: 480px) { .gap-tabs { width: 100%; } .gap-tabs button { flex: 1 1 auto; padding: 10px 8px; font-size: 14px; } }
 
