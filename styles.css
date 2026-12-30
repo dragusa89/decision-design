@@ -3335,9 +3335,7 @@ body.lightbox-lock { overflow: hidden; }
 .gap-how p { max-width: 80ch; padding-top: 10px; font-size: 15px; line-height: 1.7; color: var(--muted); }
 .gap-how a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 1000px) { .gap-cols { grid-template-columns: minmax(0, 1fr); } .gap-left { padding: 28px 24px; } .gap-topics { display: block; } .gap-topics h3 { font-size: 20px; } .gap-topics li { padding: 24px 0; } .gap-state { gap: 18px; } }
-[data-gap-mode="team"] .gap-more { min-height: 4.8em; }
-@media (max-width: 480px) { .gap-more { min-height: 4.8em; } [data-gap-mode="team"] .gap-more { min-height: 6.4em; } .gap-left { padding: 24px 20px; } .gap-next .cta--solid { padding: 16px 20px; } .gap-say, .gap-say input { font-size: 17px; } }
-@media (max-width: 350px) { [data-gap-mode="team"] .gap-more { min-height: 8em; } }
+@media (max-width: 480px) { .gap-more { min-height: 4.8em; } .gap-left { padding: 24px 20px; } .gap-next .cta--solid { padding: 16px 20px; } .gap-say, .gap-say input { font-size: 17px; } }
 @media (prefers-reduced-motion: reduce) { .gap-state { transition: none; } }
 @media (max-width: 480px) { .gap-tabs { width: 100%; } .gap-tabs button { flex: 1 1 auto; padding: 10px 8px; font-size: 14px; } }
 

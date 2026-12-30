@@ -384,9 +384,9 @@
     profit: (v, g) => [num(v * 0.13) + ' EUR', num(v * 0.13 * (1 + g)) + ' EUR', 'of profit a year. ' + num(v * 0.13 * g) + ' EUR more.'],
     // one extra day (8 hours) a week for each designer
     team: (v, g) => [one(v * 8) + ' hours', one(v * 8 * (1 - g)) + ' hours',
-      'of extra work a week. ' + one(v * 8 * g) + ' hours back.']
+      'of rework a week. ' + one(v * 8 * g) + ' hours back.']
   };
-  const todays = { bill: 'a month.', profit: 'of profit a year.', team: 'of extra work a week, from overrules, revisions and undersold value.' };
+  const todays = { bill: 'a month.', profit: 'of profit a year.', team: 'of rework a week.' };
   function setup(panel) {
     const field = panel.querySelector('input[type="number"]');
     const range = panel.querySelector('input[type="range"]');
