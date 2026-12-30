@@ -382,10 +382,11 @@
   const modes = {
     bill: (v, g) => [num(v) + ' EUR', num(v * (1 + g)) + ' EUR', num(v * 12 * g) + ' EUR more a year.'],
     profit: (v, g) => [num(v * 0.13) + ' EUR', num(v * 0.13 * (1 + g)) + ' EUR', 'of profit a year. ' + num(v * 0.13 * g) + ' EUR more.'],
-    team: (v, g) => [one(v * 2.4) + ' months', one(v * 2.4 * (1 - g)) + ' months',
-      'of work overruled late each year. ' + one(v * 2.4 * g) + ' months back.']
+    // one extra day (8 hours) a week for each designer
+    team: (v, g) => [one(v * 8) + ' hours', one(v * 8 * (1 - g)) + ' hours',
+      'of extra work a week. ' + one(v * 8 * g) + ' hours back.']
   };
-  const todays = { bill: 'a month.', profit: 'of profit a year.', team: 'of work overruled late each year.' };
+  const todays = { bill: 'a month.', profit: 'of profit a year.', team: 'of extra work a week, from overrules, revisions and undersold value.' };
   function setup(panel) {
     const field = panel.querySelector('input[type="number"]');
     const range = panel.querySelector('input[type="range"]');
