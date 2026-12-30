@@ -99,16 +99,16 @@
         <button type="button" role="tab" id="gap-tab-in-house" aria-controls="gap-in-house" aria-selected="false" tabindex="-1">In-house lead</button>
       </div>
     </div>
-    <div class="gap-panel" role="tabpanel" data-clarity-mask="true" data-gap-mode="clients" id="gap-freelancer" aria-labelledby="gap-tab-freelancer">
+    <div class="gap-panel" role="tabpanel" data-clarity-mask="true" data-gap-mode="bill" id="gap-freelancer" aria-labelledby="gap-tab-freelancer">
       <div class="gap-cols">
       <div class="gap-left">
-      <p class="gap-say">You have <input id="gap-in-freelancer" type="number" inputmode="numeric" min="0" max="10000" step="1" value="20" aria-label="How many clients you have in a year" autocomplete="off" /> clients a year.</p>
+      <p class="gap-say">You bill <input id="gap-in-freelancer" type="number" inputmode="numeric" min="0" max="1000000" step="100" value="2500" aria-label="What you bill in a month, in EUR" autocomplete="off" /> EUR a month.</p>
       <div>
-      <p class="gap-result"><span class="gap-result__now" data-gap="now">20 clients</span> <span class="gap-result__arrow" aria-label="to">&rarr;</span> <span class="gap-result__then" data-gap="then">21 clients</span></p>
-      <p class="gap-more"><strong data-gap="more">1 more client a year.</strong> <span data-gap="tag">My estimate, not a promise.</span></p>
+      <p class="gap-result"><span class="gap-result__now" data-gap="now">2,500 EUR</span> <span class="gap-result__arrow" aria-label="to">&rarr;</span> <span class="gap-result__then" data-gap="then">2,625 EUR</span></p>
+      <p class="gap-more"><strong data-gap="more">1,500 EUR more a year.</strong> <span data-gap="tag">My estimate, not a promise.</span></p>
       </div>
       <div class="gap-slide">
-        <input type="range" id="gap-range-freelancer" min="0" max="4" step="1" value="0" aria-label="How many more clients" hidden />
+        <input type="range" id="gap-range-freelancer" min="0" max="4" step="1" value="0" aria-label="How much more revenue" hidden />
         <ol class="gap-stops" aria-hidden="true">
           <li data-pct="0">Now</li>
           <li data-pct="5">+5%</li>
@@ -142,7 +142,7 @@
       </div>
       <details class="gap-how">
         <summary>How I got these numbers</summary>
-        <p>The range is my own estimate, set against published figures on <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">how many proposals get accepted</a>. How far you get depends on where you start and what you put into practice.</p>
+        <p>The range is my own estimate, set against published figures on <a href="https://nusii.com/state-of-proposals-2026/" target="_blank" rel="noopener">proposals</a> and <a href="https://www.freelance.de/blog/freelancer-studie-2026-alle-ergebnisse-der-neuen-studie-auf-einen-blick/" target="_blank" rel="noopener">freelance rates</a>. How far you get depends on where you start and what you put into practice.</p>
       </details>
     </div>
     <div class="gap-panel" role="tabpanel" data-clarity-mask="true" data-gap-mode="profit" id="gap-agency" aria-labelledby="gap-tab-agency">

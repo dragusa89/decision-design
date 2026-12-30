@@ -378,15 +378,14 @@
 (function initGapCalc() {
   const num = (n) => Math.round(n).toLocaleString('en-US');
   const one = (n) => (Math.round(n * 10) / 10).toLocaleString('en-US');
-  const people = (n) => one(n) + (one(n) === '1' ? ' client' : ' clients');
   // v: the visitor's number, g: the growth at the stop (0.05 = 5%)
   const modes = {
-    clients: (v, g) => [people(v), people(v * (1 + g)), one(v * g) + (one(v * g) === '1' ? ' more client a year.' : ' more clients a year.')],
+    bill: (v, g) => [num(v) + ' EUR', num(v * (1 + g)) + ' EUR', num(v * 12 * g) + ' EUR more a year.'],
     profit: (v, g) => [num(v * 0.13) + ' EUR', num(v * 0.13 * (1 + g)) + ' EUR', 'of profit a year. ' + num(v * 0.13 * g) + ' EUR more.'],
     team: (v, g) => [one(v * 2.4) + ' months', one(v * 2.4 * (1 - g)) + ' months',
       'of work overruled late each year. ' + one(v * 2.4 * g) + ' months back.']
   };
-  const todays = { clients: 'a year.', profit: 'of profit a year.', team: 'of work overruled late each year.' };
+  const todays = { bill: 'a month.', profit: 'of profit a year.', team: 'of work overruled late each year.' };
   function setup(panel) {
     const field = panel.querySelector('input[type="number"]');
     const range = panel.querySelector('input[type="range"]');
@@ -403,7 +402,7 @@
       panel.querySelector('.gap-result__arrow').hidden = today;
       part('then').textContent = out[1];
       part('more').textContent = today && v ? todays[panel.dataset.gapMode] + ' Pull the slider.' : out[2];
-      part('tag').hidden = today && panel.dataset.gapMode === 'clients';
+      part('tag').hidden = today && panel.dataset.gapMode === 'bill';
       stops.forEach((li, i) => li.classList.toggle('is-on', i <= at));
       topics.forEach((li, i) => li.classList.toggle('is-on', i < at));
       range.setAttribute('aria-valuetext', today ? 'Today' : pct + '%, ' + topics[at - 1].querySelector('.gap-state--then h3').textContent);
