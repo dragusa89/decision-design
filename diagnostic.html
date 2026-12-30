@@ -100,22 +100,30 @@
       </div>
     </div>
     <div class="gap-panel" role="tabpanel" data-clarity-mask="true" data-gap-mode="bill" id="gap-freelancer" aria-labelledby="gap-tab-freelancer">
+      <div class="gap-cols">
+      <div class="gap-left">
       <p class="gap-say">You bill <input id="gap-in-freelancer" type="number" inputmode="numeric" min="0" max="1000000" step="100" value="2500" aria-label="What you bill in a month, in EUR" autocomplete="off" /> EUR a month.</p>
       <p class="gap-result"><span class="gap-result__now" data-gap="now">2,500 EUR</span> <span class="gap-result__arrow" aria-label="to">&rarr;</span> <span class="gap-result__then" data-gap="then">2,625 EUR</span></p>
       <p class="gap-more"><strong data-gap="more">1,500 EUR more a year.</strong> My estimate, not a promise.</p>
       <div class="gap-slide">
         <input type="range" id="gap-range-freelancer" min="0" max="3" step="1" value="0" aria-label="How much more revenue" hidden />
-        <ol class="gap-stops">
-          <li data-pct="5" data-line="You win 11 of 20 instead of 10. That is 10% more clients from the same effort."><span class="gap-stop__pct">+5%</span><span class="gap-stop__name">Proposals</span></li>
-          <li data-pct="10" data-line="Your fee goes up 14% on half of your work, and it holds."><span class="gap-stop__pct">+10%</span><span class="gap-stop__name">Price negotiation</span></li>
-          <li data-pct="15" data-line="You are in the room before the decision is made, not told after."><span class="gap-stop__pct">+15%</span><span class="gap-stop__name">Boardroom meeting</span></li>
-          <li data-pct="20" data-line="One job in five goes to a client who pays 25% more."><span class="gap-stop__pct">+20%</span><span class="gap-stop__name">Choosing clients</span></li>
+        <ol class="gap-stops" aria-hidden="true">
+          <li data-pct="5">+5%</li>
+          <li data-pct="10">+10%</li>
+          <li data-pct="15">+15%</li>
+          <li data-pct="20">+20%</li>
         </ol>
       </div>
-      <p class="gap-line" data-gap="line" aria-live="polite"><strong>Proposals.</strong> You win 11 of 20 instead of 10. That is 10% more clients from the same effort.</p>
       <div class="gap-next">
         <a class="cta cta--solid" href="#book">Book the Diagnostic<span class="cta__arrow">&rarr;</span></a>
-        <span>We find out which one to fix first.</span>
+      </div>
+      </div>
+      <ol class="gap-topics" aria-live="polite">
+        <li><h3>Writing proposals that win</h3><p>You win 11 of 20 instead of 10. That is 10% more clients from the same effort.</p></li>
+        <li><h3>A pricing strategy for designers</h3><p>Your fee goes up 14% on half of your work, and it holds when the client pushes.</p></li>
+        <li><h3>Attracting your ideal clients</h3><p>One job in five goes to a client who pays 25% more.</p></li>
+        <li><h3>Standing up for the value of your work</h3><p>You speak for it in the room, before the decision is made.</p></li>
+      </ol>
       </div>
       <details class="gap-how">
         <summary>How I got these numbers</summary>
@@ -123,22 +131,30 @@
       </details>
     </div>
     <div class="gap-panel" role="tabpanel" data-clarity-mask="true" data-gap-mode="profit" id="gap-agency" aria-labelledby="gap-tab-agency">
+      <div class="gap-cols">
+      <div class="gap-left">
       <p class="gap-say">You bill <input id="gap-in-agency" type="number" inputmode="numeric" min="0" max="1000000000" step="10000" value="600000" aria-label="What your agency bills in a year, in EUR" autocomplete="off" /> EUR a year.</p>
       <p class="gap-result"><span class="gap-result__now" data-gap="now">78,000 EUR</span> <span class="gap-result__arrow" aria-label="to">&rarr;</span> <span class="gap-result__then" data-gap="then">85,800 EUR</span></p>
       <p class="gap-more"><strong data-gap="more">of profit a year. 7,800 EUR more.</strong> An example, not a promise.</p>
       <div class="gap-slide">
         <input type="range" id="gap-range-agency" min="0" max="3" step="1" value="0" aria-label="How much more profit" hidden />
-        <ol class="gap-stops">
-          <li data-pct="10" data-line="You win 9 of 20 larger proposals instead of 8."><span class="gap-stop__pct">+10%</span><span class="gap-stop__name">Proposals</span></li>
-          <li data-pct="20" data-line="What was not in the deal gets a price before it gets done."><span class="gap-stop__pct">+20%</span><span class="gap-stop__name">Scope</span></li>
-          <li data-pct="30" data-line="You agree on what it is worth before anyone compares hours."><span class="gap-stop__pct">+30%</span><span class="gap-stop__name">Price negotiation</span></li>
-          <li data-pct="40" data-line="You talk to the people who decide, not only to the ones who buy."><span class="gap-stop__pct">+40%</span><span class="gap-stop__name">Boardroom meeting</span></li>
+        <ol class="gap-stops" aria-hidden="true">
+          <li data-pct="10">+10%</li>
+          <li data-pct="20">+20%</li>
+          <li data-pct="30">+30%</li>
+          <li data-pct="40">+40%</li>
         </ol>
       </div>
-      <p class="gap-line" data-gap="line" aria-live="polite"><strong>Proposals.</strong> You win 9 of 20 larger proposals instead of 8.</p>
       <div class="gap-next">
         <a class="cta cta--solid" href="#book">Book the Diagnostic<span class="cta__arrow">&rarr;</span></a>
-        <span>We find out which one to fix first.</span>
+      </div>
+      </div>
+      <ol class="gap-topics" aria-live="polite">
+        <li><h3>Writing proposals that win</h3><p>You win 9 of 20 larger proposals instead of 8.</p></li>
+        <li><h3>A pricing strategy for agencies</h3><p>You agree on what the work is worth before anyone compares hours.</p></li>
+        <li><h3>Attracting your ideal clients</h3><p>You choose who you pitch to, and who you turn down.</p></li>
+        <li><h3>Standing up for the value of your work</h3><p>You talk to the people who decide, and the extras get a price before they get done.</p></li>
+      </ol>
       </div>
       <details class="gap-how">
         <summary>How I got these numbers</summary>
@@ -146,22 +162,30 @@
       </details>
     </div>
     <div class="gap-panel" role="tabpanel" data-clarity-mask="true" data-gap-mode="team" id="gap-in-house" aria-labelledby="gap-tab-in-house">
+      <div class="gap-cols">
+      <div class="gap-left">
       <p class="gap-say">You lead <input id="gap-in-in-house" type="number" inputmode="numeric" min="0" max="1000" step="1" value="5" aria-label="How many designers you lead" autocomplete="off" /> designers.</p>
       <p class="gap-result"><span class="gap-result__now" data-gap="now">12 months</span> <span class="gap-result__arrow" aria-label="to">&rarr;</span> <span class="gap-result__then" data-gap="then">9.6 months</span></p>
       <p class="gap-more"><strong data-gap="more">of work overruled late each year. 2.4 months back.</strong> An example, not a promise.</p>
       <div class="gap-slide">
         <input type="range" id="gap-range-in-house" min="0" max="3" step="1" value="0" aria-label="How much less work lost" hidden />
-        <ol class="gap-stops">
-          <li data-pct="20" data-line="You know who has a say before the work starts, not at the review."><span class="gap-stop__pct">&minus;20%</span><span class="gap-stop__name">Who decides</span></li>
-          <li data-pct="30" data-line="You find out what an objection protects before you answer it."><span class="gap-stop__pct">&minus;30%</span><span class="gap-stop__name">Pushback</span></li>
-          <li data-pct="40" data-line="You are in the room before the decision is made, not told after."><span class="gap-stop__pct">&minus;40%</span><span class="gap-stop__name">Boardroom meeting</span></li>
-          <li data-pct="50" data-line="You are asked before the brief is written, and the work is done once."><span class="gap-stop__pct">&minus;50%</span><span class="gap-stop__name">Earlier start</span></li>
+        <ol class="gap-stops" aria-hidden="true">
+          <li data-pct="20">&minus;20%</li>
+          <li data-pct="30">&minus;30%</li>
+          <li data-pct="40">&minus;40%</li>
+          <li data-pct="50">&minus;50%</li>
         </ol>
       </div>
-      <p class="gap-line" data-gap="line" aria-live="polite"><strong>Who decides.</strong> You know who has a say before the work starts, not at the review.</p>
       <div class="gap-next">
         <a class="cta cta--solid" href="#book">Book the Diagnostic<span class="cta__arrow">&rarr;</span></a>
-        <span>We find out which one to fix first.</span>
+      </div>
+      </div>
+      <ol class="gap-topics" aria-live="polite">
+        <li><h3>Knowing who decides</h3><p>You know who has a say before the work starts, not at the review.</p></li>
+        <li><h3>Reading what is behind the pushback</h3><p>You find out what an objection protects before you answer it.</p></li>
+        <li><h3>Getting in before the brief is written</h3><p>You are asked early, and the work is done once.</p></li>
+        <li><h3>Standing up for the value of your work</h3><p>You speak for it in the room, before the decision is made.</p></li>
+      </ol>
       </div>
       <details class="gap-how">
         <summary>How I got these numbers</summary>

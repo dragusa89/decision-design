@@ -388,6 +388,7 @@
     const field = panel.querySelector('input[type="number"]');
     const range = panel.querySelector('input[type="range"]');
     const stops = Array.from(panel.querySelectorAll('.gap-stops li'));
+    const topics = Array.from(panel.querySelectorAll('.gap-topics li'));
     const part = (name) => panel.querySelector('[data-gap="' + name + '"]');
     function update() {
       const at = Number(range.value);
@@ -398,15 +399,8 @@
       part('then').textContent = out[1];
       part('more').textContent = out[2];
       stops.forEach((li, i) => li.classList.toggle('is-on', i <= at));
-      const name = stops[at].querySelector('.gap-stop__name').textContent;
-      const line = part('line');
-      if (line.dataset.at !== String(at)) {
-        const strong = document.createElement('strong');
-        strong.textContent = name + '.';
-        line.replaceChildren(strong, ' ' + stops[at].dataset.line);
-        line.dataset.at = at;
-      }
-      range.setAttribute('aria-valuetext', pct + '%, ' + name);
+      topics.forEach((li, i) => li.classList.toggle('is-off', i > at));
+      range.setAttribute('aria-valuetext', pct + '%, ' + topics[at].querySelector('h3').textContent);
       range.style.setProperty('--fill', at / 3 * 100 + '%');
     }
     range.hidden = false;
