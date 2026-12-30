@@ -2497,8 +2497,8 @@ body.lightbox-lock { overflow: hidden; }
 /* The home page shows the top of the four questions before the fold, so the
    reader meets them without being asked to scroll first. */
 .hero--home {
-  padding-top: 148px;
-  padding-bottom: 80px;
+  padding-top: 192px;
+  padding-bottom: 132px;
   display: flex;
   flex-wrap: wrap;
   gap: 48px;
@@ -2518,7 +2518,7 @@ body.lightbox-lock { overflow: hidden; }
 .section--questions { padding: 0 0 56px; }
 
 @media (max-width: 880px) {
-  .hero--home { padding-top: 120px; padding-bottom: 52px; gap: 32px; }
+  .hero--home { padding-top: 144px; padding-bottom: 80px; gap: 32px; }
   .hero--home .hero__lede { font-size: 17px; }
 }
 
