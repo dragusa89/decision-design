@@ -372,45 +372,50 @@
   else start();
 })();
 
-// Diagnostic page, freelancer panel: the visitor's own number and a 5-20% slider.
-// Each topic joins at its own growth (data-from). Nothing typed here is stored or sent.
+// Diagnostic page: one number, one slider, one result. Each stop adds one topic.
+// Nothing typed here is stored or sent.
 (function initGapCalc() {
-  function start() {
-    const calc = document.querySelector('[data-gap-calc]');
-    if (!calc) return;
-    const panel = calc.closest('.gap-panel');
-    const bill = calc.querySelector('#gap-bill');
-    const growth = calc.querySelector('#gap-growth');
-    const put = (name, text) => { panel.querySelector('[data-gap="' + name + '"]').textContent = text; };
-    const eur = (n) => Math.round(n).toLocaleString('en-US') + ' EUR';
-    const words = ['', '1 topic', '2 topics', '3 topics', '4 topics'];
+  const num = (n) => Math.round(n).toLocaleString('en-US');
+  const one = (n) => (Math.round(n * 10) / 10).toLocaleString('en-US');
+  // v: the visitor's number, g: the growth at the stop (0.05 = 5%)
+  const modes = {
+    bill: (v, g) => [num(v) + ' EUR', num(v * (1 + g)) + ' EUR', num(v * 12 * g) + ' EUR more a year.'],
+    profit: (v, g) => [num(v * 0.13) + ' EUR', num(v * 0.13 * (1 + g)) + ' EUR', 'of profit a year. ' + num(v * 0.13 * g) + ' EUR more.'],
+    team: (v, g) => [one(v * 2.4) + ' months', one(v * 2.4 * (1 - g)) + ' months',
+      'of work overruled late each year. ' + one(v * 2.4 * g) + ' months back.']
+  };
+  function setup(panel) {
+    const field = panel.querySelector('input[type="number"]');
+    const range = panel.querySelector('input[type="range"]');
+    const stops = Array.from(panel.querySelectorAll('.gap-stops li'));
+    const part = (name) => panel.querySelector('[data-gap="' + name + '"]');
     function update() {
-      const pct = Number(growth.value);
-      const month = Math.min(Math.max(Number(bill.value) || 0, 0), 1000000);
-      const more = month * 12 * pct / 100;
-      put('now', month ? eur(month) : '\u2013');
-      put('now-year', month ? 'a month, ' + eur(month * 12) + ' a year' : 'a month');
-      put('then', month ? eur(month * (1 + pct / 100)) : '\u2013');
-      put('pct', pct + '% more revenue.');
-      put('more', month ? eur(more) + ' more a year' : '');
-      put('growth', pct + '%' + (month ? ', ' + eur(more) + ' a year' : ''));
-      panel.querySelectorAll('[data-from]').forEach((li) => {
-        li.classList.toggle('is-off', pct < Number(li.dataset.from));
-      });
-      const count = panel.querySelectorAll('.gap__side--to [data-from]:not(.is-off)').length;
-      const text = words[count] + ' to work on';
-      const box = panel.querySelector('[data-gap="count"]');
-      if (box.textContent !== text) box.textContent = text;
-      growth.setAttribute('aria-valuetext', pct + '% more, ' + text.toLowerCase());
-      growth.style.setProperty('--fill', (pct - 5) / 15 * 100 + '%');
+      const at = Number(range.value);
+      const pct = Number(stops[at].dataset.pct);
+      const v = Math.min(Math.max(Number(field.value) || 0, 0), Number(field.max));
+      const out = v ? modes[panel.dataset.gapMode](v, pct / 100) : ['\u2013', '\u2013', 'Type in your number.'];
+      part('now').textContent = out[0];
+      part('then').textContent = out[1];
+      part('more').textContent = out[2];
+      stops.forEach((li, i) => li.classList.toggle('is-on', i <= at));
+      const name = stops[at].querySelector('.gap-stop__name').textContent;
+      const line = part('line');
+      if (line.dataset.at !== String(at)) {
+        const strong = document.createElement('strong');
+        strong.textContent = name + '.';
+        line.replaceChildren(strong, ' ' + stops[at].dataset.line);
+        line.dataset.at = at;
+      }
+      range.setAttribute('aria-valuetext', pct + '%, ' + name);
+      range.style.setProperty('--fill', at / 3 * 100 + '%');
     }
-    calc.hidden = false;
-    panel.querySelector('[data-gap="count"]').hidden = false;
-    panel.querySelector('.gap-panel__intro').textContent = 'Type in what you bill, then pull the slider. The more you want, the more topics there are to work on.';
-    bill.addEventListener('input', update);
-    growth.addEventListener('input', update);
+    range.hidden = false;
+    field.addEventListener('input', update);
+    range.addEventListener('input', update);
+    stops.forEach((li, i) => li.addEventListener('click', () => { range.value = i; update(); }));
     update();
   }
+  function start() { document.querySelectorAll('[data-gap-mode]').forEach(setup); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
