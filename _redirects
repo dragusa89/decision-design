@@ -9,11 +9,14 @@
 /leaders            /               301
 /leaders.html       /               301
 
-# Pricing and booking are one page now.
-/pricing            /diagnostic     301
-/pricing.html       /diagnostic     301
-/book               /diagnostic     301
-/book.html          /diagnostic     301
+# The Diagnostic is off the site for now (1 Jan 2027). Temporary redirects;
+# when it comes back, revert the commit that added these lines.
+/diagnostic         /contact        302
+/diagnostic.html    /contact        302
+/pricing            /contact        302
+/pricing.html       /contact        302
+/book               /contact        302
+/book.html          /contact        302
 
 # No equivalent page.
 /workshop           /               301
